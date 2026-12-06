@@ -1,6 +1,6 @@
-# XuatXu — Mỹ phẩm hồng pastel
+# Notrice — Mỹ phẩm hồng pastel
 
-Website Flask tiếng Việt, giữ bố cục và chức năng của bản XuatXu: danh mục, tra cứu, QR, xem nhanh, nguồn và bằng chứng, hỏi đáp, mô phỏng chuỗi băm, trải nghiệm 6 bước và góp ý.
+Website Flask tiếng Việt của Notrice: danh mục, tra cứu, QR, xem nhanh, nguồn và bằng chứng, hỏi đáp, mô phỏng chuỗi băm, trải nghiệm 6 bước và góp ý.
 
 ## Đưa lên GitHub
 

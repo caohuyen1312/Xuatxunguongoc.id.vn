@@ -1,4 +1,4 @@
-"""XuatXu cosmetics demo: standalone Flask application.
+"""Notrice cosmetics demo: standalone Flask application.
 
 Source snapshots are preserved in data/; only first-party links are rebased at runtime.
 """
@@ -54,7 +54,7 @@ def index():
 
 @app.get('/api/health')
 def health():
-    return jsonify(status='ok', service='xuatxu-site', products=len(PROFILES))
+    return jsonify(status='ok', service='notrice-site', products=len(PROFILES))
 
 
 @app.get('/api/init')
@@ -81,7 +81,7 @@ def generate_qr():
         value = request.args.get('url', '')
         parsed = urlparse(value)
         if parsed.netloc and parsed.netloc not in {urlparse(PUBLIC_BASE_URL).netloc, urlparse(SOURCE_ORIGIN).netloc}:
-            return jsonify(success=False, message='QR chỉ dùng cho hồ sơ XuatXu.'), 400
+            return jsonify(success=False, message='QR chỉ dùng cho hồ sơ Notrice.'), 400
         candidate = parsed.fragment.removeprefix('detail/') if parsed.fragment else value.removeprefix('#detail/')
     pid = resolve_product(candidate)
     if not pid:
@@ -127,12 +127,12 @@ def ask():
         if ranked and ranked[0][0] >= .82 and (len(ranked) < 2 or ranked[0][0] - ranked[1][0] >= .15):
             match = ranked[0][1]
     if not match:
-        return jsonify(success=True, matched=False, answer='Chưa đủ thông tin để kết luận. Vui lòng chọn câu hỏi gợi ý của sản phẩm hoặc xem nguồn bằng chứng. XuatXu không suy đoán thông tin chưa có trong hồ sơ.', source_ids='', sources=[])
+        return jsonify(success=True, matched=False, answer='Chưa đủ thông tin để kết luận. Vui lòng chọn câu hỏi gợi ý của sản phẩm hoặc xem nguồn bằng chứng. Notrice không suy đoán thông tin chưa có trong hồ sơ.', source_ids='', sources=[])
     answer = match.get('recommended_answer') or match.get('official_answer') or match.get('answer', '')
     ids = list(dict.fromkeys(re.findall(r'SRC-[A-Z0-9-]+', answer)))
     sources = [s for s in INIT['sources'] if s.get('source_id') in ids]
     return jsonify(success=True, matched=True, answer=answer, qa_id=match['qa_id'], product_id=match['product_id'],
-                   question=match['user_question'], source_ids=', '.join(ids) or match.get('source_policy', ''), sources=rebase(sources), source_nature='Kho tri thức chuẩn hóa XuatXu')
+                   question=match['user_question'], source_ids=', '.join(ids) or match.get('source_policy', ''), sources=rebase(sources), source_nature='Kho tri thức chuẩn hóa Notrice')
 
 
 @app.get('/api/tech-demo')
