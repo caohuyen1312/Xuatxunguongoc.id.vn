@@ -1,7 +1,10 @@
 services:
   - type: web
-    name: xuatxu-mypham
+    name: xuatxu-web
     runtime: python
     buildCommand: pip install -r requirements.txt
     startCommand: gunicorn app:app --bind 0.0.0.0:$PORT --workers 2 --timeout 60
     healthCheckPath: /api/health
+    envVars:
+      - key: PUBLIC_BASE_URL
+        value: https://xuatxu-web.onrender.com
