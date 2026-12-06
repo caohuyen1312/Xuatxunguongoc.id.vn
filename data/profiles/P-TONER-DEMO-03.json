@@ -1,0 +1,564 @@
+{
+  "success": true,
+  "product": {
+    "product_id": "P-TONER-DEMO-03",
+    "display_name": "Nước cân bằng NORI LAB · 150 ml",
+    "brand": "NORI LAB (giả định)",
+    "category": "Nước cân bằng",
+    "characteristics": "Tên dòng minh họa: Soft Toner. Thông tin dùng để đọc hồ sơ, không khẳng định hiệu quả sử dụng.",
+    "description": "Dữ liệu minh họa: thương hiệu, sản phẩm, đơn vị, giá, mã lô và tài liệu đều giả định; không phải hồ sơ xác minh hàng hóa thực tế.",
+    "assumed_country_of_origin": "Hàn Quốc (giả định)",
+    "origin_iso2": "KR",
+    "manufacturer_display": "Nori Cosmetics Lab, Seoul (giả định)",
+    "importer_display": "Nori Việt Nam (giả định)",
+    "retailer_display": "Gian hàng NORI LAB · Sàn TMĐT mô phỏng",
+    "packaging_demo": "150 ml",
+    "price_display": "229.000 đ (giá giả định)",
+    "image_url": "/static/images/toner.svg",
+    "image_alt": "Bao bì Nước cân bằng minh họa, không phải ảnh hàng hóa thực",
+    "profile_type": "COSMETICS_DEMO",
+    "featured": false,
+    "slug": "toner-nori-lab-demo",
+    "primary_lot_id": "NL-TONER-260805",
+    "manufactured_at": "2026-08-05",
+    "expires_at": "2029-08-04",
+    "ingredients_demo": "Aqua, Glycerin, Panthenol",
+    "consumer_banner": "Dữ liệu minh họa: thương hiệu, sản phẩm, đơn vị, giá, mã lô và tài liệu đều giả định; không phải hồ sơ xác minh hàng hóa thực tế.",
+    "simulation_notice": "Dữ liệu minh họa: thương hiệu, sản phẩm, đơn vị, giá, mã lô và tài liệu đều giả định; không phải hồ sơ xác minh hàng hóa thực tế.",
+    "qr_target": "https://caohuyen.work.gd/#detail/P-TONER-DEMO-03",
+    "updated_at": "2026-11-19"
+  },
+  "lot": {
+    "lot_id": "NL-TONER-260805",
+    "manufactured_at": "2026-08-05",
+    "expires_at": "2029-08-04"
+  },
+  "is_simulated": true,
+  "certifications": [],
+  "claims": [
+    {
+      "claim_id": "CL-TONER-01",
+      "product_id": "P-TONER-DEMO-03",
+      "claim_text": "Hộp giấy ngoài có thể tái chế (tuyên bố giả định)",
+      "claimant": "NORI LAB (giả định)",
+      "applicable_scope": "Hộp giấy ngoài của lô mô phỏng",
+      "display_status": "Có tài liệu hỗ trợ trong kịch bản",
+      "consumer_explanation": "Thông số hộp giấy phù hợp với phần tuyên bố về hộp ngoài. Chưa có căn cứ cho toàn bộ bao bì hoặc khả năng thu gom thực tế.",
+      "evidence_id": "EV-TONER-PACK",
+      "source_id": "SRC-TONER-PACK"
+    },
+    {
+      "claim_id": "CL-TONER-02",
+      "product_id": "P-TONER-DEMO-03",
+      "claim_text": "Giảm 30% nhựa trong bao bì (tuyên bố giả định)",
+      "claimant": "Gian hàng NORI LAB (giả định)",
+      "applicable_scope": "Bao bì sản phẩm đang xem",
+      "display_status": "Bằng chứng chưa đầy đủ",
+      "consumer_explanation": "Tài liệu chỉ nêu mục tiêu cho dòng REFILL-DEMO năm 2025, không cùng sản phẩm hoặc lô. Chưa đủ thông tin để kết luận.",
+      "evidence_id": "EV-TONER-POLICY",
+      "source_id": "SRC-TONER-POLICY"
+    },
+    {
+      "claim_id": "CL-TONER-03",
+      "product_id": "P-TONER-DEMO-03",
+      "claim_text": "Không thử nghiệm trên động vật (tuyên bố giả định)",
+      "claimant": "Gian hàng NORI LAB (giả định)",
+      "applicable_scope": "Sản phẩm và chuỗi cung ứng",
+      "display_status": "Chưa có bằng chứng",
+      "consumer_explanation": "Hồ sơ chưa có chính sách, phạm vi đánh giá hay xác nhận của bên độc lập. Không thể suy ra từ ảnh bao bì hoặc mã QR.",
+      "evidence_id": "",
+      "source_id": ""
+    }
+  ],
+  "display_cards": [
+    {
+      "display_id": "UI-TONER-1",
+      "product_id": "P-TONER-DEMO-03",
+      "title": "Sản phẩm & nhãn minh họa",
+      "display_text": "Nước cân bằng, 150 ml. Lô NL-TONER-260805; sản xuất 05/08/2026, hạn dùng 04/08/2029. Xuất xứ giả định: Hàn Quốc.",
+      "visual_status": "Dữ liệu minh họa",
+      "scope": "SIMULATION_ONLY",
+      "section": "PRODUCT",
+      "source_ids": "SRC-TONER-LABEL",
+      "source_url": "/static/documents/toner-label.html",
+      "sort_order": "1"
+    },
+    {
+      "display_id": "UI-TONER-2",
+      "product_id": "P-TONER-DEMO-03",
+      "title": "Kênh mua & hành trình",
+      "display_text": "Đơn hàng mẫu qua gian hàng NORI LAB trên sàn TMĐT mô phỏng. Có mô tả bên sản xuất, nhập khẩu và kho giao nhận.",
+      "visual_status": "Dữ liệu minh họa",
+      "scope": "SIMULATION_ONLY",
+      "section": "PRODUCT",
+      "source_ids": "SRC-TONER-CHAIN",
+      "source_url": "/static/documents/toner-chain.html",
+      "sort_order": "2"
+    },
+    {
+      "display_id": "UI-TONER-3",
+      "product_id": "P-TONER-DEMO-03",
+      "title": "Tuyên bố bao bì",
+      "display_text": "Thông số hộp giấy chỉ hỗ trợ một phần phạm vi bao bì. Tuyên bố giảm 30% nhựa chưa có tài liệu đúng sản phẩm.",
+      "visual_status": "Dữ liệu minh họa",
+      "scope": "SIMULATION_ONLY",
+      "section": "PRODUCT",
+      "source_ids": "SRC-TONER-PACK",
+      "source_url": "/static/documents/toner-pack.html",
+      "sort_order": "3"
+    },
+    {
+      "display_id": "UI-TONER-4",
+      "product_id": "P-TONER-DEMO-03",
+      "title": "Phạm vi & giới hạn",
+      "display_text": "Dữ liệu minh họa: thương hiệu, sản phẩm, đơn vị, giá, mã lô và tài liệu đều giả định; không phải hồ sơ xác minh hàng hóa thực tế.",
+      "visual_status": "Giới hạn dữ liệu",
+      "scope": "SIMULATION_ONLY",
+      "section": "LIMIT",
+      "source_ids": "",
+      "source_url": "",
+      "sort_order": "4"
+    }
+  ],
+  "evidences": [
+    {
+      "evidence_id": "EV-TONER-LABEL",
+      "product_id": "P-TONER-DEMO-03",
+      "title": "Nhãn và thông tin lô minh họa",
+      "description": "Bên lập: Nori Cosmetics Lab (giả định). Ngày: 2026-08-05. Nước cân bằng — 150 ml. Sản xuất tại Hàn Quốc (giả định), ngày 05/08/2026, hạn dùng 04/08/2029. Thành phần minh họa: Aqua, Glycerin, Panthenol. Đây không phải bảng INCI đầy đủ hay hướng dẫn sử dụng sản phẩm thật.",
+      "owner": "Nori Cosmetics Lab (giả định)",
+      "issued_at": "2026-08-05",
+      "source_id": "SRC-TONER-LABEL",
+      "url": "/static/documents/toner-label.html",
+      "verification_scope": "Sản phẩm P-TONER-DEMO-03, lô NL-TONER-260805",
+      "verified_for_lot": "False",
+      "document_ref": "Tài liệu mô phỏng"
+    },
+    {
+      "evidence_id": "EV-TONER-PACK",
+      "product_id": "P-TONER-DEMO-03",
+      "title": "Thông số hộp giấy minh họa",
+      "description": "Bên lập: Nori Packaging (giả định). Ngày: 2026-08-06. Hộp giấy ngoài trong ví dụ dùng giấy không phủ nhựa. Tài liệu chỉ hỗ trợ tuyên bố về hộp giấy trong kịch bản; không áp dụng cho chai, nắp, vòi bơm và không bảo đảm việc thu gom, tái chế tại địa phương.",
+      "owner": "Nori Packaging (giả định)",
+      "issued_at": "2026-08-06",
+      "source_id": "SRC-TONER-PACK",
+      "url": "/static/documents/toner-pack.html",
+      "verification_scope": "Hộp giấy ngoài của lô NL-TONER-260805",
+      "verified_for_lot": "False",
+      "document_ref": "Tài liệu mô phỏng"
+    },
+    {
+      "evidence_id": "EV-TONER-POLICY",
+      "product_id": "P-TONER-DEMO-03",
+      "title": "Kế hoạch giảm nhựa minh họa",
+      "description": "Bên lập: Nori Packaging (giả định). Ngày: 2025-01-10. Tài liệu nêu mục tiêu giảm 30% nhựa cho một dòng bao bì nạp lại. Không có số liệu đo lường, mức nền hay kết quả cho sản phẩm đang xem; chưa đủ thông tin để kết luận.",
+      "owner": "Nori Packaging (giả định)",
+      "issued_at": "2025-01-10",
+      "source_id": "SRC-TONER-POLICY",
+      "url": "/static/documents/toner-policy.html",
+      "verification_scope": "Dòng REFILL-DEMO năm 2025, không phải lô đang xem",
+      "verified_for_lot": "False",
+      "document_ref": "Tài liệu mô phỏng"
+    },
+    {
+      "evidence_id": "EV-TONER-CHAIN",
+      "product_id": "P-TONER-DEMO-03",
+      "title": "Hành trình và đơn hàng minh họa",
+      "description": "Bên lập: Nori Việt Nam (giả định). Ngày: 2026-08-25. Nguyên liệu 03/08/2026; sản xuất 05/08; kiểm nghiệm 07/08; xuất khẩu 10/08; nhập khẩu 20/08; giao kho sàn 25/08. Các đơn vị và mốc thời gian đều giả định. Không phải tờ khai hải quan, kết quả kiểm nghiệm hay hóa đơn thực tế.",
+      "owner": "Nori Việt Nam (giả định)",
+      "issued_at": "2026-08-25",
+      "source_id": "SRC-TONER-CHAIN",
+      "url": "/static/documents/toner-chain.html",
+      "verification_scope": "Lô NL-TONER-260805; đơn DEMO-ORDER-003",
+      "verified_for_lot": "False",
+      "document_ref": "Tài liệu mô phỏng"
+    }
+  ],
+  "faqs": [
+    {
+      "qa_id": "QA-TONER-01",
+      "product_id": "P-TONER-DEMO-03",
+      "user_question": "Sản phẩm này là gì?",
+      "recommended_answer": "Đây là Nước cân bằng NORI LAB, quy cách 150 ml, tên dòng Soft Toner. NORI LAB là thương hiệu giả định trong bản mẫu. [Nguồn: SRC-TONER-LABEL; dữ liệu minh họa.]",
+      "demo_only": "True",
+      "source_policy": "SIMULATION_ONLY"
+    },
+    {
+      "qa_id": "QA-TONER-02",
+      "product_id": "P-TONER-DEMO-03",
+      "user_question": "Sản phẩm này được sản xuất ở đâu?",
+      "recommended_answer": "Trong kịch bản, sản phẩm được sản xuất tại Nori Cosmetics Lab ở Seoul, Hàn Quốc. Đây là xuất xứ giả định, chưa có hồ sơ sản xuất thực tế để xác minh. [Nguồn: SRC-TONER-LABEL; dữ liệu minh họa.]",
+      "demo_only": "True",
+      "source_policy": "SIMULATION_ONLY"
+    },
+    {
+      "qa_id": "QA-TONER-03",
+      "product_id": "P-TONER-DEMO-03",
+      "user_question": "Mã lô, ngày sản xuất và hạn sử dụng là gì?",
+      "recommended_answer": "Mã lô minh họa là NL-TONER-260805; ngày sản xuất 05/08/2026, hạn sử dụng 04/08/2029. Không dùng các mốc này cho hàng hóa thực tế. [Nguồn: SRC-TONER-LABEL; dữ liệu minh họa.]",
+      "demo_only": "True",
+      "source_policy": "SIMULATION_ONLY"
+    },
+    {
+      "qa_id": "QA-TONER-04",
+      "product_id": "P-TONER-DEMO-03",
+      "user_question": "Lô sản phẩm đã đi qua những đơn vị nào?",
+      "recommended_answer": "Hành trình giả định: Nori Ingredients → Nori Cosmetics Lab → Nori Test Lab → Nori Export → Nori Việt Nam → kho sàn TMĐT mô phỏng. Chi tiết thời gian được ghi trong tài liệu hành trình. [Nguồn: SRC-TONER-CHAIN; dữ liệu minh họa.]",
+      "demo_only": "True",
+      "source_policy": "SIMULATION_ONLY"
+    },
+    {
+      "qa_id": "QA-TONER-05",
+      "product_id": "P-TONER-DEMO-03",
+      "user_question": "Tuyên bố về bao bì có bằng chứng gì?",
+      "recommended_answer": "Tài liệu thông số hộp giấy mô phỏng hỗ trợ phần hộp giấy ngoài, không bao gồm chai, nắp hoặc vòi bơm. Khả năng thu gom tại địa phương chưa được ghi nhận. Không thể kết luận toàn bộ bao bì thân thiện môi trường. [Nguồn: SRC-TONER-PACK; dữ liệu minh họa.]",
+      "demo_only": "True",
+      "source_policy": "SIMULATION_ONLY"
+    },
+    {
+      "qa_id": "QA-TONER-06",
+      "product_id": "P-TONER-DEMO-03",
+      "user_question": "Tuyên bố giảm 30% nhựa có phù hợp không?",
+      "recommended_answer": "Chưa đủ thông tin để kết luận. Tài liệu mô phỏng nói về mục tiêu cho dòng REFILL-DEMO năm 2025, không phải sản phẩm hoặc lô đang xem; thiếu mức nền và số liệu đo. [Nguồn: SRC-TONER-POLICY; dữ liệu minh họa.]",
+      "demo_only": "True",
+      "source_policy": "SIMULATION_ONLY"
+    },
+    {
+      "qa_id": "QA-TONER-07",
+      "product_id": "P-TONER-DEMO-03",
+      "user_question": "Mua qua sàn có chứng minh sản phẩm chính hãng không?",
+      "recommended_answer": "Không. Đơn hàng và tên gian hàng minh họa chỉ mô tả kênh mua, không chứng minh chính hãng. Cần hồ sơ thực và đối chiếu với các bên có trách nhiệm. [Nguồn: SRC-TONER-CHAIN; dữ liệu minh họa.]",
+      "demo_only": "True",
+      "source_policy": "SIMULATION_ONLY"
+    },
+    {
+      "qa_id": "QA-TONER-08",
+      "product_id": "P-TONER-DEMO-03",
+      "user_question": "Thông tin nào còn thiếu?",
+      "recommended_answer": "Hồ sơ chưa có chứng từ thực theo lô, xác nhận chuỗi giao nhận, kết quả kiểm nghiệm và căn cứ cho tuyên bố không thử nghiệm trên động vật. Chưa đủ thông tin để kết luận về hàng hóa thật. [Nguồn: SRC-TONER-CHAIN; dữ liệu minh họa.]",
+      "demo_only": "True",
+      "source_policy": "SIMULATION_ONLY"
+    },
+    {
+      "qa_id": "QA-TONER-09",
+      "product_id": "P-TONER-DEMO-03",
+      "user_question": "Thành phần sản phẩm là gì?",
+      "recommended_answer": "Thành phần giả định trong nhãn mẫu: Aqua, Glycerin, Panthenol. Đây không phải danh sách INCI đầy đủ; không dùng để đánh giá kích ứng, hiệu quả hay độ phù hợp cho da. [Nguồn: SRC-TONER-LABEL; dữ liệu minh họa.]",
+      "demo_only": "True",
+      "source_policy": "SIMULATION_ONLY"
+    },
+    {
+      "qa_id": "QA-TONER-10",
+      "product_id": "P-TONER-DEMO-03",
+      "user_question": "Ai là nhà nhập khẩu và kênh phân phối?",
+      "recommended_answer": "Trong ví dụ, Nori Việt Nam là nhà nhập khẩu giả định. Gian hàng NORI LAB và kho sàn TMĐT mô phỏng đảm nhiệm khâu phân phối. Không đại diện doanh nghiệp hay sàn thật. [Nguồn: SRC-TONER-CHAIN; dữ liệu minh họa.]",
+      "demo_only": "True",
+      "source_policy": "SIMULATION_ONLY"
+    },
+    {
+      "qa_id": "QA-TONER-11",
+      "product_id": "P-TONER-DEMO-03",
+      "user_question": "Mã QR và blockchain có xác thực sản phẩm không?",
+      "recommended_answer": "QR mở đúng hồ sơ minh họa. Chuỗi băm SHA-256 mô phỏng giúp phát hiện dữ liệu bị thay đổi; không tự chứng minh dữ liệu đầu vào đúng, sản phẩm chính hãng hoặc an toàn. Chưa kết nối blockchain thật. [Nguồn: SRC-TONER-CHAIN; dữ liệu minh họa.]",
+      "demo_only": "True",
+      "source_policy": "SIMULATION_ONLY"
+    },
+    {
+      "qa_id": "QA-TONER-12",
+      "product_id": "P-TONER-DEMO-03",
+      "user_question": "Giá sản phẩm và giới hạn của trợ lý là gì?",
+      "recommended_answer": "Giá mẫu là 229.000 đ (giá giả định). Trợ lý trả lời mô phỏng từ bộ câu hỏi và tài liệu của hồ sơ; chưa kết nối mô hình AI thật và không tư vấn điều trị hoặc cam kết an toàn. [Nguồn: SRC-TONER-LABEL; dữ liệu minh họa.]",
+      "demo_only": "True",
+      "source_policy": "SIMULATION_ONLY"
+    }
+  ],
+  "knowledge_items": [
+    {
+      "kb_id": "KB-TONER-01",
+      "product_id": "P-TONER-DEMO-03",
+      "topic": "Sản phẩm này là gì?",
+      "allowed_answer": "Đây là Nước cân bằng NORI LAB, quy cách 150 ml, tên dòng Soft Toner. NORI LAB là thương hiệu giả định trong bản mẫu. [Nguồn: SRC-TONER-LABEL; dữ liệu minh họa.]",
+      "fact": "Đây là Nước cân bằng NORI LAB, quy cách 150 ml, tên dòng Soft Toner. NORI LAB là thương hiệu giả định trong bản mẫu. [Nguồn: SRC-TONER-LABEL; dữ liệu minh họa.]",
+      "confidence": "SIMULATION_ONLY",
+      "source_evidence_ids": "[\"EV-TONER-LABEL\"]"
+    },
+    {
+      "kb_id": "KB-TONER-02",
+      "product_id": "P-TONER-DEMO-03",
+      "topic": "Sản phẩm này được sản xuất ở đâu?",
+      "allowed_answer": "Trong kịch bản, sản phẩm được sản xuất tại Nori Cosmetics Lab ở Seoul, Hàn Quốc. Đây là xuất xứ giả định, chưa có hồ sơ sản xuất thực tế để xác minh. [Nguồn: SRC-TONER-LABEL; dữ liệu minh họa.]",
+      "fact": "Trong kịch bản, sản phẩm được sản xuất tại Nori Cosmetics Lab ở Seoul, Hàn Quốc. Đây là xuất xứ giả định, chưa có hồ sơ sản xuất thực tế để xác minh. [Nguồn: SRC-TONER-LABEL; dữ liệu minh họa.]",
+      "confidence": "SIMULATION_ONLY",
+      "source_evidence_ids": "[\"EV-TONER-LABEL\"]"
+    },
+    {
+      "kb_id": "KB-TONER-03",
+      "product_id": "P-TONER-DEMO-03",
+      "topic": "Mã lô, ngày sản xuất và hạn sử dụng là gì?",
+      "allowed_answer": "Mã lô minh họa là NL-TONER-260805; ngày sản xuất 05/08/2026, hạn sử dụng 04/08/2029. Không dùng các mốc này cho hàng hóa thực tế. [Nguồn: SRC-TONER-LABEL; dữ liệu minh họa.]",
+      "fact": "Mã lô minh họa là NL-TONER-260805; ngày sản xuất 05/08/2026, hạn sử dụng 04/08/2029. Không dùng các mốc này cho hàng hóa thực tế. [Nguồn: SRC-TONER-LABEL; dữ liệu minh họa.]",
+      "confidence": "SIMULATION_ONLY",
+      "source_evidence_ids": "[\"EV-TONER-LABEL\"]"
+    },
+    {
+      "kb_id": "KB-TONER-04",
+      "product_id": "P-TONER-DEMO-03",
+      "topic": "Lô sản phẩm đã đi qua những đơn vị nào?",
+      "allowed_answer": "Hành trình giả định: Nori Ingredients → Nori Cosmetics Lab → Nori Test Lab → Nori Export → Nori Việt Nam → kho sàn TMĐT mô phỏng. Chi tiết thời gian được ghi trong tài liệu hành trình. [Nguồn: SRC-TONER-CHAIN; dữ liệu minh họa.]",
+      "fact": "Hành trình giả định: Nori Ingredients → Nori Cosmetics Lab → Nori Test Lab → Nori Export → Nori Việt Nam → kho sàn TMĐT mô phỏng. Chi tiết thời gian được ghi trong tài liệu hành trình. [Nguồn: SRC-TONER-CHAIN; dữ liệu minh họa.]",
+      "confidence": "SIMULATION_ONLY",
+      "source_evidence_ids": "[\"EV-TONER-CHAIN\"]"
+    },
+    {
+      "kb_id": "KB-TONER-05",
+      "product_id": "P-TONER-DEMO-03",
+      "topic": "Tuyên bố về bao bì có bằng chứng gì?",
+      "allowed_answer": "Tài liệu thông số hộp giấy mô phỏng hỗ trợ phần hộp giấy ngoài, không bao gồm chai, nắp hoặc vòi bơm. Khả năng thu gom tại địa phương chưa được ghi nhận. Không thể kết luận toàn bộ bao bì thân thiện môi trường. [Nguồn: SRC-TONER-PACK; dữ liệu minh họa.]",
+      "fact": "Tài liệu thông số hộp giấy mô phỏng hỗ trợ phần hộp giấy ngoài, không bao gồm chai, nắp hoặc vòi bơm. Khả năng thu gom tại địa phương chưa được ghi nhận. Không thể kết luận toàn bộ bao bì thân thiện môi trường. [Nguồn: SRC-TONER-PACK; dữ liệu minh họa.]",
+      "confidence": "SIMULATION_ONLY",
+      "source_evidence_ids": "[\"EV-TONER-PACK\"]"
+    },
+    {
+      "kb_id": "KB-TONER-06",
+      "product_id": "P-TONER-DEMO-03",
+      "topic": "Tuyên bố giảm 30% nhựa có phù hợp không?",
+      "allowed_answer": "Chưa đủ thông tin để kết luận. Tài liệu mô phỏng nói về mục tiêu cho dòng REFILL-DEMO năm 2025, không phải sản phẩm hoặc lô đang xem; thiếu mức nền và số liệu đo. [Nguồn: SRC-TONER-POLICY; dữ liệu minh họa.]",
+      "fact": "Chưa đủ thông tin để kết luận. Tài liệu mô phỏng nói về mục tiêu cho dòng REFILL-DEMO năm 2025, không phải sản phẩm hoặc lô đang xem; thiếu mức nền và số liệu đo. [Nguồn: SRC-TONER-POLICY; dữ liệu minh họa.]",
+      "confidence": "SIMULATION_ONLY",
+      "source_evidence_ids": "[\"EV-TONER-POLICY\"]"
+    },
+    {
+      "kb_id": "KB-TONER-07",
+      "product_id": "P-TONER-DEMO-03",
+      "topic": "Mua qua sàn có chứng minh sản phẩm chính hãng không?",
+      "allowed_answer": "Không. Đơn hàng và tên gian hàng minh họa chỉ mô tả kênh mua, không chứng minh chính hãng. Cần hồ sơ thực và đối chiếu với các bên có trách nhiệm. [Nguồn: SRC-TONER-CHAIN; dữ liệu minh họa.]",
+      "fact": "Không. Đơn hàng và tên gian hàng minh họa chỉ mô tả kênh mua, không chứng minh chính hãng. Cần hồ sơ thực và đối chiếu với các bên có trách nhiệm. [Nguồn: SRC-TONER-CHAIN; dữ liệu minh họa.]",
+      "confidence": "SIMULATION_ONLY",
+      "source_evidence_ids": "[\"EV-TONER-CHAIN\"]"
+    },
+    {
+      "kb_id": "KB-TONER-08",
+      "product_id": "P-TONER-DEMO-03",
+      "topic": "Thông tin nào còn thiếu?",
+      "allowed_answer": "Hồ sơ chưa có chứng từ thực theo lô, xác nhận chuỗi giao nhận, kết quả kiểm nghiệm và căn cứ cho tuyên bố không thử nghiệm trên động vật. Chưa đủ thông tin để kết luận về hàng hóa thật. [Nguồn: SRC-TONER-CHAIN; dữ liệu minh họa.]",
+      "fact": "Hồ sơ chưa có chứng từ thực theo lô, xác nhận chuỗi giao nhận, kết quả kiểm nghiệm và căn cứ cho tuyên bố không thử nghiệm trên động vật. Chưa đủ thông tin để kết luận về hàng hóa thật. [Nguồn: SRC-TONER-CHAIN; dữ liệu minh họa.]",
+      "confidence": "SIMULATION_ONLY",
+      "source_evidence_ids": "[\"EV-TONER-CHAIN\"]"
+    },
+    {
+      "kb_id": "KB-TONER-09",
+      "product_id": "P-TONER-DEMO-03",
+      "topic": "Thành phần sản phẩm là gì?",
+      "allowed_answer": "Thành phần giả định trong nhãn mẫu: Aqua, Glycerin, Panthenol. Đây không phải danh sách INCI đầy đủ; không dùng để đánh giá kích ứng, hiệu quả hay độ phù hợp cho da. [Nguồn: SRC-TONER-LABEL; dữ liệu minh họa.]",
+      "fact": "Thành phần giả định trong nhãn mẫu: Aqua, Glycerin, Panthenol. Đây không phải danh sách INCI đầy đủ; không dùng để đánh giá kích ứng, hiệu quả hay độ phù hợp cho da. [Nguồn: SRC-TONER-LABEL; dữ liệu minh họa.]",
+      "confidence": "SIMULATION_ONLY",
+      "source_evidence_ids": "[\"EV-TONER-LABEL\"]"
+    },
+    {
+      "kb_id": "KB-TONER-10",
+      "product_id": "P-TONER-DEMO-03",
+      "topic": "Ai là nhà nhập khẩu và kênh phân phối?",
+      "allowed_answer": "Trong ví dụ, Nori Việt Nam là nhà nhập khẩu giả định. Gian hàng NORI LAB và kho sàn TMĐT mô phỏng đảm nhiệm khâu phân phối. Không đại diện doanh nghiệp hay sàn thật. [Nguồn: SRC-TONER-CHAIN; dữ liệu minh họa.]",
+      "fact": "Trong ví dụ, Nori Việt Nam là nhà nhập khẩu giả định. Gian hàng NORI LAB và kho sàn TMĐT mô phỏng đảm nhiệm khâu phân phối. Không đại diện doanh nghiệp hay sàn thật. [Nguồn: SRC-TONER-CHAIN; dữ liệu minh họa.]",
+      "confidence": "SIMULATION_ONLY",
+      "source_evidence_ids": "[\"EV-TONER-CHAIN\"]"
+    },
+    {
+      "kb_id": "KB-TONER-11",
+      "product_id": "P-TONER-DEMO-03",
+      "topic": "Mã QR và blockchain có xác thực sản phẩm không?",
+      "allowed_answer": "QR mở đúng hồ sơ minh họa. Chuỗi băm SHA-256 mô phỏng giúp phát hiện dữ liệu bị thay đổi; không tự chứng minh dữ liệu đầu vào đúng, sản phẩm chính hãng hoặc an toàn. Chưa kết nối blockchain thật. [Nguồn: SRC-TONER-CHAIN; dữ liệu minh họa.]",
+      "fact": "QR mở đúng hồ sơ minh họa. Chuỗi băm SHA-256 mô phỏng giúp phát hiện dữ liệu bị thay đổi; không tự chứng minh dữ liệu đầu vào đúng, sản phẩm chính hãng hoặc an toàn. Chưa kết nối blockchain thật. [Nguồn: SRC-TONER-CHAIN; dữ liệu minh họa.]",
+      "confidence": "SIMULATION_ONLY",
+      "source_evidence_ids": "[\"EV-TONER-CHAIN\"]"
+    },
+    {
+      "kb_id": "KB-TONER-12",
+      "product_id": "P-TONER-DEMO-03",
+      "topic": "Giá sản phẩm và giới hạn của trợ lý là gì?",
+      "allowed_answer": "Giá mẫu là 229.000 đ (giá giả định). Trợ lý trả lời mô phỏng từ bộ câu hỏi và tài liệu của hồ sơ; chưa kết nối mô hình AI thật và không tư vấn điều trị hoặc cam kết an toàn. [Nguồn: SRC-TONER-LABEL; dữ liệu minh họa.]",
+      "fact": "Giá mẫu là 229.000 đ (giá giả định). Trợ lý trả lời mô phỏng từ bộ câu hỏi và tài liệu của hồ sơ; chưa kết nối mô hình AI thật và không tư vấn điều trị hoặc cam kết an toàn. [Nguồn: SRC-TONER-LABEL; dữ liệu minh họa.]",
+      "confidence": "SIMULATION_ONLY",
+      "source_evidence_ids": "[\"EV-TONER-LABEL\"]"
+    }
+  ],
+  "sources": [
+    {
+      "source_id": "SRC-TONER-LABEL",
+      "title": "Nhãn và thông tin lô minh họa",
+      "organization": "Nori Cosmetics Lab (giả định)",
+      "url": "/static/documents/toner-label.html",
+      "scope": "Sản phẩm P-TONER-DEMO-03, lô NL-TONER-260805",
+      "checked_at": "2026-08-05",
+      "supported_fact": "Nước cân bằng — 150 ml. Sản xuất tại Hàn Quốc (giả định), ngày 05/08/2026, hạn dùng 04/08/2029. Thành phần minh họa: Aqua, Glycerin, Panthenol. Đây không phải bảng INCI đầy đủ hay hướng dẫn sử dụng sản phẩm thật."
+    },
+    {
+      "source_id": "SRC-TONER-PACK",
+      "title": "Thông số hộp giấy minh họa",
+      "organization": "Nori Packaging (giả định)",
+      "url": "/static/documents/toner-pack.html",
+      "scope": "Hộp giấy ngoài của lô NL-TONER-260805",
+      "checked_at": "2026-08-06",
+      "supported_fact": "Hộp giấy ngoài trong ví dụ dùng giấy không phủ nhựa. Tài liệu chỉ hỗ trợ tuyên bố về hộp giấy trong kịch bản; không áp dụng cho chai, nắp, vòi bơm và không bảo đảm việc thu gom, tái chế tại địa phương."
+    },
+    {
+      "source_id": "SRC-TONER-POLICY",
+      "title": "Kế hoạch giảm nhựa minh họa",
+      "organization": "Nori Packaging (giả định)",
+      "url": "/static/documents/toner-policy.html",
+      "scope": "Dòng REFILL-DEMO năm 2025, không phải lô đang xem",
+      "checked_at": "2025-01-10",
+      "supported_fact": "Tài liệu nêu mục tiêu giảm 30% nhựa cho một dòng bao bì nạp lại. Không có số liệu đo lường, mức nền hay kết quả cho sản phẩm đang xem; chưa đủ thông tin để kết luận."
+    },
+    {
+      "source_id": "SRC-TONER-CHAIN",
+      "title": "Hành trình và đơn hàng minh họa",
+      "organization": "Nori Việt Nam (giả định)",
+      "url": "/static/documents/toner-chain.html",
+      "scope": "Lô NL-TONER-260805; đơn DEMO-ORDER-003",
+      "checked_at": "2026-08-25",
+      "supported_fact": "Nguyên liệu 03/08/2026; sản xuất 05/08; kiểm nghiệm 07/08; xuất khẩu 10/08; nhập khẩu 20/08; giao kho sàn 25/08. Các đơn vị và mốc thời gian đều giả định. Không phải tờ khai hải quan, kết quả kiểm nghiệm hay hóa đơn thực tế."
+    }
+  ],
+  "journeys": [
+    {
+      "sequence_no": "1",
+      "event_id": "TONER-E1",
+      "event_title": "Nguyên liệu (giả định)",
+      "event_date": "2026-08-03",
+      "location": "Nori Ingredients (giả định)",
+      "note": "Nguồn: SRC-TONER-CHAIN. Không phải sự kiện thực tế.",
+      "document_url": "/static/documents/toner-chain.html"
+    },
+    {
+      "sequence_no": "2",
+      "event_id": "TONER-E2",
+      "event_title": "Sản xuất (giả định)",
+      "event_date": "2026-08-05",
+      "location": "Nori Cosmetics Lab (giả định)",
+      "note": "Nguồn: SRC-TONER-CHAIN. Không phải sự kiện thực tế.",
+      "document_url": "/static/documents/toner-chain.html"
+    },
+    {
+      "sequence_no": "3",
+      "event_id": "TONER-E3",
+      "event_title": "Kiểm nghiệm (giả định)",
+      "event_date": "2026-08-07",
+      "location": "Nori Test Lab (giả định)",
+      "note": "Nguồn: SRC-TONER-CHAIN. Không phải sự kiện thực tế.",
+      "document_url": "/static/documents/toner-chain.html"
+    },
+    {
+      "sequence_no": "4",
+      "event_id": "TONER-E4",
+      "event_title": "Xuất khẩu (giả định)",
+      "event_date": "2026-08-10",
+      "location": "Nori Export (giả định)",
+      "note": "Nguồn: SRC-TONER-CHAIN. Không phải sự kiện thực tế.",
+      "document_url": "/static/documents/toner-chain.html"
+    },
+    {
+      "sequence_no": "5",
+      "event_id": "TONER-E5",
+      "event_title": "Nhập khẩu (giả định)",
+      "event_date": "2026-08-20",
+      "location": "Nori Việt Nam (giả định)",
+      "note": "Nguồn: SRC-TONER-CHAIN. Không phải sự kiện thực tế.",
+      "document_url": "/static/documents/toner-chain.html"
+    },
+    {
+      "sequence_no": "6",
+      "event_id": "TONER-E6",
+      "event_title": "Phân phối qua sàn (giả định)",
+      "event_date": "2026-08-25",
+      "location": "Kho sàn TMĐT mô phỏng (giả định)",
+      "note": "Nguồn: SRC-TONER-CHAIN. Không phải sự kiện thực tế.",
+      "document_url": "/static/documents/toner-chain.html"
+    }
+  ],
+  "ledger": [],
+  "simulated_journey": [
+    {
+      "sequence_no": "1",
+      "event_id": "TONER-E1",
+      "event_title": "Nguyên liệu (giả định)",
+      "event_date": "2026-08-03",
+      "location": "Nori Ingredients (giả định)",
+      "note": "Nguồn: SRC-TONER-CHAIN. Không phải sự kiện thực tế.",
+      "document_url": "/static/documents/toner-chain.html"
+    },
+    {
+      "sequence_no": "2",
+      "event_id": "TONER-E2",
+      "event_title": "Sản xuất (giả định)",
+      "event_date": "2026-08-05",
+      "location": "Nori Cosmetics Lab (giả định)",
+      "note": "Nguồn: SRC-TONER-CHAIN. Không phải sự kiện thực tế.",
+      "document_url": "/static/documents/toner-chain.html"
+    },
+    {
+      "sequence_no": "3",
+      "event_id": "TONER-E3",
+      "event_title": "Kiểm nghiệm (giả định)",
+      "event_date": "2026-08-07",
+      "location": "Nori Test Lab (giả định)",
+      "note": "Nguồn: SRC-TONER-CHAIN. Không phải sự kiện thực tế.",
+      "document_url": "/static/documents/toner-chain.html"
+    },
+    {
+      "sequence_no": "4",
+      "event_id": "TONER-E4",
+      "event_title": "Xuất khẩu (giả định)",
+      "event_date": "2026-08-10",
+      "location": "Nori Export (giả định)",
+      "note": "Nguồn: SRC-TONER-CHAIN. Không phải sự kiện thực tế.",
+      "document_url": "/static/documents/toner-chain.html"
+    },
+    {
+      "sequence_no": "5",
+      "event_id": "TONER-E5",
+      "event_title": "Nhập khẩu (giả định)",
+      "event_date": "2026-08-20",
+      "location": "Nori Việt Nam (giả định)",
+      "note": "Nguồn: SRC-TONER-CHAIN. Không phải sự kiện thực tế.",
+      "document_url": "/static/documents/toner-chain.html"
+    },
+    {
+      "sequence_no": "6",
+      "event_id": "TONER-E6",
+      "event_title": "Phân phối qua sàn (giả định)",
+      "event_date": "2026-08-25",
+      "location": "Kho sàn TMĐT mô phỏng (giả định)",
+      "note": "Nguồn: SRC-TONER-CHAIN. Không phải sự kiện thực tế.",
+      "document_url": "/static/documents/toner-chain.html"
+    }
+  ],
+  "simulated_documents": [
+    {
+      "document_type": "Nhãn và hồ sơ sản phẩm",
+      "description": "Thành phần đầy đủ, bên chịu trách nhiệm, hướng dẫn và cảnh báo phù hợp.",
+      "publication_note": "Chưa cung cấp tài liệu thực. Hồ sơ hiện tại chỉ là minh họa."
+    },
+    {
+      "document_type": "Hồ sơ lô sản xuất",
+      "description": "Mã lô, ngày sản xuất, hạn sử dụng và đơn vị sản xuất.",
+      "publication_note": "Chưa cung cấp tài liệu thực. Hồ sơ hiện tại chỉ là minh họa."
+    },
+    {
+      "document_type": "Kết quả kiểm nghiệm",
+      "description": "Kết quả, phương pháp, ngày kiểm nghiệm và phạm vi mẫu.",
+      "publication_note": "Chưa cung cấp tài liệu thực. Hồ sơ hiện tại chỉ là minh họa."
+    },
+    {
+      "document_type": "Hồ sơ nhập khẩu và giao nhận",
+      "description": "Tài liệu liên kết đúng lô với đơn vị nhập khẩu và đơn hàng.",
+      "publication_note": "Chưa cung cấp tài liệu thực. Hồ sơ hiện tại chỉ là minh họa."
+    },
+    {
+      "document_type": "Bằng chứng tuyên bố môi trường",
+      "description": "Tài liệu đúng sản phẩm, đúng thời hạn và phạm vi áp dụng.",
+      "publication_note": "Chưa cung cấp tài liệu thực. Hồ sơ hiện tại chỉ là minh họa."
+    }
+  ],
+  "qr_target_url": "https://caohuyen.work.gd/#detail/P-TONER-DEMO-03"
+}

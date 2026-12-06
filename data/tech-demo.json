@@ -1,0 +1,181 @@
+{
+  "success": true,
+  "banner": "DỮ LIỆU BLOCKCHAIN MÔ PHỎNG — KHÔNG PHẢI CHỨNG TỪ THỰC",
+  "description": "Minh họa chuỗi băm của hành trình mỹ phẩm; không xác thực nguồn dữ liệu đầu vào.",
+  "chain": [
+    {
+      "step": 1,
+      "record_id": "SIM-H01",
+      "event_id": "SIM-E01",
+      "canonical_payload": "{\"case_id\":\"SIM-COSMETICS-2026-01\",\"event_date\":\"2026-08-05\",\"event_id\":\"SIM-E01\",\"event_type\":\"SAN_XUAT\",\"location\":\"Nori Cosmetics Lab (giả định)\",\"title\":\"Sản xuất mỹ phẩm giả định\"}",
+      "previous_hash": "GENESIS_SHA256_SIM_ONLY",
+      "sha256": "929f764c612224b62ddbbd87aae0d1b2d852b884fd06430cc0facba2551d2ab2",
+      "local_hash_verified": "True",
+      "onchain_verified": "False",
+      "blockchain_network": "",
+      "transaction_hash": "",
+      "verification_method": "SHA256(previous_hash + \"|\" + canonical_payload)"
+    },
+    {
+      "step": 2,
+      "record_id": "SIM-H02",
+      "event_id": "SIM-E02",
+      "canonical_payload": "{\"case_id\":\"SIM-COSMETICS-2026-01\",\"event_date\":\"2026-08-07\",\"event_id\":\"SIM-E02\",\"event_type\":\"KIEM_NGHIEM\",\"location\":\"Cơ sở giả định B\",\"title\":\"Kiểm nghiệm và đóng gói giả định\"}",
+      "previous_hash": "929f764c612224b62ddbbd87aae0d1b2d852b884fd06430cc0facba2551d2ab2",
+      "sha256": "079dc813402980078c52a98b9eec4780d7fb386cb4a3a5a5ed75afab5f14be99",
+      "local_hash_verified": "True",
+      "onchain_verified": "False",
+      "blockchain_network": "",
+      "transaction_hash": "",
+      "verification_method": "SHA256(previous_hash + \"|\" + canonical_payload)"
+    },
+    {
+      "step": 3,
+      "record_id": "SIM-H03",
+      "event_id": "SIM-E03",
+      "canonical_payload": "{\"case_id\":\"SIM-COSMETICS-2026-01\",\"event_date\":\"2026-08-10\",\"event_id\":\"SIM-E03\",\"event_type\":\"XUAT_KHAU\",\"location\":\"Nori Export (giả định)\",\"title\":\"Giao hàng xuất khẩu giả định\"}",
+      "previous_hash": "079dc813402980078c52a98b9eec4780d7fb386cb4a3a5a5ed75afab5f14be99",
+      "sha256": "9a42dcf484af2c035ccb109a1ca7700f675864278dad4703c78c371dd937b2d5",
+      "local_hash_verified": "True",
+      "onchain_verified": "False",
+      "blockchain_network": "",
+      "transaction_hash": "",
+      "verification_method": "SHA256(previous_hash + \"|\" + canonical_payload)"
+    },
+    {
+      "step": 4,
+      "record_id": "SIM-H04",
+      "event_id": "SIM-E04",
+      "canonical_payload": "{\"case_id\":\"SIM-COSMETICS-2026-01\",\"event_date\":\"2026-08-20\",\"event_id\":\"SIM-E04\",\"event_type\":\"NHAP_KHAU\",\"location\":\"Nori Việt Nam (giả định)\",\"title\":\"Tiếp nhận nhập khẩu giả định\"}",
+      "previous_hash": "9a42dcf484af2c035ccb109a1ca7700f675864278dad4703c78c371dd937b2d5",
+      "sha256": "962a6ee49afdb9843b6016931139bbb41a2ba125f185d8d8d78df56e24333519",
+      "local_hash_verified": "True",
+      "onchain_verified": "False",
+      "blockchain_network": "",
+      "transaction_hash": "",
+      "verification_method": "SHA256(previous_hash + \"|\" + canonical_payload)"
+    },
+    {
+      "step": 5,
+      "record_id": "SIM-H05",
+      "event_id": "SIM-E05",
+      "canonical_payload": "{\"case_id\":\"SIM-COSMETICS-2026-01\",\"event_date\":\"2026-08-25\",\"event_id\":\"SIM-E05\",\"event_type\":\"PHAN_PHOI\",\"location\":\"Kho sàn giả định E\",\"title\":\"Giao kho sàn TMĐT mô phỏng\"}",
+      "previous_hash": "962a6ee49afdb9843b6016931139bbb41a2ba125f185d8d8d78df56e24333519",
+      "sha256": "0fdfbed754ccc17d59c368d9e44b6ec38809878a32adad2d20b024d6f0db524e",
+      "local_hash_verified": "True",
+      "onchain_verified": "False",
+      "blockchain_network": "",
+      "transaction_hash": "",
+      "verification_method": "SHA256(previous_hash + \"|\" + canonical_payload)"
+    }
+  ],
+  "hash_chain": [
+    {
+      "step": 1,
+      "record_id": "SIM-H01",
+      "event_id": "SIM-E01",
+      "canonical_payload": "{\"case_id\":\"SIM-COSMETICS-2026-01\",\"event_date\":\"2026-08-05\",\"event_id\":\"SIM-E01\",\"event_type\":\"SAN_XUAT\",\"location\":\"Nori Cosmetics Lab (giả định)\",\"title\":\"Sản xuất mỹ phẩm giả định\"}",
+      "previous_hash": "GENESIS_SHA256_SIM_ONLY",
+      "sha256": "929f764c612224b62ddbbd87aae0d1b2d852b884fd06430cc0facba2551d2ab2",
+      "local_hash_verified": "True",
+      "onchain_verified": "False",
+      "blockchain_network": "",
+      "transaction_hash": "",
+      "verification_method": "SHA256(previous_hash + \"|\" + canonical_payload)"
+    },
+    {
+      "step": 2,
+      "record_id": "SIM-H02",
+      "event_id": "SIM-E02",
+      "canonical_payload": "{\"case_id\":\"SIM-COSMETICS-2026-01\",\"event_date\":\"2026-08-07\",\"event_id\":\"SIM-E02\",\"event_type\":\"KIEM_NGHIEM\",\"location\":\"Cơ sở giả định B\",\"title\":\"Kiểm nghiệm và đóng gói giả định\"}",
+      "previous_hash": "929f764c612224b62ddbbd87aae0d1b2d852b884fd06430cc0facba2551d2ab2",
+      "sha256": "079dc813402980078c52a98b9eec4780d7fb386cb4a3a5a5ed75afab5f14be99",
+      "local_hash_verified": "True",
+      "onchain_verified": "False",
+      "blockchain_network": "",
+      "transaction_hash": "",
+      "verification_method": "SHA256(previous_hash + \"|\" + canonical_payload)"
+    },
+    {
+      "step": 3,
+      "record_id": "SIM-H03",
+      "event_id": "SIM-E03",
+      "canonical_payload": "{\"case_id\":\"SIM-COSMETICS-2026-01\",\"event_date\":\"2026-08-10\",\"event_id\":\"SIM-E03\",\"event_type\":\"XUAT_KHAU\",\"location\":\"Nori Export (giả định)\",\"title\":\"Giao hàng xuất khẩu giả định\"}",
+      "previous_hash": "079dc813402980078c52a98b9eec4780d7fb386cb4a3a5a5ed75afab5f14be99",
+      "sha256": "9a42dcf484af2c035ccb109a1ca7700f675864278dad4703c78c371dd937b2d5",
+      "local_hash_verified": "True",
+      "onchain_verified": "False",
+      "blockchain_network": "",
+      "transaction_hash": "",
+      "verification_method": "SHA256(previous_hash + \"|\" + canonical_payload)"
+    },
+    {
+      "step": 4,
+      "record_id": "SIM-H04",
+      "event_id": "SIM-E04",
+      "canonical_payload": "{\"case_id\":\"SIM-COSMETICS-2026-01\",\"event_date\":\"2026-08-20\",\"event_id\":\"SIM-E04\",\"event_type\":\"NHAP_KHAU\",\"location\":\"Nori Việt Nam (giả định)\",\"title\":\"Tiếp nhận nhập khẩu giả định\"}",
+      "previous_hash": "9a42dcf484af2c035ccb109a1ca7700f675864278dad4703c78c371dd937b2d5",
+      "sha256": "962a6ee49afdb9843b6016931139bbb41a2ba125f185d8d8d78df56e24333519",
+      "local_hash_verified": "True",
+      "onchain_verified": "False",
+      "blockchain_network": "",
+      "transaction_hash": "",
+      "verification_method": "SHA256(previous_hash + \"|\" + canonical_payload)"
+    },
+    {
+      "step": 5,
+      "record_id": "SIM-H05",
+      "event_id": "SIM-E05",
+      "canonical_payload": "{\"case_id\":\"SIM-COSMETICS-2026-01\",\"event_date\":\"2026-08-25\",\"event_id\":\"SIM-E05\",\"event_type\":\"PHAN_PHOI\",\"location\":\"Kho sàn giả định E\",\"title\":\"Giao kho sàn TMĐT mô phỏng\"}",
+      "previous_hash": "962a6ee49afdb9843b6016931139bbb41a2ba125f185d8d8d78df56e24333519",
+      "sha256": "0fdfbed754ccc17d59c368d9e44b6ec38809878a32adad2d20b024d6f0db524e",
+      "local_hash_verified": "True",
+      "onchain_verified": "False",
+      "blockchain_network": "",
+      "transaction_hash": "",
+      "verification_method": "SHA256(previous_hash + \"|\" + canonical_payload)"
+    }
+  ],
+  "events": [
+    {
+      "case_id": "SIM-COSMETICS-2026-01",
+      "event_date": "2026-08-05",
+      "event_id": "SIM-E01",
+      "event_type": "SAN_XUAT",
+      "location": "Nori Cosmetics Lab (giả định)",
+      "title": "Sản xuất mỹ phẩm giả định"
+    },
+    {
+      "case_id": "SIM-COSMETICS-2026-01",
+      "event_date": "2026-08-07",
+      "event_id": "SIM-E02",
+      "event_type": "KIEM_NGHIEM",
+      "location": "Cơ sở giả định B",
+      "title": "Kiểm nghiệm và đóng gói giả định"
+    },
+    {
+      "case_id": "SIM-COSMETICS-2026-01",
+      "event_date": "2026-08-10",
+      "event_id": "SIM-E03",
+      "event_type": "XUAT_KHAU",
+      "location": "Nori Export (giả định)",
+      "title": "Giao hàng xuất khẩu giả định"
+    },
+    {
+      "case_id": "SIM-COSMETICS-2026-01",
+      "event_date": "2026-08-20",
+      "event_id": "SIM-E04",
+      "event_type": "NHAP_KHAU",
+      "location": "Nori Việt Nam (giả định)",
+      "title": "Tiếp nhận nhập khẩu giả định"
+    },
+    {
+      "case_id": "SIM-COSMETICS-2026-01",
+      "event_date": "2026-08-25",
+      "event_id": "SIM-E05",
+      "event_type": "PHAN_PHOI",
+      "location": "Kho sàn giả định E",
+      "title": "Giao kho sàn TMĐT mô phỏng"
+    }
+  ]
+}

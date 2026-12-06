@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 440">
+<defs><linearGradient id="bg"><stop stop-color="#fff4f6"/><stop offset="1" stop-color="#efd0dc"/></linearGradient><linearGradient id="glass"><stop stop-color="#cb8fa8"/><stop offset=".4" stop-color="#f9e4ec"/><stop offset="1" stop-color="#d5a2b7"/></linearGradient><linearGradient id="jar"><stop stop-color="#f9e9ef"/><stop offset="1" stop-color="#daaabd"/></linearGradient><filter id="shadow"><feDropShadow dx="12" dy="17" stdDeviation="14" flood-color="#64364c" flood-opacity=".15"/></filter></defs>
+<rect width="1600" height="440" fill="url(#bg)"/><ellipse cx="1320" cy="85" rx="265" ry="265" fill="#fff7fa" opacity=".6"/>
+<path d="M790 440 Q1010 165 1600 268 V440Z" fill="#f8e7ee"/><ellipse cx="1220" cy="394" rx="330" ry="20" fill="#d4a7b9" opacity=".23"/>
+<g filter="url(#shadow)">
+<path d="M1375 125h120l-12 220h-96Z" fill="url(#jar)"/><path d="M1375 126h120" stroke="#d9b0c1" stroke-width="7"/><rect x="1386" y="345" width="98" height="29" rx="5" fill="#fff8f7"/>
+<rect x="1050" y="142" width="157" height="227" rx="22" fill="url(#glass)"/><rect x="1081" y="98" width="96" height="50" rx="9" fill="#fff8f5"/><rect x="1104" y="44" width="50" height="61" rx="24" fill="#75485c"/>
+<rect x="1210" y="276" width="190" height="100" rx="25" fill="url(#jar)"/><rect x="1204" y="252" width="202" height="34" rx="12" fill="#fff9f8"/>
+</g>
+<g text-anchor="middle" fill="#704456" font-family="Georgia,serif"><text x="1128" y="225" font-size="22" letter-spacing="3">NORI LAB</text><text x="1128" y="262" font-size="14">Dew Serum</text><text x="1128" y="318" font-size="11">30 ml · DEMO</text><text x="1305" y="316" font-size="20" letter-spacing="2">NORI LAB</text><text x="1305" y="344" font-size="13">Cloud Cream</text><text x="1435" y="212" font-size="15" letter-spacing="2">NORI LAB</text><text x="1435" y="246" font-size="12">Gentle Cleanser</text></g>
+<g fill="none" stroke="#b78499" stroke-width="1.4" opacity=".45"><circle cx="980" cy="136" r="32"/><path d="M960 320q-35-35-65 0q35 35 65 0Z M958 322q35-35 65 0q-35 35-65 0Z M960 320q-30-45 0-65q30 20 0 65Z"/></g>
+<text x="1315" y="421" text-anchor="middle" font-size="10" letter-spacing="2" font-family="sans-serif" fill="#8a6071">BAO BÌ MINH HỌA · THƯƠNG HIỆU GIẢ ĐỊNH</text>
+</svg>

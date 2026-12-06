@@ -1,0 +1,2859 @@
+{
+  "success": true,
+  "base_url": "https://caohuyen.work.gd",
+  "products": [
+    {
+      "product_id": "P-SERUM-DEMO-01",
+      "display_name": "Serum cấp ẩm NORI LAB · 30 ml",
+      "brand": "NORI LAB (giả định)",
+      "category": "Serum cấp ẩm",
+      "characteristics": "Tên dòng minh họa: Dew Serum. Thông tin dùng để đọc hồ sơ, không khẳng định hiệu quả sử dụng.",
+      "description": "Dữ liệu minh họa: thương hiệu, sản phẩm, đơn vị, giá, mã lô và tài liệu đều giả định; không phải hồ sơ xác minh hàng hóa thực tế.",
+      "assumed_country_of_origin": "Hàn Quốc (giả định)",
+      "origin_iso2": "KR",
+      "manufacturer_display": "Nori Cosmetics Lab, Seoul (giả định)",
+      "importer_display": "Nori Việt Nam (giả định)",
+      "retailer_display": "Gian hàng NORI LAB · Sàn TMĐT mô phỏng",
+      "packaging_demo": "30 ml",
+      "price_display": "289.000 đ (giá giả định)",
+      "image_url": "/static/images/serum.svg",
+      "image_alt": "Bao bì Serum cấp ẩm minh họa, không phải ảnh hàng hóa thực",
+      "profile_type": "COSMETICS_DEMO",
+      "featured": true,
+      "slug": "serum-nori-lab-demo",
+      "primary_lot_id": "NL-SERUM-260805",
+      "manufactured_at": "2026-08-05",
+      "expires_at": "2029-08-04",
+      "ingredients_demo": "Aqua, Glycerin, Sodium Hyaluronate",
+      "consumer_banner": "Dữ liệu minh họa: thương hiệu, sản phẩm, đơn vị, giá, mã lô và tài liệu đều giả định; không phải hồ sơ xác minh hàng hóa thực tế.",
+      "simulation_notice": "Dữ liệu minh họa: thương hiệu, sản phẩm, đơn vị, giá, mã lô và tài liệu đều giả định; không phải hồ sơ xác minh hàng hóa thực tế.",
+      "qr_target": "https://caohuyen.work.gd/#detail/P-SERUM-DEMO-01",
+      "updated_at": "2026-11-19"
+    },
+    {
+      "product_id": "P-CREAM-DEMO-02",
+      "display_name": "Kem dưỡng ẩm NORI LAB · 50 g",
+      "brand": "NORI LAB (giả định)",
+      "category": "Kem dưỡng ẩm",
+      "characteristics": "Tên dòng minh họa: Cloud Cream. Thông tin dùng để đọc hồ sơ, không khẳng định hiệu quả sử dụng.",
+      "description": "Dữ liệu minh họa: thương hiệu, sản phẩm, đơn vị, giá, mã lô và tài liệu đều giả định; không phải hồ sơ xác minh hàng hóa thực tế.",
+      "assumed_country_of_origin": "Hàn Quốc (giả định)",
+      "origin_iso2": "KR",
+      "manufacturer_display": "Nori Cosmetics Lab, Seoul (giả định)",
+      "importer_display": "Nori Việt Nam (giả định)",
+      "retailer_display": "Gian hàng NORI LAB · Sàn TMĐT mô phỏng",
+      "packaging_demo": "50 g",
+      "price_display": "329.000 đ (giá giả định)",
+      "image_url": "/static/images/cream.svg",
+      "image_alt": "Bao bì Kem dưỡng ẩm minh họa, không phải ảnh hàng hóa thực",
+      "profile_type": "COSMETICS_DEMO",
+      "featured": true,
+      "slug": "cream-nori-lab-demo",
+      "primary_lot_id": "NL-CREAM-260805",
+      "manufactured_at": "2026-08-05",
+      "expires_at": "2029-08-04",
+      "ingredients_demo": "Aqua, Glycerin, Squalane",
+      "consumer_banner": "Dữ liệu minh họa: thương hiệu, sản phẩm, đơn vị, giá, mã lô và tài liệu đều giả định; không phải hồ sơ xác minh hàng hóa thực tế.",
+      "simulation_notice": "Dữ liệu minh họa: thương hiệu, sản phẩm, đơn vị, giá, mã lô và tài liệu đều giả định; không phải hồ sơ xác minh hàng hóa thực tế.",
+      "qr_target": "https://caohuyen.work.gd/#detail/P-CREAM-DEMO-02",
+      "updated_at": "2026-11-19"
+    },
+    {
+      "product_id": "P-TONER-DEMO-03",
+      "display_name": "Nước cân bằng NORI LAB · 150 ml",
+      "brand": "NORI LAB (giả định)",
+      "category": "Nước cân bằng",
+      "characteristics": "Tên dòng minh họa: Soft Toner. Thông tin dùng để đọc hồ sơ, không khẳng định hiệu quả sử dụng.",
+      "description": "Dữ liệu minh họa: thương hiệu, sản phẩm, đơn vị, giá, mã lô và tài liệu đều giả định; không phải hồ sơ xác minh hàng hóa thực tế.",
+      "assumed_country_of_origin": "Hàn Quốc (giả định)",
+      "origin_iso2": "KR",
+      "manufacturer_display": "Nori Cosmetics Lab, Seoul (giả định)",
+      "importer_display": "Nori Việt Nam (giả định)",
+      "retailer_display": "Gian hàng NORI LAB · Sàn TMĐT mô phỏng",
+      "packaging_demo": "150 ml",
+      "price_display": "229.000 đ (giá giả định)",
+      "image_url": "/static/images/toner.svg",
+      "image_alt": "Bao bì Nước cân bằng minh họa, không phải ảnh hàng hóa thực",
+      "profile_type": "COSMETICS_DEMO",
+      "featured": false,
+      "slug": "toner-nori-lab-demo",
+      "primary_lot_id": "NL-TONER-260805",
+      "manufactured_at": "2026-08-05",
+      "expires_at": "2029-08-04",
+      "ingredients_demo": "Aqua, Glycerin, Panthenol",
+      "consumer_banner": "Dữ liệu minh họa: thương hiệu, sản phẩm, đơn vị, giá, mã lô và tài liệu đều giả định; không phải hồ sơ xác minh hàng hóa thực tế.",
+      "simulation_notice": "Dữ liệu minh họa: thương hiệu, sản phẩm, đơn vị, giá, mã lô và tài liệu đều giả định; không phải hồ sơ xác minh hàng hóa thực tế.",
+      "qr_target": "https://caohuyen.work.gd/#detail/P-TONER-DEMO-03",
+      "updated_at": "2026-11-19"
+    },
+    {
+      "product_id": "P-CLEANSER-DEMO-04",
+      "display_name": "Sữa rửa mặt NORI LAB · 120 ml",
+      "brand": "NORI LAB (giả định)",
+      "category": "Sữa rửa mặt",
+      "characteristics": "Tên dòng minh họa: Gentle Cleanser. Thông tin dùng để đọc hồ sơ, không khẳng định hiệu quả sử dụng.",
+      "description": "Dữ liệu minh họa: thương hiệu, sản phẩm, đơn vị, giá, mã lô và tài liệu đều giả định; không phải hồ sơ xác minh hàng hóa thực tế.",
+      "assumed_country_of_origin": "Hàn Quốc (giả định)",
+      "origin_iso2": "KR",
+      "manufacturer_display": "Nori Cosmetics Lab, Seoul (giả định)",
+      "importer_display": "Nori Việt Nam (giả định)",
+      "retailer_display": "Gian hàng NORI LAB · Sàn TMĐT mô phỏng",
+      "packaging_demo": "120 ml",
+      "price_display": "199.000 đ (giá giả định)",
+      "image_url": "/static/images/cleanser.svg",
+      "image_alt": "Bao bì Sữa rửa mặt minh họa, không phải ảnh hàng hóa thực",
+      "profile_type": "COSMETICS_DEMO",
+      "featured": false,
+      "slug": "cleanser-nori-lab-demo",
+      "primary_lot_id": "NL-CLEANSER-260805",
+      "manufactured_at": "2026-08-05",
+      "expires_at": "2029-08-04",
+      "ingredients_demo": "Aqua, Glycerin, Cocamidopropyl Betaine",
+      "consumer_banner": "Dữ liệu minh họa: thương hiệu, sản phẩm, đơn vị, giá, mã lô và tài liệu đều giả định; không phải hồ sơ xác minh hàng hóa thực tế.",
+      "simulation_notice": "Dữ liệu minh họa: thương hiệu, sản phẩm, đơn vị, giá, mã lô và tài liệu đều giả định; không phải hồ sơ xác minh hàng hóa thực tế.",
+      "qr_target": "https://caohuyen.work.gd/#detail/P-CLEANSER-DEMO-04",
+      "updated_at": "2026-11-19"
+    },
+    {
+      "product_id": "P-OIL-DEMO-05",
+      "display_name": "Dầu tẩy trang NORI LAB · 150 ml",
+      "brand": "NORI LAB (giả định)",
+      "category": "Dầu tẩy trang",
+      "characteristics": "Tên dòng minh họa: Silk Cleansing Oil. Thông tin dùng để đọc hồ sơ, không khẳng định hiệu quả sử dụng.",
+      "description": "Dữ liệu minh họa: thương hiệu, sản phẩm, đơn vị, giá, mã lô và tài liệu đều giả định; không phải hồ sơ xác minh hàng hóa thực tế.",
+      "assumed_country_of_origin": "Hàn Quốc (giả định)",
+      "origin_iso2": "KR",
+      "manufacturer_display": "Nori Cosmetics Lab, Seoul (giả định)",
+      "importer_display": "Nori Việt Nam (giả định)",
+      "retailer_display": "Gian hàng NORI LAB · Sàn TMĐT mô phỏng",
+      "packaging_demo": "150 ml",
+      "price_display": "259.000 đ (giá giả định)",
+      "image_url": "/static/images/oil.svg",
+      "image_alt": "Bao bì Dầu tẩy trang minh họa, không phải ảnh hàng hóa thực",
+      "profile_type": "COSMETICS_DEMO",
+      "featured": false,
+      "slug": "oil-nori-lab-demo",
+      "primary_lot_id": "NL-OIL-260805",
+      "manufactured_at": "2026-08-05",
+      "expires_at": "2029-08-04",
+      "ingredients_demo": "Caprylic/Capric Triglyceride, Polyglyceryl-4 Oleate",
+      "consumer_banner": "Dữ liệu minh họa: thương hiệu, sản phẩm, đơn vị, giá, mã lô và tài liệu đều giả định; không phải hồ sơ xác minh hàng hóa thực tế.",
+      "simulation_notice": "Dữ liệu minh họa: thương hiệu, sản phẩm, đơn vị, giá, mã lô và tài liệu đều giả định; không phải hồ sơ xác minh hàng hóa thực tế.",
+      "qr_target": "https://caohuyen.work.gd/#detail/P-OIL-DEMO-05",
+      "updated_at": "2026-11-19"
+    },
+    {
+      "product_id": "P-LIP-DEMO-06",
+      "display_name": "Son tint NORI LAB · 4 g",
+      "brand": "NORI LAB (giả định)",
+      "category": "Son tint",
+      "characteristics": "Tên dòng minh họa: Rose Lip Tint. Thông tin dùng để đọc hồ sơ, không khẳng định hiệu quả sử dụng.",
+      "description": "Dữ liệu minh họa: thương hiệu, sản phẩm, đơn vị, giá, mã lô và tài liệu đều giả định; không phải hồ sơ xác minh hàng hóa thực tế.",
+      "assumed_country_of_origin": "Hàn Quốc (giả định)",
+      "origin_iso2": "KR",
+      "manufacturer_display": "Nori Cosmetics Lab, Seoul (giả định)",
+      "importer_display": "Nori Việt Nam (giả định)",
+      "retailer_display": "Gian hàng NORI LAB · Sàn TMĐT mô phỏng",
+      "packaging_demo": "4 g",
+      "price_display": "219.000 đ (giá giả định)",
+      "image_url": "/static/images/lip.svg",
+      "image_alt": "Bao bì Son tint minh họa, không phải ảnh hàng hóa thực",
+      "profile_type": "COSMETICS_DEMO",
+      "featured": false,
+      "slug": "lip-nori-lab-demo",
+      "primary_lot_id": "NL-LIP-260805",
+      "manufactured_at": "2026-08-05",
+      "expires_at": "2029-08-04",
+      "ingredients_demo": "Dimethicone, CI 77491, CI 77492",
+      "consumer_banner": "Dữ liệu minh họa: thương hiệu, sản phẩm, đơn vị, giá, mã lô và tài liệu đều giả định; không phải hồ sơ xác minh hàng hóa thực tế.",
+      "simulation_notice": "Dữ liệu minh họa: thương hiệu, sản phẩm, đơn vị, giá, mã lô và tài liệu đều giả định; không phải hồ sơ xác minh hàng hóa thực tế.",
+      "qr_target": "https://caohuyen.work.gd/#detail/P-LIP-DEMO-06",
+      "updated_at": "2026-11-19"
+    },
+    {
+      "product_id": "P-BLUSH-DEMO-07",
+      "display_name": "Phấn má NORI LAB · 5 g",
+      "brand": "NORI LAB (giả định)",
+      "category": "Phấn má",
+      "characteristics": "Tên dòng minh họa: Petal Blush. Thông tin dùng để đọc hồ sơ, không khẳng định hiệu quả sử dụng.",
+      "description": "Dữ liệu minh họa: thương hiệu, sản phẩm, đơn vị, giá, mã lô và tài liệu đều giả định; không phải hồ sơ xác minh hàng hóa thực tế.",
+      "assumed_country_of_origin": "Hàn Quốc (giả định)",
+      "origin_iso2": "KR",
+      "manufacturer_display": "Nori Cosmetics Lab, Seoul (giả định)",
+      "importer_display": "Nori Việt Nam (giả định)",
+      "retailer_display": "Gian hàng NORI LAB · Sàn TMĐT mô phỏng",
+      "packaging_demo": "5 g",
+      "price_display": "249.000 đ (giá giả định)",
+      "image_url": "/static/images/blush.svg",
+      "image_alt": "Bao bì Phấn má minh họa, không phải ảnh hàng hóa thực",
+      "profile_type": "COSMETICS_DEMO",
+      "featured": false,
+      "slug": "blush-nori-lab-demo",
+      "primary_lot_id": "NL-BLUSH-260805",
+      "manufactured_at": "2026-08-05",
+      "expires_at": "2029-08-04",
+      "ingredients_demo": "Mica, Silica, CI 77491",
+      "consumer_banner": "Dữ liệu minh họa: thương hiệu, sản phẩm, đơn vị, giá, mã lô và tài liệu đều giả định; không phải hồ sơ xác minh hàng hóa thực tế.",
+      "simulation_notice": "Dữ liệu minh họa: thương hiệu, sản phẩm, đơn vị, giá, mã lô và tài liệu đều giả định; không phải hồ sơ xác minh hàng hóa thực tế.",
+      "qr_target": "https://caohuyen.work.gd/#detail/P-BLUSH-DEMO-07",
+      "updated_at": "2026-11-19"
+    },
+    {
+      "product_id": "P-MASK-DEMO-08",
+      "display_name": "Mặt nạ dưỡng ẩm NORI LAB · 25 ml",
+      "brand": "NORI LAB (giả định)",
+      "category": "Mặt nạ dưỡng ẩm",
+      "characteristics": "Tên dòng minh họa: Dew Sheet Mask. Thông tin dùng để đọc hồ sơ, không khẳng định hiệu quả sử dụng.",
+      "description": "Dữ liệu minh họa: thương hiệu, sản phẩm, đơn vị, giá, mã lô và tài liệu đều giả định; không phải hồ sơ xác minh hàng hóa thực tế.",
+      "assumed_country_of_origin": "Hàn Quốc (giả định)",
+      "origin_iso2": "KR",
+      "manufacturer_display": "Nori Cosmetics Lab, Seoul (giả định)",
+      "importer_display": "Nori Việt Nam (giả định)",
+      "retailer_display": "Gian hàng NORI LAB · Sàn TMĐT mô phỏng",
+      "packaging_demo": "25 ml",
+      "price_display": "89.000 đ (giá giả định)",
+      "image_url": "/static/images/mask.svg",
+      "image_alt": "Bao bì Mặt nạ dưỡng ẩm minh họa, không phải ảnh hàng hóa thực",
+      "profile_type": "COSMETICS_DEMO",
+      "featured": false,
+      "slug": "mask-nori-lab-demo",
+      "primary_lot_id": "NL-MASK-260805",
+      "manufactured_at": "2026-08-05",
+      "expires_at": "2029-08-04",
+      "ingredients_demo": "Aqua, Glycerin, Panthenol",
+      "consumer_banner": "Dữ liệu minh họa: thương hiệu, sản phẩm, đơn vị, giá, mã lô và tài liệu đều giả định; không phải hồ sơ xác minh hàng hóa thực tế.",
+      "simulation_notice": "Dữ liệu minh họa: thương hiệu, sản phẩm, đơn vị, giá, mã lô và tài liệu đều giả định; không phải hồ sơ xác minh hàng hóa thực tế.",
+      "qr_target": "https://caohuyen.work.gd/#detail/P-MASK-DEMO-08",
+      "updated_at": "2026-11-19"
+    },
+    {
+      "product_id": "P-LOTION-DEMO-09",
+      "display_name": "Sữa dưỡng thể NORI LAB · 250 ml",
+      "brand": "NORI LAB (giả định)",
+      "category": "Sữa dưỡng thể",
+      "characteristics": "Tên dòng minh họa: Velvet Body Lotion. Thông tin dùng để đọc hồ sơ, không khẳng định hiệu quả sử dụng.",
+      "description": "Dữ liệu minh họa: thương hiệu, sản phẩm, đơn vị, giá, mã lô và tài liệu đều giả định; không phải hồ sơ xác minh hàng hóa thực tế.",
+      "assumed_country_of_origin": "Hàn Quốc (giả định)",
+      "origin_iso2": "KR",
+      "manufacturer_display": "Nori Cosmetics Lab, Seoul (giả định)",
+      "importer_display": "Nori Việt Nam (giả định)",
+      "retailer_display": "Gian hàng NORI LAB · Sàn TMĐT mô phỏng",
+      "packaging_demo": "250 ml",
+      "price_display": "279.000 đ (giá giả định)",
+      "image_url": "/static/images/lotion.svg",
+      "image_alt": "Bao bì Sữa dưỡng thể minh họa, không phải ảnh hàng hóa thực",
+      "profile_type": "COSMETICS_DEMO",
+      "featured": false,
+      "slug": "lotion-nori-lab-demo",
+      "primary_lot_id": "NL-LOTION-260805",
+      "manufactured_at": "2026-08-05",
+      "expires_at": "2029-08-04",
+      "ingredients_demo": "Aqua, Glycerin, Butyrospermum Parkii Butter",
+      "consumer_banner": "Dữ liệu minh họa: thương hiệu, sản phẩm, đơn vị, giá, mã lô và tài liệu đều giả định; không phải hồ sơ xác minh hàng hóa thực tế.",
+      "simulation_notice": "Dữ liệu minh họa: thương hiệu, sản phẩm, đơn vị, giá, mã lô và tài liệu đều giả định; không phải hồ sơ xác minh hàng hóa thực tế.",
+      "qr_target": "https://caohuyen.work.gd/#detail/P-LOTION-DEMO-09",
+      "updated_at": "2026-11-19"
+    }
+  ],
+  "qa_list": [
+    {
+      "qa_id": "QA-SERUM-01",
+      "product_id": "P-SERUM-DEMO-01",
+      "user_question": "Sản phẩm này là gì?",
+      "recommended_answer": "Đây là Serum cấp ẩm NORI LAB, quy cách 30 ml, tên dòng Dew Serum. NORI LAB là thương hiệu giả định trong bản mẫu. [Nguồn: SRC-SERUM-LABEL; dữ liệu minh họa.]",
+      "demo_only": "True",
+      "source_policy": "SIMULATION_ONLY"
+    },
+    {
+      "qa_id": "QA-SERUM-02",
+      "product_id": "P-SERUM-DEMO-01",
+      "user_question": "Sản phẩm này được sản xuất ở đâu?",
+      "recommended_answer": "Trong kịch bản, sản phẩm được sản xuất tại Nori Cosmetics Lab ở Seoul, Hàn Quốc. Đây là xuất xứ giả định, chưa có hồ sơ sản xuất thực tế để xác minh. [Nguồn: SRC-SERUM-LABEL; dữ liệu minh họa.]",
+      "demo_only": "True",
+      "source_policy": "SIMULATION_ONLY"
+    },
+    {
+      "qa_id": "QA-SERUM-03",
+      "product_id": "P-SERUM-DEMO-01",
+      "user_question": "Mã lô, ngày sản xuất và hạn sử dụng là gì?",
+      "recommended_answer": "Mã lô minh họa là NL-SERUM-260805; ngày sản xuất 05/08/2026, hạn sử dụng 04/08/2029. Không dùng các mốc này cho hàng hóa thực tế. [Nguồn: SRC-SERUM-LABEL; dữ liệu minh họa.]",
+      "demo_only": "True",
+      "source_policy": "SIMULATION_ONLY"
+    },
+    {
+      "qa_id": "QA-SERUM-04",
+      "product_id": "P-SERUM-DEMO-01",
+      "user_question": "Lô sản phẩm đã đi qua những đơn vị nào?",
+      "recommended_answer": "Hành trình giả định: Nori Ingredients → Nori Cosmetics Lab → Nori Test Lab → Nori Export → Nori Việt Nam → kho sàn TMĐT mô phỏng. Chi tiết thời gian được ghi trong tài liệu hành trình. [Nguồn: SRC-SERUM-CHAIN; dữ liệu minh họa.]",
+      "demo_only": "True",
+      "source_policy": "SIMULATION_ONLY"
+    },
+    {
+      "qa_id": "QA-SERUM-05",
+      "product_id": "P-SERUM-DEMO-01",
+      "user_question": "Tuyên bố về bao bì có bằng chứng gì?",
+      "recommended_answer": "Tài liệu thông số hộp giấy mô phỏng hỗ trợ phần hộp giấy ngoài, không bao gồm chai, nắp hoặc vòi bơm. Khả năng thu gom tại địa phương chưa được ghi nhận. Không thể kết luận toàn bộ bao bì thân thiện môi trường. [Nguồn: SRC-SERUM-PACK; dữ liệu minh họa.]",
+      "demo_only": "True",
+      "source_policy": "SIMULATION_ONLY"
+    },
+    {
+      "qa_id": "QA-SERUM-06",
+      "product_id": "P-SERUM-DEMO-01",
+      "user_question": "Tuyên bố giảm 30% nhựa có phù hợp không?",
+      "recommended_answer": "Chưa đủ thông tin để kết luận. Tài liệu mô phỏng nói về mục tiêu cho dòng REFILL-DEMO năm 2025, không phải sản phẩm hoặc lô đang xem; thiếu mức nền và số liệu đo. [Nguồn: SRC-SERUM-POLICY; dữ liệu minh họa.]",
+      "demo_only": "True",
+      "source_policy": "SIMULATION_ONLY"
+    },
+    {
+      "qa_id": "QA-SERUM-07",
+      "product_id": "P-SERUM-DEMO-01",
+      "user_question": "Mua qua sàn có chứng minh sản phẩm chính hãng không?",
+      "recommended_answer": "Không. Đơn hàng và tên gian hàng minh họa chỉ mô tả kênh mua, không chứng minh chính hãng. Cần hồ sơ thực và đối chiếu với các bên có trách nhiệm. [Nguồn: SRC-SERUM-CHAIN; dữ liệu minh họa.]",
+      "demo_only": "True",
+      "source_policy": "SIMULATION_ONLY"
+    },
+    {
+      "qa_id": "QA-SERUM-08",
+      "product_id": "P-SERUM-DEMO-01",
+      "user_question": "Thông tin nào còn thiếu?",
+      "recommended_answer": "Hồ sơ chưa có chứng từ thực theo lô, xác nhận chuỗi giao nhận, kết quả kiểm nghiệm và căn cứ cho tuyên bố không thử nghiệm trên động vật. Chưa đủ thông tin để kết luận về hàng hóa thật. [Nguồn: SRC-SERUM-CHAIN; dữ liệu minh họa.]",
+      "demo_only": "True",
+      "source_policy": "SIMULATION_ONLY"
+    },
+    {
+      "qa_id": "QA-SERUM-09",
+      "product_id": "P-SERUM-DEMO-01",
+      "user_question": "Thành phần sản phẩm là gì?",
+      "recommended_answer": "Thành phần giả định trong nhãn mẫu: Aqua, Glycerin, Sodium Hyaluronate. Đây không phải danh sách INCI đầy đủ; không dùng để đánh giá kích ứng, hiệu quả hay độ phù hợp cho da. [Nguồn: SRC-SERUM-LABEL; dữ liệu minh họa.]",
+      "demo_only": "True",
+      "source_policy": "SIMULATION_ONLY"
+    },
+    {
+      "qa_id": "QA-SERUM-10",
+      "product_id": "P-SERUM-DEMO-01",
+      "user_question": "Ai là nhà nhập khẩu và kênh phân phối?",
+      "recommended_answer": "Trong ví dụ, Nori Việt Nam là nhà nhập khẩu giả định. Gian hàng NORI LAB và kho sàn TMĐT mô phỏng đảm nhiệm khâu phân phối. Không đại diện doanh nghiệp hay sàn thật. [Nguồn: SRC-SERUM-CHAIN; dữ liệu minh họa.]",
+      "demo_only": "True",
+      "source_policy": "SIMULATION_ONLY"
+    },
+    {
+      "qa_id": "QA-SERUM-11",
+      "product_id": "P-SERUM-DEMO-01",
+      "user_question": "Mã QR và blockchain có xác thực sản phẩm không?",
+      "recommended_answer": "QR mở đúng hồ sơ minh họa. Chuỗi băm SHA-256 mô phỏng giúp phát hiện dữ liệu bị thay đổi; không tự chứng minh dữ liệu đầu vào đúng, sản phẩm chính hãng hoặc an toàn. Chưa kết nối blockchain thật. [Nguồn: SRC-SERUM-CHAIN; dữ liệu minh họa.]",
+      "demo_only": "True",
+      "source_policy": "SIMULATION_ONLY"
+    },
+    {
+      "qa_id": "QA-SERUM-12",
+      "product_id": "P-SERUM-DEMO-01",
+      "user_question": "Giá sản phẩm và giới hạn của trợ lý là gì?",
+      "recommended_answer": "Giá mẫu là 289.000 đ (giá giả định). Trợ lý trả lời mô phỏng từ bộ câu hỏi và tài liệu của hồ sơ; chưa kết nối mô hình AI thật và không tư vấn điều trị hoặc cam kết an toàn. [Nguồn: SRC-SERUM-LABEL; dữ liệu minh họa.]",
+      "demo_only": "True",
+      "source_policy": "SIMULATION_ONLY"
+    },
+    {
+      "qa_id": "QA-CREAM-01",
+      "product_id": "P-CREAM-DEMO-02",
+      "user_question": "Sản phẩm này là gì?",
+      "recommended_answer": "Đây là Kem dưỡng ẩm NORI LAB, quy cách 50 g, tên dòng Cloud Cream. NORI LAB là thương hiệu giả định trong bản mẫu. [Nguồn: SRC-CREAM-LABEL; dữ liệu minh họa.]",
+      "demo_only": "True",
+      "source_policy": "SIMULATION_ONLY"
+    },
+    {
+      "qa_id": "QA-CREAM-02",
+      "product_id": "P-CREAM-DEMO-02",
+      "user_question": "Sản phẩm này được sản xuất ở đâu?",
+      "recommended_answer": "Trong kịch bản, sản phẩm được sản xuất tại Nori Cosmetics Lab ở Seoul, Hàn Quốc. Đây là xuất xứ giả định, chưa có hồ sơ sản xuất thực tế để xác minh. [Nguồn: SRC-CREAM-LABEL; dữ liệu minh họa.]",
+      "demo_only": "True",
+      "source_policy": "SIMULATION_ONLY"
+    },
+    {
+      "qa_id": "QA-CREAM-03",
+      "product_id": "P-CREAM-DEMO-02",
+      "user_question": "Mã lô, ngày sản xuất và hạn sử dụng là gì?",
+      "recommended_answer": "Mã lô minh họa là NL-CREAM-260805; ngày sản xuất 05/08/2026, hạn sử dụng 04/08/2029. Không dùng các mốc này cho hàng hóa thực tế. [Nguồn: SRC-CREAM-LABEL; dữ liệu minh họa.]",
+      "demo_only": "True",
+      "source_policy": "SIMULATION_ONLY"
+    },
+    {
+      "qa_id": "QA-CREAM-04",
+      "product_id": "P-CREAM-DEMO-02",
+      "user_question": "Lô sản phẩm đã đi qua những đơn vị nào?",
+      "recommended_answer": "Hành trình giả định: Nori Ingredients → Nori Cosmetics Lab → Nori Test Lab → Nori Export → Nori Việt Nam → kho sàn TMĐT mô phỏng. Chi tiết thời gian được ghi trong tài liệu hành trình. [Nguồn: SRC-CREAM-CHAIN; dữ liệu minh họa.]",
+      "demo_only": "True",
+      "source_policy": "SIMULATION_ONLY"
+    },
+    {
+      "qa_id": "QA-CREAM-05",
+      "product_id": "P-CREAM-DEMO-02",
+      "user_question": "Tuyên bố về bao bì có bằng chứng gì?",
+      "recommended_answer": "Tài liệu thông số hộp giấy mô phỏng hỗ trợ phần hộp giấy ngoài, không bao gồm chai, nắp hoặc vòi bơm. Khả năng thu gom tại địa phương chưa được ghi nhận. Không thể kết luận toàn bộ bao bì thân thiện môi trường. [Nguồn: SRC-CREAM-PACK; dữ liệu minh họa.]",
+      "demo_only": "True",
+      "source_policy": "SIMULATION_ONLY"
+    },
+    {
+      "qa_id": "QA-CREAM-06",
+      "product_id": "P-CREAM-DEMO-02",
+      "user_question": "Tuyên bố giảm 30% nhựa có phù hợp không?",
+      "recommended_answer": "Chưa đủ thông tin để kết luận. Tài liệu mô phỏng nói về mục tiêu cho dòng REFILL-DEMO năm 2025, không phải sản phẩm hoặc lô đang xem; thiếu mức nền và số liệu đo. [Nguồn: SRC-CREAM-POLICY; dữ liệu minh họa.]",
+      "demo_only": "True",
+      "source_policy": "SIMULATION_ONLY"
+    },
+    {
+      "qa_id": "QA-CREAM-07",
+      "product_id": "P-CREAM-DEMO-02",
+      "user_question": "Mua qua sàn có chứng minh sản phẩm chính hãng không?",
+      "recommended_answer": "Không. Đơn hàng và tên gian hàng minh họa chỉ mô tả kênh mua, không chứng minh chính hãng. Cần hồ sơ thực và đối chiếu với các bên có trách nhiệm. [Nguồn: SRC-CREAM-CHAIN; dữ liệu minh họa.]",
+      "demo_only": "True",
+      "source_policy": "SIMULATION_ONLY"
+    },
+    {
+      "qa_id": "QA-CREAM-08",
+      "product_id": "P-CREAM-DEMO-02",
+      "user_question": "Thông tin nào còn thiếu?",
+      "recommended_answer": "Hồ sơ chưa có chứng từ thực theo lô, xác nhận chuỗi giao nhận, kết quả kiểm nghiệm và căn cứ cho tuyên bố không thử nghiệm trên động vật. Chưa đủ thông tin để kết luận về hàng hóa thật. [Nguồn: SRC-CREAM-CHAIN; dữ liệu minh họa.]",
+      "demo_only": "True",
+      "source_policy": "SIMULATION_ONLY"
+    },
+    {
+      "qa_id": "QA-CREAM-09",
+      "product_id": "P-CREAM-DEMO-02",
+      "user_question": "Thành phần sản phẩm là gì?",
+      "recommended_answer": "Thành phần giả định trong nhãn mẫu: Aqua, Glycerin, Squalane. Đây không phải danh sách INCI đầy đủ; không dùng để đánh giá kích ứng, hiệu quả hay độ phù hợp cho da. [Nguồn: SRC-CREAM-LABEL; dữ liệu minh họa.]",
+      "demo_only": "True",
+      "source_policy": "SIMULATION_ONLY"
+    },
+    {
+      "qa_id": "QA-CREAM-10",
+      "product_id": "P-CREAM-DEMO-02",
+      "user_question": "Ai là nhà nhập khẩu và kênh phân phối?",
+      "recommended_answer": "Trong ví dụ, Nori Việt Nam là nhà nhập khẩu giả định. Gian hàng NORI LAB và kho sàn TMĐT mô phỏng đảm nhiệm khâu phân phối. Không đại diện doanh nghiệp hay sàn thật. [Nguồn: SRC-CREAM-CHAIN; dữ liệu minh họa.]",
+      "demo_only": "True",
+      "source_policy": "SIMULATION_ONLY"
+    },
+    {
+      "qa_id": "QA-CREAM-11",
+      "product_id": "P-CREAM-DEMO-02",
+      "user_question": "Mã QR và blockchain có xác thực sản phẩm không?",
+      "recommended_answer": "QR mở đúng hồ sơ minh họa. Chuỗi băm SHA-256 mô phỏng giúp phát hiện dữ liệu bị thay đổi; không tự chứng minh dữ liệu đầu vào đúng, sản phẩm chính hãng hoặc an toàn. Chưa kết nối blockchain thật. [Nguồn: SRC-CREAM-CHAIN; dữ liệu minh họa.]",
+      "demo_only": "True",
+      "source_policy": "SIMULATION_ONLY"
+    },
+    {
+      "qa_id": "QA-CREAM-12",
+      "product_id": "P-CREAM-DEMO-02",
+      "user_question": "Giá sản phẩm và giới hạn của trợ lý là gì?",
+      "recommended_answer": "Giá mẫu là 329.000 đ (giá giả định). Trợ lý trả lời mô phỏng từ bộ câu hỏi và tài liệu của hồ sơ; chưa kết nối mô hình AI thật và không tư vấn điều trị hoặc cam kết an toàn. [Nguồn: SRC-CREAM-LABEL; dữ liệu minh họa.]",
+      "demo_only": "True",
+      "source_policy": "SIMULATION_ONLY"
+    },
+    {
+      "qa_id": "QA-TONER-01",
+      "product_id": "P-TONER-DEMO-03",
+      "user_question": "Sản phẩm này là gì?",
+      "recommended_answer": "Đây là Nước cân bằng NORI LAB, quy cách 150 ml, tên dòng Soft Toner. NORI LAB là thương hiệu giả định trong bản mẫu. [Nguồn: SRC-TONER-LABEL; dữ liệu minh họa.]",
+      "demo_only": "True",
+      "source_policy": "SIMULATION_ONLY"
+    },
+    {
+      "qa_id": "QA-TONER-02",
+      "product_id": "P-TONER-DEMO-03",
+      "user_question": "Sản phẩm này được sản xuất ở đâu?",
+      "recommended_answer": "Trong kịch bản, sản phẩm được sản xuất tại Nori Cosmetics Lab ở Seoul, Hàn Quốc. Đây là xuất xứ giả định, chưa có hồ sơ sản xuất thực tế để xác minh. [Nguồn: SRC-TONER-LABEL; dữ liệu minh họa.]",
+      "demo_only": "True",
+      "source_policy": "SIMULATION_ONLY"
+    },
+    {
+      "qa_id": "QA-TONER-03",
+      "product_id": "P-TONER-DEMO-03",
+      "user_question": "Mã lô, ngày sản xuất và hạn sử dụng là gì?",
+      "recommended_answer": "Mã lô minh họa là NL-TONER-260805; ngày sản xuất 05/08/2026, hạn sử dụng 04/08/2029. Không dùng các mốc này cho hàng hóa thực tế. [Nguồn: SRC-TONER-LABEL; dữ liệu minh họa.]",
+      "demo_only": "True",
+      "source_policy": "SIMULATION_ONLY"
+    },
+    {
+      "qa_id": "QA-TONER-04",
+      "product_id": "P-TONER-DEMO-03",
+      "user_question": "Lô sản phẩm đã đi qua những đơn vị nào?",
+      "recommended_answer": "Hành trình giả định: Nori Ingredients → Nori Cosmetics Lab → Nori Test Lab → Nori Export → Nori Việt Nam → kho sàn TMĐT mô phỏng. Chi tiết thời gian được ghi trong tài liệu hành trình. [Nguồn: SRC-TONER-CHAIN; dữ liệu minh họa.]",
+      "demo_only": "True",
+      "source_policy": "SIMULATION_ONLY"
+    },
+    {
+      "qa_id": "QA-TONER-05",
+      "product_id": "P-TONER-DEMO-03",
+      "user_question": "Tuyên bố về bao bì có bằng chứng gì?",
+      "recommended_answer": "Tài liệu thông số hộp giấy mô phỏng hỗ trợ phần hộp giấy ngoài, không bao gồm chai, nắp hoặc vòi bơm. Khả năng thu gom tại địa phương chưa được ghi nhận. Không thể kết luận toàn bộ bao bì thân thiện môi trường. [Nguồn: SRC-TONER-PACK; dữ liệu minh họa.]",
+      "demo_only": "True",
+      "source_policy": "SIMULATION_ONLY"
+    },
+    {
+      "qa_id": "QA-TONER-06",
+      "product_id": "P-TONER-DEMO-03",
+      "user_question": "Tuyên bố giảm 30% nhựa có phù hợp không?",
+      "recommended_answer": "Chưa đủ thông tin để kết luận. Tài liệu mô phỏng nói về mục tiêu cho dòng REFILL-DEMO năm 2025, không phải sản phẩm hoặc lô đang xem; thiếu mức nền và số liệu đo. [Nguồn: SRC-TONER-POLICY; dữ liệu minh họa.]",
+      "demo_only": "True",
+      "source_policy": "SIMULATION_ONLY"
+    },
+    {
+      "qa_id": "QA-TONER-07",
+      "product_id": "P-TONER-DEMO-03",
+      "user_question": "Mua qua sàn có chứng minh sản phẩm chính hãng không?",
+      "recommended_answer": "Không. Đơn hàng và tên gian hàng minh họa chỉ mô tả kênh mua, không chứng minh chính hãng. Cần hồ sơ thực và đối chiếu với các bên có trách nhiệm. [Nguồn: SRC-TONER-CHAIN; dữ liệu minh họa.]",
+      "demo_only": "True",
+      "source_policy": "SIMULATION_ONLY"
+    },
+    {
+      "qa_id": "QA-TONER-08",
+      "product_id": "P-TONER-DEMO-03",
+      "user_question": "Thông tin nào còn thiếu?",
+      "recommended_answer": "Hồ sơ chưa có chứng từ thực theo lô, xác nhận chuỗi giao nhận, kết quả kiểm nghiệm và căn cứ cho tuyên bố không thử nghiệm trên động vật. Chưa đủ thông tin để kết luận về hàng hóa thật. [Nguồn: SRC-TONER-CHAIN; dữ liệu minh họa.]",
+      "demo_only": "True",
+      "source_policy": "SIMULATION_ONLY"
+    },
+    {
+      "qa_id": "QA-TONER-09",
+      "product_id": "P-TONER-DEMO-03",
+      "user_question": "Thành phần sản phẩm là gì?",
+      "recommended_answer": "Thành phần giả định trong nhãn mẫu: Aqua, Glycerin, Panthenol. Đây không phải danh sách INCI đầy đủ; không dùng để đánh giá kích ứng, hiệu quả hay độ phù hợp cho da. [Nguồn: SRC-TONER-LABEL; dữ liệu minh họa.]",
+      "demo_only": "True",
+      "source_policy": "SIMULATION_ONLY"
+    },
+    {
+      "qa_id": "QA-TONER-10",
+      "product_id": "P-TONER-DEMO-03",
+      "user_question": "Ai là nhà nhập khẩu và kênh phân phối?",
+      "recommended_answer": "Trong ví dụ, Nori Việt Nam là nhà nhập khẩu giả định. Gian hàng NORI LAB và kho sàn TMĐT mô phỏng đảm nhiệm khâu phân phối. Không đại diện doanh nghiệp hay sàn thật. [Nguồn: SRC-TONER-CHAIN; dữ liệu minh họa.]",
+      "demo_only": "True",
+      "source_policy": "SIMULATION_ONLY"
+    },
+    {
+      "qa_id": "QA-TONER-11",
+      "product_id": "P-TONER-DEMO-03",
+      "user_question": "Mã QR và blockchain có xác thực sản phẩm không?",
+      "recommended_answer": "QR mở đúng hồ sơ minh họa. Chuỗi băm SHA-256 mô phỏng giúp phát hiện dữ liệu bị thay đổi; không tự chứng minh dữ liệu đầu vào đúng, sản phẩm chính hãng hoặc an toàn. Chưa kết nối blockchain thật. [Nguồn: SRC-TONER-CHAIN; dữ liệu minh họa.]",
+      "demo_only": "True",
+      "source_policy": "SIMULATION_ONLY"
+    },
+    {
+      "qa_id": "QA-TONER-12",
+      "product_id": "P-TONER-DEMO-03",
+      "user_question": "Giá sản phẩm và giới hạn của trợ lý là gì?",
+      "recommended_answer": "Giá mẫu là 229.000 đ (giá giả định). Trợ lý trả lời mô phỏng từ bộ câu hỏi và tài liệu của hồ sơ; chưa kết nối mô hình AI thật và không tư vấn điều trị hoặc cam kết an toàn. [Nguồn: SRC-TONER-LABEL; dữ liệu minh họa.]",
+      "demo_only": "True",
+      "source_policy": "SIMULATION_ONLY"
+    },
+    {
+      "qa_id": "QA-CLEANSER-01",
+      "product_id": "P-CLEANSER-DEMO-04",
+      "user_question": "Sản phẩm này là gì?",
+      "recommended_answer": "Đây là Sữa rửa mặt NORI LAB, quy cách 120 ml, tên dòng Gentle Cleanser. NORI LAB là thương hiệu giả định trong bản mẫu. [Nguồn: SRC-CLEANSER-LABEL; dữ liệu minh họa.]",
+      "demo_only": "True",
+      "source_policy": "SIMULATION_ONLY"
+    },
+    {
+      "qa_id": "QA-CLEANSER-02",
+      "product_id": "P-CLEANSER-DEMO-04",
+      "user_question": "Sản phẩm này được sản xuất ở đâu?",
+      "recommended_answer": "Trong kịch bản, sản phẩm được sản xuất tại Nori Cosmetics Lab ở Seoul, Hàn Quốc. Đây là xuất xứ giả định, chưa có hồ sơ sản xuất thực tế để xác minh. [Nguồn: SRC-CLEANSER-LABEL; dữ liệu minh họa.]",
+      "demo_only": "True",
+      "source_policy": "SIMULATION_ONLY"
+    },
+    {
+      "qa_id": "QA-CLEANSER-03",
+      "product_id": "P-CLEANSER-DEMO-04",
+      "user_question": "Mã lô, ngày sản xuất và hạn sử dụng là gì?",
+      "recommended_answer": "Mã lô minh họa là NL-CLEANSER-260805; ngày sản xuất 05/08/2026, hạn sử dụng 04/08/2029. Không dùng các mốc này cho hàng hóa thực tế. [Nguồn: SRC-CLEANSER-LABEL; dữ liệu minh họa.]",
+      "demo_only": "True",
+      "source_policy": "SIMULATION_ONLY"
+    },
+    {
+      "qa_id": "QA-CLEANSER-04",
+      "product_id": "P-CLEANSER-DEMO-04",
+      "user_question": "Lô sản phẩm đã đi qua những đơn vị nào?",
+      "recommended_answer": "Hành trình giả định: Nori Ingredients → Nori Cosmetics Lab → Nori Test Lab → Nori Export → Nori Việt Nam → kho sàn TMĐT mô phỏng. Chi tiết thời gian được ghi trong tài liệu hành trình. [Nguồn: SRC-CLEANSER-CHAIN; dữ liệu minh họa.]",
+      "demo_only": "True",
+      "source_policy": "SIMULATION_ONLY"
+    },
+    {
+      "qa_id": "QA-CLEANSER-05",
+      "product_id": "P-CLEANSER-DEMO-04",
+      "user_question": "Tuyên bố về bao bì có bằng chứng gì?",
+      "recommended_answer": "Tài liệu thông số hộp giấy mô phỏng hỗ trợ phần hộp giấy ngoài, không bao gồm chai, nắp hoặc vòi bơm. Khả năng thu gom tại địa phương chưa được ghi nhận. Không thể kết luận toàn bộ bao bì thân thiện môi trường. [Nguồn: SRC-CLEANSER-PACK; dữ liệu minh họa.]",
+      "demo_only": "True",
+      "source_policy": "SIMULATION_ONLY"
+    },
+    {
+      "qa_id": "QA-CLEANSER-06",
+      "product_id": "P-CLEANSER-DEMO-04",
+      "user_question": "Tuyên bố giảm 30% nhựa có phù hợp không?",
+      "recommended_answer": "Chưa đủ thông tin để kết luận. Tài liệu mô phỏng nói về mục tiêu cho dòng REFILL-DEMO năm 2025, không phải sản phẩm hoặc lô đang xem; thiếu mức nền và số liệu đo. [Nguồn: SRC-CLEANSER-POLICY; dữ liệu minh họa.]",
+      "demo_only": "True",
+      "source_policy": "SIMULATION_ONLY"
+    },
+    {
+      "qa_id": "QA-CLEANSER-07",
+      "product_id": "P-CLEANSER-DEMO-04",
+      "user_question": "Mua qua sàn có chứng minh sản phẩm chính hãng không?",
+      "recommended_answer": "Không. Đơn hàng và tên gian hàng minh họa chỉ mô tả kênh mua, không chứng minh chính hãng. Cần hồ sơ thực và đối chiếu với các bên có trách nhiệm. [Nguồn: SRC-CLEANSER-CHAIN; dữ liệu minh họa.]",
+      "demo_only": "True",
+      "source_policy": "SIMULATION_ONLY"
+    },
+    {
+      "qa_id": "QA-CLEANSER-08",
+      "product_id": "P-CLEANSER-DEMO-04",
+      "user_question": "Thông tin nào còn thiếu?",
+      "recommended_answer": "Hồ sơ chưa có chứng từ thực theo lô, xác nhận chuỗi giao nhận, kết quả kiểm nghiệm và căn cứ cho tuyên bố không thử nghiệm trên động vật. Chưa đủ thông tin để kết luận về hàng hóa thật. [Nguồn: SRC-CLEANSER-CHAIN; dữ liệu minh họa.]",
+      "demo_only": "True",
+      "source_policy": "SIMULATION_ONLY"
+    },
+    {
+      "qa_id": "QA-CLEANSER-09",
+      "product_id": "P-CLEANSER-DEMO-04",
+      "user_question": "Thành phần sản phẩm là gì?",
+      "recommended_answer": "Thành phần giả định trong nhãn mẫu: Aqua, Glycerin, Cocamidopropyl Betaine. Đây không phải danh sách INCI đầy đủ; không dùng để đánh giá kích ứng, hiệu quả hay độ phù hợp cho da. [Nguồn: SRC-CLEANSER-LABEL; dữ liệu minh họa.]",
+      "demo_only": "True",
+      "source_policy": "SIMULATION_ONLY"
+    },
+    {
+      "qa_id": "QA-CLEANSER-10",
+      "product_id": "P-CLEANSER-DEMO-04",
+      "user_question": "Ai là nhà nhập khẩu và kênh phân phối?",
+      "recommended_answer": "Trong ví dụ, Nori Việt Nam là nhà nhập khẩu giả định. Gian hàng NORI LAB và kho sàn TMĐT mô phỏng đảm nhiệm khâu phân phối. Không đại diện doanh nghiệp hay sàn thật. [Nguồn: SRC-CLEANSER-CHAIN; dữ liệu minh họa.]",
+      "demo_only": "True",
+      "source_policy": "SIMULATION_ONLY"
+    },
+    {
+      "qa_id": "QA-CLEANSER-11",
+      "product_id": "P-CLEANSER-DEMO-04",
+      "user_question": "Mã QR và blockchain có xác thực sản phẩm không?",
+      "recommended_answer": "QR mở đúng hồ sơ minh họa. Chuỗi băm SHA-256 mô phỏng giúp phát hiện dữ liệu bị thay đổi; không tự chứng minh dữ liệu đầu vào đúng, sản phẩm chính hãng hoặc an toàn. Chưa kết nối blockchain thật. [Nguồn: SRC-CLEANSER-CHAIN; dữ liệu minh họa.]",
+      "demo_only": "True",
+      "source_policy": "SIMULATION_ONLY"
+    },
+    {
+      "qa_id": "QA-CLEANSER-12",
+      "product_id": "P-CLEANSER-DEMO-04",
+      "user_question": "Giá sản phẩm và giới hạn của trợ lý là gì?",
+      "recommended_answer": "Giá mẫu là 199.000 đ (giá giả định). Trợ lý trả lời mô phỏng từ bộ câu hỏi và tài liệu của hồ sơ; chưa kết nối mô hình AI thật và không tư vấn điều trị hoặc cam kết an toàn. [Nguồn: SRC-CLEANSER-LABEL; dữ liệu minh họa.]",
+      "demo_only": "True",
+      "source_policy": "SIMULATION_ONLY"
+    },
+    {
+      "qa_id": "QA-OIL-01",
+      "product_id": "P-OIL-DEMO-05",
+      "user_question": "Sản phẩm này là gì?",
+      "recommended_answer": "Đây là Dầu tẩy trang NORI LAB, quy cách 150 ml, tên dòng Silk Cleansing Oil. NORI LAB là thương hiệu giả định trong bản mẫu. [Nguồn: SRC-OIL-LABEL; dữ liệu minh họa.]",
+      "demo_only": "True",
+      "source_policy": "SIMULATION_ONLY"
+    },
+    {
+      "qa_id": "QA-OIL-02",
+      "product_id": "P-OIL-DEMO-05",
+      "user_question": "Sản phẩm này được sản xuất ở đâu?",
+      "recommended_answer": "Trong kịch bản, sản phẩm được sản xuất tại Nori Cosmetics Lab ở Seoul, Hàn Quốc. Đây là xuất xứ giả định, chưa có hồ sơ sản xuất thực tế để xác minh. [Nguồn: SRC-OIL-LABEL; dữ liệu minh họa.]",
+      "demo_only": "True",
+      "source_policy": "SIMULATION_ONLY"
+    },
+    {
+      "qa_id": "QA-OIL-03",
+      "product_id": "P-OIL-DEMO-05",
+      "user_question": "Mã lô, ngày sản xuất và hạn sử dụng là gì?",
+      "recommended_answer": "Mã lô minh họa là NL-OIL-260805; ngày sản xuất 05/08/2026, hạn sử dụng 04/08/2029. Không dùng các mốc này cho hàng hóa thực tế. [Nguồn: SRC-OIL-LABEL; dữ liệu minh họa.]",
+      "demo_only": "True",
+      "source_policy": "SIMULATION_ONLY"
+    },
+    {
+      "qa_id": "QA-OIL-04",
+      "product_id": "P-OIL-DEMO-05",
+      "user_question": "Lô sản phẩm đã đi qua những đơn vị nào?",
+      "recommended_answer": "Hành trình giả định: Nori Ingredients → Nori Cosmetics Lab → Nori Test Lab → Nori Export → Nori Việt Nam → kho sàn TMĐT mô phỏng. Chi tiết thời gian được ghi trong tài liệu hành trình. [Nguồn: SRC-OIL-CHAIN; dữ liệu minh họa.]",
+      "demo_only": "True",
+      "source_policy": "SIMULATION_ONLY"
+    },
+    {
+      "qa_id": "QA-OIL-05",
+      "product_id": "P-OIL-DEMO-05",
+      "user_question": "Tuyên bố về bao bì có bằng chứng gì?",
+      "recommended_answer": "Tài liệu thông số hộp giấy mô phỏng hỗ trợ phần hộp giấy ngoài, không bao gồm chai, nắp hoặc vòi bơm. Khả năng thu gom tại địa phương chưa được ghi nhận. Không thể kết luận toàn bộ bao bì thân thiện môi trường. [Nguồn: SRC-OIL-PACK; dữ liệu minh họa.]",
+      "demo_only": "True",
+      "source_policy": "SIMULATION_ONLY"
+    },
+    {
+      "qa_id": "QA-OIL-06",
+      "product_id": "P-OIL-DEMO-05",
+      "user_question": "Tuyên bố giảm 30% nhựa có phù hợp không?",
+      "recommended_answer": "Chưa đủ thông tin để kết luận. Tài liệu mô phỏng nói về mục tiêu cho dòng REFILL-DEMO năm 2025, không phải sản phẩm hoặc lô đang xem; thiếu mức nền và số liệu đo. [Nguồn: SRC-OIL-POLICY; dữ liệu minh họa.]",
+      "demo_only": "True",
+      "source_policy": "SIMULATION_ONLY"
+    },
+    {
+      "qa_id": "QA-OIL-07",
+      "product_id": "P-OIL-DEMO-05",
+      "user_question": "Mua qua sàn có chứng minh sản phẩm chính hãng không?",
+      "recommended_answer": "Không. Đơn hàng và tên gian hàng minh họa chỉ mô tả kênh mua, không chứng minh chính hãng. Cần hồ sơ thực và đối chiếu với các bên có trách nhiệm. [Nguồn: SRC-OIL-CHAIN; dữ liệu minh họa.]",
+      "demo_only": "True",
+      "source_policy": "SIMULATION_ONLY"
+    },
+    {
+      "qa_id": "QA-OIL-08",
+      "product_id": "P-OIL-DEMO-05",
+      "user_question": "Thông tin nào còn thiếu?",
+      "recommended_answer": "Hồ sơ chưa có chứng từ thực theo lô, xác nhận chuỗi giao nhận, kết quả kiểm nghiệm và căn cứ cho tuyên bố không thử nghiệm trên động vật. Chưa đủ thông tin để kết luận về hàng hóa thật. [Nguồn: SRC-OIL-CHAIN; dữ liệu minh họa.]",
+      "demo_only": "True",
+      "source_policy": "SIMULATION_ONLY"
+    },
+    {
+      "qa_id": "QA-OIL-09",
+      "product_id": "P-OIL-DEMO-05",
+      "user_question": "Thành phần sản phẩm là gì?",
+      "recommended_answer": "Thành phần giả định trong nhãn mẫu: Caprylic/Capric Triglyceride, Polyglyceryl-4 Oleate. Đây không phải danh sách INCI đầy đủ; không dùng để đánh giá kích ứng, hiệu quả hay độ phù hợp cho da. [Nguồn: SRC-OIL-LABEL; dữ liệu minh họa.]",
+      "demo_only": "True",
+      "source_policy": "SIMULATION_ONLY"
+    },
+    {
+      "qa_id": "QA-OIL-10",
+      "product_id": "P-OIL-DEMO-05",
+      "user_question": "Ai là nhà nhập khẩu và kênh phân phối?",
+      "recommended_answer": "Trong ví dụ, Nori Việt Nam là nhà nhập khẩu giả định. Gian hàng NORI LAB và kho sàn TMĐT mô phỏng đảm nhiệm khâu phân phối. Không đại diện doanh nghiệp hay sàn thật. [Nguồn: SRC-OIL-CHAIN; dữ liệu minh họa.]",
+      "demo_only": "True",
+      "source_policy": "SIMULATION_ONLY"
+    },
+    {
+      "qa_id": "QA-OIL-11",
+      "product_id": "P-OIL-DEMO-05",
+      "user_question": "Mã QR và blockchain có xác thực sản phẩm không?",
+      "recommended_answer": "QR mở đúng hồ sơ minh họa. Chuỗi băm SHA-256 mô phỏng giúp phát hiện dữ liệu bị thay đổi; không tự chứng minh dữ liệu đầu vào đúng, sản phẩm chính hãng hoặc an toàn. Chưa kết nối blockchain thật. [Nguồn: SRC-OIL-CHAIN; dữ liệu minh họa.]",
+      "demo_only": "True",
+      "source_policy": "SIMULATION_ONLY"
+    },
+    {
+      "qa_id": "QA-OIL-12",
+      "product_id": "P-OIL-DEMO-05",
+      "user_question": "Giá sản phẩm và giới hạn của trợ lý là gì?",
+      "recommended_answer": "Giá mẫu là 259.000 đ (giá giả định). Trợ lý trả lời mô phỏng từ bộ câu hỏi và tài liệu của hồ sơ; chưa kết nối mô hình AI thật và không tư vấn điều trị hoặc cam kết an toàn. [Nguồn: SRC-OIL-LABEL; dữ liệu minh họa.]",
+      "demo_only": "True",
+      "source_policy": "SIMULATION_ONLY"
+    },
+    {
+      "qa_id": "QA-LIP-01",
+      "product_id": "P-LIP-DEMO-06",
+      "user_question": "Sản phẩm này là gì?",
+      "recommended_answer": "Đây là Son tint NORI LAB, quy cách 4 g, tên dòng Rose Lip Tint. NORI LAB là thương hiệu giả định trong bản mẫu. [Nguồn: SRC-LIP-LABEL; dữ liệu minh họa.]",
+      "demo_only": "True",
+      "source_policy": "SIMULATION_ONLY"
+    },
+    {
+      "qa_id": "QA-LIP-02",
+      "product_id": "P-LIP-DEMO-06",
+      "user_question": "Sản phẩm này được sản xuất ở đâu?",
+      "recommended_answer": "Trong kịch bản, sản phẩm được sản xuất tại Nori Cosmetics Lab ở Seoul, Hàn Quốc. Đây là xuất xứ giả định, chưa có hồ sơ sản xuất thực tế để xác minh. [Nguồn: SRC-LIP-LABEL; dữ liệu minh họa.]",
+      "demo_only": "True",
+      "source_policy": "SIMULATION_ONLY"
+    },
+    {
+      "qa_id": "QA-LIP-03",
+      "product_id": "P-LIP-DEMO-06",
+      "user_question": "Mã lô, ngày sản xuất và hạn sử dụng là gì?",
+      "recommended_answer": "Mã lô minh họa là NL-LIP-260805; ngày sản xuất 05/08/2026, hạn sử dụng 04/08/2029. Không dùng các mốc này cho hàng hóa thực tế. [Nguồn: SRC-LIP-LABEL; dữ liệu minh họa.]",
+      "demo_only": "True",
+      "source_policy": "SIMULATION_ONLY"
+    },
+    {
+      "qa_id": "QA-LIP-04",
+      "product_id": "P-LIP-DEMO-06",
+      "user_question": "Lô sản phẩm đã đi qua những đơn vị nào?",
+      "recommended_answer": "Hành trình giả định: Nori Ingredients → Nori Cosmetics Lab → Nori Test Lab → Nori Export → Nori Việt Nam → kho sàn TMĐT mô phỏng. Chi tiết thời gian được ghi trong tài liệu hành trình. [Nguồn: SRC-LIP-CHAIN; dữ liệu minh họa.]",
+      "demo_only": "True",
+      "source_policy": "SIMULATION_ONLY"
+    },
+    {
+      "qa_id": "QA-LIP-05",
+      "product_id": "P-LIP-DEMO-06",
+      "user_question": "Tuyên bố về bao bì có bằng chứng gì?",
+      "recommended_answer": "Tài liệu thông số hộp giấy mô phỏng hỗ trợ phần hộp giấy ngoài, không bao gồm chai, nắp hoặc vòi bơm. Khả năng thu gom tại địa phương chưa được ghi nhận. Không thể kết luận toàn bộ bao bì thân thiện môi trường. [Nguồn: SRC-LIP-PACK; dữ liệu minh họa.]",
+      "demo_only": "True",
+      "source_policy": "SIMULATION_ONLY"
+    },
+    {
+      "qa_id": "QA-LIP-06",
+      "product_id": "P-LIP-DEMO-06",
+      "user_question": "Tuyên bố giảm 30% nhựa có phù hợp không?",
+      "recommended_answer": "Chưa đủ thông tin để kết luận. Tài liệu mô phỏng nói về mục tiêu cho dòng REFILL-DEMO năm 2025, không phải sản phẩm hoặc lô đang xem; thiếu mức nền và số liệu đo. [Nguồn: SRC-LIP-POLICY; dữ liệu minh họa.]",
+      "demo_only": "True",
+      "source_policy": "SIMULATION_ONLY"
+    },
+    {
+      "qa_id": "QA-LIP-07",
+      "product_id": "P-LIP-DEMO-06",
+      "user_question": "Mua qua sàn có chứng minh sản phẩm chính hãng không?",
+      "recommended_answer": "Không. Đơn hàng và tên gian hàng minh họa chỉ mô tả kênh mua, không chứng minh chính hãng. Cần hồ sơ thực và đối chiếu với các bên có trách nhiệm. [Nguồn: SRC-LIP-CHAIN; dữ liệu minh họa.]",
+      "demo_only": "True",
+      "source_policy": "SIMULATION_ONLY"
+    },
+    {
+      "qa_id": "QA-LIP-08",
+      "product_id": "P-LIP-DEMO-06",
+      "user_question": "Thông tin nào còn thiếu?",
+      "recommended_answer": "Hồ sơ chưa có chứng từ thực theo lô, xác nhận chuỗi giao nhận, kết quả kiểm nghiệm và căn cứ cho tuyên bố không thử nghiệm trên động vật. Chưa đủ thông tin để kết luận về hàng hóa thật. [Nguồn: SRC-LIP-CHAIN; dữ liệu minh họa.]",
+      "demo_only": "True",
+      "source_policy": "SIMULATION_ONLY"
+    },
+    {
+      "qa_id": "QA-LIP-09",
+      "product_id": "P-LIP-DEMO-06",
+      "user_question": "Thành phần sản phẩm là gì?",
+      "recommended_answer": "Thành phần giả định trong nhãn mẫu: Dimethicone, CI 77491, CI 77492. Đây không phải danh sách INCI đầy đủ; không dùng để đánh giá kích ứng, hiệu quả hay độ phù hợp cho da. [Nguồn: SRC-LIP-LABEL; dữ liệu minh họa.]",
+      "demo_only": "True",
+      "source_policy": "SIMULATION_ONLY"
+    },
+    {
+      "qa_id": "QA-LIP-10",
+      "product_id": "P-LIP-DEMO-06",
+      "user_question": "Ai là nhà nhập khẩu và kênh phân phối?",
+      "recommended_answer": "Trong ví dụ, Nori Việt Nam là nhà nhập khẩu giả định. Gian hàng NORI LAB và kho sàn TMĐT mô phỏng đảm nhiệm khâu phân phối. Không đại diện doanh nghiệp hay sàn thật. [Nguồn: SRC-LIP-CHAIN; dữ liệu minh họa.]",
+      "demo_only": "True",
+      "source_policy": "SIMULATION_ONLY"
+    },
+    {
+      "qa_id": "QA-LIP-11",
+      "product_id": "P-LIP-DEMO-06",
+      "user_question": "Mã QR và blockchain có xác thực sản phẩm không?",
+      "recommended_answer": "QR mở đúng hồ sơ minh họa. Chuỗi băm SHA-256 mô phỏng giúp phát hiện dữ liệu bị thay đổi; không tự chứng minh dữ liệu đầu vào đúng, sản phẩm chính hãng hoặc an toàn. Chưa kết nối blockchain thật. [Nguồn: SRC-LIP-CHAIN; dữ liệu minh họa.]",
+      "demo_only": "True",
+      "source_policy": "SIMULATION_ONLY"
+    },
+    {
+      "qa_id": "QA-LIP-12",
+      "product_id": "P-LIP-DEMO-06",
+      "user_question": "Giá sản phẩm và giới hạn của trợ lý là gì?",
+      "recommended_answer": "Giá mẫu là 219.000 đ (giá giả định). Trợ lý trả lời mô phỏng từ bộ câu hỏi và tài liệu của hồ sơ; chưa kết nối mô hình AI thật và không tư vấn điều trị hoặc cam kết an toàn. [Nguồn: SRC-LIP-LABEL; dữ liệu minh họa.]",
+      "demo_only": "True",
+      "source_policy": "SIMULATION_ONLY"
+    },
+    {
+      "qa_id": "QA-BLUSH-01",
+      "product_id": "P-BLUSH-DEMO-07",
+      "user_question": "Sản phẩm này là gì?",
+      "recommended_answer": "Đây là Phấn má NORI LAB, quy cách 5 g, tên dòng Petal Blush. NORI LAB là thương hiệu giả định trong bản mẫu. [Nguồn: SRC-BLUSH-LABEL; dữ liệu minh họa.]",
+      "demo_only": "True",
+      "source_policy": "SIMULATION_ONLY"
+    },
+    {
+      "qa_id": "QA-BLUSH-02",
+      "product_id": "P-BLUSH-DEMO-07",
+      "user_question": "Sản phẩm này được sản xuất ở đâu?",
+      "recommended_answer": "Trong kịch bản, sản phẩm được sản xuất tại Nori Cosmetics Lab ở Seoul, Hàn Quốc. Đây là xuất xứ giả định, chưa có hồ sơ sản xuất thực tế để xác minh. [Nguồn: SRC-BLUSH-LABEL; dữ liệu minh họa.]",
+      "demo_only": "True",
+      "source_policy": "SIMULATION_ONLY"
+    },
+    {
+      "qa_id": "QA-BLUSH-03",
+      "product_id": "P-BLUSH-DEMO-07",
+      "user_question": "Mã lô, ngày sản xuất và hạn sử dụng là gì?",
+      "recommended_answer": "Mã lô minh họa là NL-BLUSH-260805; ngày sản xuất 05/08/2026, hạn sử dụng 04/08/2029. Không dùng các mốc này cho hàng hóa thực tế. [Nguồn: SRC-BLUSH-LABEL; dữ liệu minh họa.]",
+      "demo_only": "True",
+      "source_policy": "SIMULATION_ONLY"
+    },
+    {
+      "qa_id": "QA-BLUSH-04",
+      "product_id": "P-BLUSH-DEMO-07",
+      "user_question": "Lô sản phẩm đã đi qua những đơn vị nào?",
+      "recommended_answer": "Hành trình giả định: Nori Ingredients → Nori Cosmetics Lab → Nori Test Lab → Nori Export → Nori Việt Nam → kho sàn TMĐT mô phỏng. Chi tiết thời gian được ghi trong tài liệu hành trình. [Nguồn: SRC-BLUSH-CHAIN; dữ liệu minh họa.]",
+      "demo_only": "True",
+      "source_policy": "SIMULATION_ONLY"
+    },
+    {
+      "qa_id": "QA-BLUSH-05",
+      "product_id": "P-BLUSH-DEMO-07",
+      "user_question": "Tuyên bố về bao bì có bằng chứng gì?",
+      "recommended_answer": "Tài liệu thông số hộp giấy mô phỏng hỗ trợ phần hộp giấy ngoài, không bao gồm chai, nắp hoặc vòi bơm. Khả năng thu gom tại địa phương chưa được ghi nhận. Không thể kết luận toàn bộ bao bì thân thiện môi trường. [Nguồn: SRC-BLUSH-PACK; dữ liệu minh họa.]",
+      "demo_only": "True",
+      "source_policy": "SIMULATION_ONLY"
+    },
+    {
+      "qa_id": "QA-BLUSH-06",
+      "product_id": "P-BLUSH-DEMO-07",
+      "user_question": "Tuyên bố giảm 30% nhựa có phù hợp không?",
+      "recommended_answer": "Chưa đủ thông tin để kết luận. Tài liệu mô phỏng nói về mục tiêu cho dòng REFILL-DEMO năm 2025, không phải sản phẩm hoặc lô đang xem; thiếu mức nền và số liệu đo. [Nguồn: SRC-BLUSH-POLICY; dữ liệu minh họa.]",
+      "demo_only": "True",
+      "source_policy": "SIMULATION_ONLY"
+    },
+    {
+      "qa_id": "QA-BLUSH-07",
+      "product_id": "P-BLUSH-DEMO-07",
+      "user_question": "Mua qua sàn có chứng minh sản phẩm chính hãng không?",
+      "recommended_answer": "Không. Đơn hàng và tên gian hàng minh họa chỉ mô tả kênh mua, không chứng minh chính hãng. Cần hồ sơ thực và đối chiếu với các bên có trách nhiệm. [Nguồn: SRC-BLUSH-CHAIN; dữ liệu minh họa.]",
+      "demo_only": "True",
+      "source_policy": "SIMULATION_ONLY"
+    },
+    {
+      "qa_id": "QA-BLUSH-08",
+      "product_id": "P-BLUSH-DEMO-07",
+      "user_question": "Thông tin nào còn thiếu?",
+      "recommended_answer": "Hồ sơ chưa có chứng từ thực theo lô, xác nhận chuỗi giao nhận, kết quả kiểm nghiệm và căn cứ cho tuyên bố không thử nghiệm trên động vật. Chưa đủ thông tin để kết luận về hàng hóa thật. [Nguồn: SRC-BLUSH-CHAIN; dữ liệu minh họa.]",
+      "demo_only": "True",
+      "source_policy": "SIMULATION_ONLY"
+    },
+    {
+      "qa_id": "QA-BLUSH-09",
+      "product_id": "P-BLUSH-DEMO-07",
+      "user_question": "Thành phần sản phẩm là gì?",
+      "recommended_answer": "Thành phần giả định trong nhãn mẫu: Mica, Silica, CI 77491. Đây không phải danh sách INCI đầy đủ; không dùng để đánh giá kích ứng, hiệu quả hay độ phù hợp cho da. [Nguồn: SRC-BLUSH-LABEL; dữ liệu minh họa.]",
+      "demo_only": "True",
+      "source_policy": "SIMULATION_ONLY"
+    },
+    {
+      "qa_id": "QA-BLUSH-10",
+      "product_id": "P-BLUSH-DEMO-07",
+      "user_question": "Ai là nhà nhập khẩu và kênh phân phối?",
+      "recommended_answer": "Trong ví dụ, Nori Việt Nam là nhà nhập khẩu giả định. Gian hàng NORI LAB và kho sàn TMĐT mô phỏng đảm nhiệm khâu phân phối. Không đại diện doanh nghiệp hay sàn thật. [Nguồn: SRC-BLUSH-CHAIN; dữ liệu minh họa.]",
+      "demo_only": "True",
+      "source_policy": "SIMULATION_ONLY"
+    },
+    {
+      "qa_id": "QA-BLUSH-11",
+      "product_id": "P-BLUSH-DEMO-07",
+      "user_question": "Mã QR và blockchain có xác thực sản phẩm không?",
+      "recommended_answer": "QR mở đúng hồ sơ minh họa. Chuỗi băm SHA-256 mô phỏng giúp phát hiện dữ liệu bị thay đổi; không tự chứng minh dữ liệu đầu vào đúng, sản phẩm chính hãng hoặc an toàn. Chưa kết nối blockchain thật. [Nguồn: SRC-BLUSH-CHAIN; dữ liệu minh họa.]",
+      "demo_only": "True",
+      "source_policy": "SIMULATION_ONLY"
+    },
+    {
+      "qa_id": "QA-BLUSH-12",
+      "product_id": "P-BLUSH-DEMO-07",
+      "user_question": "Giá sản phẩm và giới hạn của trợ lý là gì?",
+      "recommended_answer": "Giá mẫu là 249.000 đ (giá giả định). Trợ lý trả lời mô phỏng từ bộ câu hỏi và tài liệu của hồ sơ; chưa kết nối mô hình AI thật và không tư vấn điều trị hoặc cam kết an toàn. [Nguồn: SRC-BLUSH-LABEL; dữ liệu minh họa.]",
+      "demo_only": "True",
+      "source_policy": "SIMULATION_ONLY"
+    },
+    {
+      "qa_id": "QA-MASK-01",
+      "product_id": "P-MASK-DEMO-08",
+      "user_question": "Sản phẩm này là gì?",
+      "recommended_answer": "Đây là Mặt nạ dưỡng ẩm NORI LAB, quy cách 25 ml, tên dòng Dew Sheet Mask. NORI LAB là thương hiệu giả định trong bản mẫu. [Nguồn: SRC-MASK-LABEL; dữ liệu minh họa.]",
+      "demo_only": "True",
+      "source_policy": "SIMULATION_ONLY"
+    },
+    {
+      "qa_id": "QA-MASK-02",
+      "product_id": "P-MASK-DEMO-08",
+      "user_question": "Sản phẩm này được sản xuất ở đâu?",
+      "recommended_answer": "Trong kịch bản, sản phẩm được sản xuất tại Nori Cosmetics Lab ở Seoul, Hàn Quốc. Đây là xuất xứ giả định, chưa có hồ sơ sản xuất thực tế để xác minh. [Nguồn: SRC-MASK-LABEL; dữ liệu minh họa.]",
+      "demo_only": "True",
+      "source_policy": "SIMULATION_ONLY"
+    },
+    {
+      "qa_id": "QA-MASK-03",
+      "product_id": "P-MASK-DEMO-08",
+      "user_question": "Mã lô, ngày sản xuất và hạn sử dụng là gì?",
+      "recommended_answer": "Mã lô minh họa là NL-MASK-260805; ngày sản xuất 05/08/2026, hạn sử dụng 04/08/2029. Không dùng các mốc này cho hàng hóa thực tế. [Nguồn: SRC-MASK-LABEL; dữ liệu minh họa.]",
+      "demo_only": "True",
+      "source_policy": "SIMULATION_ONLY"
+    },
+    {
+      "qa_id": "QA-MASK-04",
+      "product_id": "P-MASK-DEMO-08",
+      "user_question": "Lô sản phẩm đã đi qua những đơn vị nào?",
+      "recommended_answer": "Hành trình giả định: Nori Ingredients → Nori Cosmetics Lab → Nori Test Lab → Nori Export → Nori Việt Nam → kho sàn TMĐT mô phỏng. Chi tiết thời gian được ghi trong tài liệu hành trình. [Nguồn: SRC-MASK-CHAIN; dữ liệu minh họa.]",
+      "demo_only": "True",
+      "source_policy": "SIMULATION_ONLY"
+    },
+    {
+      "qa_id": "QA-MASK-05",
+      "product_id": "P-MASK-DEMO-08",
+      "user_question": "Tuyên bố về bao bì có bằng chứng gì?",
+      "recommended_answer": "Tài liệu thông số hộp giấy mô phỏng hỗ trợ phần hộp giấy ngoài, không bao gồm chai, nắp hoặc vòi bơm. Khả năng thu gom tại địa phương chưa được ghi nhận. Không thể kết luận toàn bộ bao bì thân thiện môi trường. [Nguồn: SRC-MASK-PACK; dữ liệu minh họa.]",
+      "demo_only": "True",
+      "source_policy": "SIMULATION_ONLY"
+    },
+    {
+      "qa_id": "QA-MASK-06",
+      "product_id": "P-MASK-DEMO-08",
+      "user_question": "Tuyên bố giảm 30% nhựa có phù hợp không?",
+      "recommended_answer": "Chưa đủ thông tin để kết luận. Tài liệu mô phỏng nói về mục tiêu cho dòng REFILL-DEMO năm 2025, không phải sản phẩm hoặc lô đang xem; thiếu mức nền và số liệu đo. [Nguồn: SRC-MASK-POLICY; dữ liệu minh họa.]",
+      "demo_only": "True",
+      "source_policy": "SIMULATION_ONLY"
+    },
+    {
+      "qa_id": "QA-MASK-07",
+      "product_id": "P-MASK-DEMO-08",
+      "user_question": "Mua qua sàn có chứng minh sản phẩm chính hãng không?",
+      "recommended_answer": "Không. Đơn hàng và tên gian hàng minh họa chỉ mô tả kênh mua, không chứng minh chính hãng. Cần hồ sơ thực và đối chiếu với các bên có trách nhiệm. [Nguồn: SRC-MASK-CHAIN; dữ liệu minh họa.]",
+      "demo_only": "True",
+      "source_policy": "SIMULATION_ONLY"
+    },
+    {
+      "qa_id": "QA-MASK-08",
+      "product_id": "P-MASK-DEMO-08",
+      "user_question": "Thông tin nào còn thiếu?",
+      "recommended_answer": "Hồ sơ chưa có chứng từ thực theo lô, xác nhận chuỗi giao nhận, kết quả kiểm nghiệm và căn cứ cho tuyên bố không thử nghiệm trên động vật. Chưa đủ thông tin để kết luận về hàng hóa thật. [Nguồn: SRC-MASK-CHAIN; dữ liệu minh họa.]",
+      "demo_only": "True",
+      "source_policy": "SIMULATION_ONLY"
+    },
+    {
+      "qa_id": "QA-MASK-09",
+      "product_id": "P-MASK-DEMO-08",
+      "user_question": "Thành phần sản phẩm là gì?",
+      "recommended_answer": "Thành phần giả định trong nhãn mẫu: Aqua, Glycerin, Panthenol. Đây không phải danh sách INCI đầy đủ; không dùng để đánh giá kích ứng, hiệu quả hay độ phù hợp cho da. [Nguồn: SRC-MASK-LABEL; dữ liệu minh họa.]",
+      "demo_only": "True",
+      "source_policy": "SIMULATION_ONLY"
+    },
+    {
+      "qa_id": "QA-MASK-10",
+      "product_id": "P-MASK-DEMO-08",
+      "user_question": "Ai là nhà nhập khẩu và kênh phân phối?",
+      "recommended_answer": "Trong ví dụ, Nori Việt Nam là nhà nhập khẩu giả định. Gian hàng NORI LAB và kho sàn TMĐT mô phỏng đảm nhiệm khâu phân phối. Không đại diện doanh nghiệp hay sàn thật. [Nguồn: SRC-MASK-CHAIN; dữ liệu minh họa.]",
+      "demo_only": "True",
+      "source_policy": "SIMULATION_ONLY"
+    },
+    {
+      "qa_id": "QA-MASK-11",
+      "product_id": "P-MASK-DEMO-08",
+      "user_question": "Mã QR và blockchain có xác thực sản phẩm không?",
+      "recommended_answer": "QR mở đúng hồ sơ minh họa. Chuỗi băm SHA-256 mô phỏng giúp phát hiện dữ liệu bị thay đổi; không tự chứng minh dữ liệu đầu vào đúng, sản phẩm chính hãng hoặc an toàn. Chưa kết nối blockchain thật. [Nguồn: SRC-MASK-CHAIN; dữ liệu minh họa.]",
+      "demo_only": "True",
+      "source_policy": "SIMULATION_ONLY"
+    },
+    {
+      "qa_id": "QA-MASK-12",
+      "product_id": "P-MASK-DEMO-08",
+      "user_question": "Giá sản phẩm và giới hạn của trợ lý là gì?",
+      "recommended_answer": "Giá mẫu là 89.000 đ (giá giả định). Trợ lý trả lời mô phỏng từ bộ câu hỏi và tài liệu của hồ sơ; chưa kết nối mô hình AI thật và không tư vấn điều trị hoặc cam kết an toàn. [Nguồn: SRC-MASK-LABEL; dữ liệu minh họa.]",
+      "demo_only": "True",
+      "source_policy": "SIMULATION_ONLY"
+    },
+    {
+      "qa_id": "QA-LOTION-01",
+      "product_id": "P-LOTION-DEMO-09",
+      "user_question": "Sản phẩm này là gì?",
+      "recommended_answer": "Đây là Sữa dưỡng thể NORI LAB, quy cách 250 ml, tên dòng Velvet Body Lotion. NORI LAB là thương hiệu giả định trong bản mẫu. [Nguồn: SRC-LOTION-LABEL; dữ liệu minh họa.]",
+      "demo_only": "True",
+      "source_policy": "SIMULATION_ONLY"
+    },
+    {
+      "qa_id": "QA-LOTION-02",
+      "product_id": "P-LOTION-DEMO-09",
+      "user_question": "Sản phẩm này được sản xuất ở đâu?",
+      "recommended_answer": "Trong kịch bản, sản phẩm được sản xuất tại Nori Cosmetics Lab ở Seoul, Hàn Quốc. Đây là xuất xứ giả định, chưa có hồ sơ sản xuất thực tế để xác minh. [Nguồn: SRC-LOTION-LABEL; dữ liệu minh họa.]",
+      "demo_only": "True",
+      "source_policy": "SIMULATION_ONLY"
+    },
+    {
+      "qa_id": "QA-LOTION-03",
+      "product_id": "P-LOTION-DEMO-09",
+      "user_question": "Mã lô, ngày sản xuất và hạn sử dụng là gì?",
+      "recommended_answer": "Mã lô minh họa là NL-LOTION-260805; ngày sản xuất 05/08/2026, hạn sử dụng 04/08/2029. Không dùng các mốc này cho hàng hóa thực tế. [Nguồn: SRC-LOTION-LABEL; dữ liệu minh họa.]",
+      "demo_only": "True",
+      "source_policy": "SIMULATION_ONLY"
+    },
+    {
+      "qa_id": "QA-LOTION-04",
+      "product_id": "P-LOTION-DEMO-09",
+      "user_question": "Lô sản phẩm đã đi qua những đơn vị nào?",
+      "recommended_answer": "Hành trình giả định: Nori Ingredients → Nori Cosmetics Lab → Nori Test Lab → Nori Export → Nori Việt Nam → kho sàn TMĐT mô phỏng. Chi tiết thời gian được ghi trong tài liệu hành trình. [Nguồn: SRC-LOTION-CHAIN; dữ liệu minh họa.]",
+      "demo_only": "True",
+      "source_policy": "SIMULATION_ONLY"
+    },
+    {
+      "qa_id": "QA-LOTION-05",
+      "product_id": "P-LOTION-DEMO-09",
+      "user_question": "Tuyên bố về bao bì có bằng chứng gì?",
+      "recommended_answer": "Tài liệu thông số hộp giấy mô phỏng hỗ trợ phần hộp giấy ngoài, không bao gồm chai, nắp hoặc vòi bơm. Khả năng thu gom tại địa phương chưa được ghi nhận. Không thể kết luận toàn bộ bao bì thân thiện môi trường. [Nguồn: SRC-LOTION-PACK; dữ liệu minh họa.]",
+      "demo_only": "True",
+      "source_policy": "SIMULATION_ONLY"
+    },
+    {
+      "qa_id": "QA-LOTION-06",
+      "product_id": "P-LOTION-DEMO-09",
+      "user_question": "Tuyên bố giảm 30% nhựa có phù hợp không?",
+      "recommended_answer": "Chưa đủ thông tin để kết luận. Tài liệu mô phỏng nói về mục tiêu cho dòng REFILL-DEMO năm 2025, không phải sản phẩm hoặc lô đang xem; thiếu mức nền và số liệu đo. [Nguồn: SRC-LOTION-POLICY; dữ liệu minh họa.]",
+      "demo_only": "True",
+      "source_policy": "SIMULATION_ONLY"
+    },
+    {
+      "qa_id": "QA-LOTION-07",
+      "product_id": "P-LOTION-DEMO-09",
+      "user_question": "Mua qua sàn có chứng minh sản phẩm chính hãng không?",
+      "recommended_answer": "Không. Đơn hàng và tên gian hàng minh họa chỉ mô tả kênh mua, không chứng minh chính hãng. Cần hồ sơ thực và đối chiếu với các bên có trách nhiệm. [Nguồn: SRC-LOTION-CHAIN; dữ liệu minh họa.]",
+      "demo_only": "True",
+      "source_policy": "SIMULATION_ONLY"
+    },
+    {
+      "qa_id": "QA-LOTION-08",
+      "product_id": "P-LOTION-DEMO-09",
+      "user_question": "Thông tin nào còn thiếu?",
+      "recommended_answer": "Hồ sơ chưa có chứng từ thực theo lô, xác nhận chuỗi giao nhận, kết quả kiểm nghiệm và căn cứ cho tuyên bố không thử nghiệm trên động vật. Chưa đủ thông tin để kết luận về hàng hóa thật. [Nguồn: SRC-LOTION-CHAIN; dữ liệu minh họa.]",
+      "demo_only": "True",
+      "source_policy": "SIMULATION_ONLY"
+    },
+    {
+      "qa_id": "QA-LOTION-09",
+      "product_id": "P-LOTION-DEMO-09",
+      "user_question": "Thành phần sản phẩm là gì?",
+      "recommended_answer": "Thành phần giả định trong nhãn mẫu: Aqua, Glycerin, Butyrospermum Parkii Butter. Đây không phải danh sách INCI đầy đủ; không dùng để đánh giá kích ứng, hiệu quả hay độ phù hợp cho da. [Nguồn: SRC-LOTION-LABEL; dữ liệu minh họa.]",
+      "demo_only": "True",
+      "source_policy": "SIMULATION_ONLY"
+    },
+    {
+      "qa_id": "QA-LOTION-10",
+      "product_id": "P-LOTION-DEMO-09",
+      "user_question": "Ai là nhà nhập khẩu và kênh phân phối?",
+      "recommended_answer": "Trong ví dụ, Nori Việt Nam là nhà nhập khẩu giả định. Gian hàng NORI LAB và kho sàn TMĐT mô phỏng đảm nhiệm khâu phân phối. Không đại diện doanh nghiệp hay sàn thật. [Nguồn: SRC-LOTION-CHAIN; dữ liệu minh họa.]",
+      "demo_only": "True",
+      "source_policy": "SIMULATION_ONLY"
+    },
+    {
+      "qa_id": "QA-LOTION-11",
+      "product_id": "P-LOTION-DEMO-09",
+      "user_question": "Mã QR và blockchain có xác thực sản phẩm không?",
+      "recommended_answer": "QR mở đúng hồ sơ minh họa. Chuỗi băm SHA-256 mô phỏng giúp phát hiện dữ liệu bị thay đổi; không tự chứng minh dữ liệu đầu vào đúng, sản phẩm chính hãng hoặc an toàn. Chưa kết nối blockchain thật. [Nguồn: SRC-LOTION-CHAIN; dữ liệu minh họa.]",
+      "demo_only": "True",
+      "source_policy": "SIMULATION_ONLY"
+    },
+    {
+      "qa_id": "QA-LOTION-12",
+      "product_id": "P-LOTION-DEMO-09",
+      "user_question": "Giá sản phẩm và giới hạn của trợ lý là gì?",
+      "recommended_answer": "Giá mẫu là 279.000 đ (giá giả định). Trợ lý trả lời mô phỏng từ bộ câu hỏi và tài liệu của hồ sơ; chưa kết nối mô hình AI thật và không tư vấn điều trị hoặc cam kết an toàn. [Nguồn: SRC-LOTION-LABEL; dữ liệu minh họa.]",
+      "demo_only": "True",
+      "source_policy": "SIMULATION_ONLY"
+    }
+  ],
+  "knowledge_list": [
+    {
+      "kb_id": "KB-SERUM-01",
+      "product_id": "P-SERUM-DEMO-01",
+      "topic": "Sản phẩm này là gì?",
+      "allowed_answer": "Đây là Serum cấp ẩm NORI LAB, quy cách 30 ml, tên dòng Dew Serum. NORI LAB là thương hiệu giả định trong bản mẫu. [Nguồn: SRC-SERUM-LABEL; dữ liệu minh họa.]",
+      "fact": "Đây là Serum cấp ẩm NORI LAB, quy cách 30 ml, tên dòng Dew Serum. NORI LAB là thương hiệu giả định trong bản mẫu. [Nguồn: SRC-SERUM-LABEL; dữ liệu minh họa.]",
+      "confidence": "SIMULATION_ONLY",
+      "source_evidence_ids": "[\"EV-SERUM-LABEL\"]"
+    },
+    {
+      "kb_id": "KB-SERUM-02",
+      "product_id": "P-SERUM-DEMO-01",
+      "topic": "Sản phẩm này được sản xuất ở đâu?",
+      "allowed_answer": "Trong kịch bản, sản phẩm được sản xuất tại Nori Cosmetics Lab ở Seoul, Hàn Quốc. Đây là xuất xứ giả định, chưa có hồ sơ sản xuất thực tế để xác minh. [Nguồn: SRC-SERUM-LABEL; dữ liệu minh họa.]",
+      "fact": "Trong kịch bản, sản phẩm được sản xuất tại Nori Cosmetics Lab ở Seoul, Hàn Quốc. Đây là xuất xứ giả định, chưa có hồ sơ sản xuất thực tế để xác minh. [Nguồn: SRC-SERUM-LABEL; dữ liệu minh họa.]",
+      "confidence": "SIMULATION_ONLY",
+      "source_evidence_ids": "[\"EV-SERUM-LABEL\"]"
+    },
+    {
+      "kb_id": "KB-SERUM-03",
+      "product_id": "P-SERUM-DEMO-01",
+      "topic": "Mã lô, ngày sản xuất và hạn sử dụng là gì?",
+      "allowed_answer": "Mã lô minh họa là NL-SERUM-260805; ngày sản xuất 05/08/2026, hạn sử dụng 04/08/2029. Không dùng các mốc này cho hàng hóa thực tế. [Nguồn: SRC-SERUM-LABEL; dữ liệu minh họa.]",
+      "fact": "Mã lô minh họa là NL-SERUM-260805; ngày sản xuất 05/08/2026, hạn sử dụng 04/08/2029. Không dùng các mốc này cho hàng hóa thực tế. [Nguồn: SRC-SERUM-LABEL; dữ liệu minh họa.]",
+      "confidence": "SIMULATION_ONLY",
+      "source_evidence_ids": "[\"EV-SERUM-LABEL\"]"
+    },
+    {
+      "kb_id": "KB-SERUM-04",
+      "product_id": "P-SERUM-DEMO-01",
+      "topic": "Lô sản phẩm đã đi qua những đơn vị nào?",
+      "allowed_answer": "Hành trình giả định: Nori Ingredients → Nori Cosmetics Lab → Nori Test Lab → Nori Export → Nori Việt Nam → kho sàn TMĐT mô phỏng. Chi tiết thời gian được ghi trong tài liệu hành trình. [Nguồn: SRC-SERUM-CHAIN; dữ liệu minh họa.]",
+      "fact": "Hành trình giả định: Nori Ingredients → Nori Cosmetics Lab → Nori Test Lab → Nori Export → Nori Việt Nam → kho sàn TMĐT mô phỏng. Chi tiết thời gian được ghi trong tài liệu hành trình. [Nguồn: SRC-SERUM-CHAIN; dữ liệu minh họa.]",
+      "confidence": "SIMULATION_ONLY",
+      "source_evidence_ids": "[\"EV-SERUM-CHAIN\"]"
+    },
+    {
+      "kb_id": "KB-SERUM-05",
+      "product_id": "P-SERUM-DEMO-01",
+      "topic": "Tuyên bố về bao bì có bằng chứng gì?",
+      "allowed_answer": "Tài liệu thông số hộp giấy mô phỏng hỗ trợ phần hộp giấy ngoài, không bao gồm chai, nắp hoặc vòi bơm. Khả năng thu gom tại địa phương chưa được ghi nhận. Không thể kết luận toàn bộ bao bì thân thiện môi trường. [Nguồn: SRC-SERUM-PACK; dữ liệu minh họa.]",
+      "fact": "Tài liệu thông số hộp giấy mô phỏng hỗ trợ phần hộp giấy ngoài, không bao gồm chai, nắp hoặc vòi bơm. Khả năng thu gom tại địa phương chưa được ghi nhận. Không thể kết luận toàn bộ bao bì thân thiện môi trường. [Nguồn: SRC-SERUM-PACK; dữ liệu minh họa.]",
+      "confidence": "SIMULATION_ONLY",
+      "source_evidence_ids": "[\"EV-SERUM-PACK\"]"
+    },
+    {
+      "kb_id": "KB-SERUM-06",
+      "product_id": "P-SERUM-DEMO-01",
+      "topic": "Tuyên bố giảm 30% nhựa có phù hợp không?",
+      "allowed_answer": "Chưa đủ thông tin để kết luận. Tài liệu mô phỏng nói về mục tiêu cho dòng REFILL-DEMO năm 2025, không phải sản phẩm hoặc lô đang xem; thiếu mức nền và số liệu đo. [Nguồn: SRC-SERUM-POLICY; dữ liệu minh họa.]",
+      "fact": "Chưa đủ thông tin để kết luận. Tài liệu mô phỏng nói về mục tiêu cho dòng REFILL-DEMO năm 2025, không phải sản phẩm hoặc lô đang xem; thiếu mức nền và số liệu đo. [Nguồn: SRC-SERUM-POLICY; dữ liệu minh họa.]",
+      "confidence": "SIMULATION_ONLY",
+      "source_evidence_ids": "[\"EV-SERUM-POLICY\"]"
+    },
+    {
+      "kb_id": "KB-SERUM-07",
+      "product_id": "P-SERUM-DEMO-01",
+      "topic": "Mua qua sàn có chứng minh sản phẩm chính hãng không?",
+      "allowed_answer": "Không. Đơn hàng và tên gian hàng minh họa chỉ mô tả kênh mua, không chứng minh chính hãng. Cần hồ sơ thực và đối chiếu với các bên có trách nhiệm. [Nguồn: SRC-SERUM-CHAIN; dữ liệu minh họa.]",
+      "fact": "Không. Đơn hàng và tên gian hàng minh họa chỉ mô tả kênh mua, không chứng minh chính hãng. Cần hồ sơ thực và đối chiếu với các bên có trách nhiệm. [Nguồn: SRC-SERUM-CHAIN; dữ liệu minh họa.]",
+      "confidence": "SIMULATION_ONLY",
+      "source_evidence_ids": "[\"EV-SERUM-CHAIN\"]"
+    },
+    {
+      "kb_id": "KB-SERUM-08",
+      "product_id": "P-SERUM-DEMO-01",
+      "topic": "Thông tin nào còn thiếu?",
+      "allowed_answer": "Hồ sơ chưa có chứng từ thực theo lô, xác nhận chuỗi giao nhận, kết quả kiểm nghiệm và căn cứ cho tuyên bố không thử nghiệm trên động vật. Chưa đủ thông tin để kết luận về hàng hóa thật. [Nguồn: SRC-SERUM-CHAIN; dữ liệu minh họa.]",
+      "fact": "Hồ sơ chưa có chứng từ thực theo lô, xác nhận chuỗi giao nhận, kết quả kiểm nghiệm và căn cứ cho tuyên bố không thử nghiệm trên động vật. Chưa đủ thông tin để kết luận về hàng hóa thật. [Nguồn: SRC-SERUM-CHAIN; dữ liệu minh họa.]",
+      "confidence": "SIMULATION_ONLY",
+      "source_evidence_ids": "[\"EV-SERUM-CHAIN\"]"
+    },
+    {
+      "kb_id": "KB-SERUM-09",
+      "product_id": "P-SERUM-DEMO-01",
+      "topic": "Thành phần sản phẩm là gì?",
+      "allowed_answer": "Thành phần giả định trong nhãn mẫu: Aqua, Glycerin, Sodium Hyaluronate. Đây không phải danh sách INCI đầy đủ; không dùng để đánh giá kích ứng, hiệu quả hay độ phù hợp cho da. [Nguồn: SRC-SERUM-LABEL; dữ liệu minh họa.]",
+      "fact": "Thành phần giả định trong nhãn mẫu: Aqua, Glycerin, Sodium Hyaluronate. Đây không phải danh sách INCI đầy đủ; không dùng để đánh giá kích ứng, hiệu quả hay độ phù hợp cho da. [Nguồn: SRC-SERUM-LABEL; dữ liệu minh họa.]",
+      "confidence": "SIMULATION_ONLY",
+      "source_evidence_ids": "[\"EV-SERUM-LABEL\"]"
+    },
+    {
+      "kb_id": "KB-SERUM-10",
+      "product_id": "P-SERUM-DEMO-01",
+      "topic": "Ai là nhà nhập khẩu và kênh phân phối?",
+      "allowed_answer": "Trong ví dụ, Nori Việt Nam là nhà nhập khẩu giả định. Gian hàng NORI LAB và kho sàn TMĐT mô phỏng đảm nhiệm khâu phân phối. Không đại diện doanh nghiệp hay sàn thật. [Nguồn: SRC-SERUM-CHAIN; dữ liệu minh họa.]",
+      "fact": "Trong ví dụ, Nori Việt Nam là nhà nhập khẩu giả định. Gian hàng NORI LAB và kho sàn TMĐT mô phỏng đảm nhiệm khâu phân phối. Không đại diện doanh nghiệp hay sàn thật. [Nguồn: SRC-SERUM-CHAIN; dữ liệu minh họa.]",
+      "confidence": "SIMULATION_ONLY",
+      "source_evidence_ids": "[\"EV-SERUM-CHAIN\"]"
+    },
+    {
+      "kb_id": "KB-SERUM-11",
+      "product_id": "P-SERUM-DEMO-01",
+      "topic": "Mã QR và blockchain có xác thực sản phẩm không?",
+      "allowed_answer": "QR mở đúng hồ sơ minh họa. Chuỗi băm SHA-256 mô phỏng giúp phát hiện dữ liệu bị thay đổi; không tự chứng minh dữ liệu đầu vào đúng, sản phẩm chính hãng hoặc an toàn. Chưa kết nối blockchain thật. [Nguồn: SRC-SERUM-CHAIN; dữ liệu minh họa.]",
+      "fact": "QR mở đúng hồ sơ minh họa. Chuỗi băm SHA-256 mô phỏng giúp phát hiện dữ liệu bị thay đổi; không tự chứng minh dữ liệu đầu vào đúng, sản phẩm chính hãng hoặc an toàn. Chưa kết nối blockchain thật. [Nguồn: SRC-SERUM-CHAIN; dữ liệu minh họa.]",
+      "confidence": "SIMULATION_ONLY",
+      "source_evidence_ids": "[\"EV-SERUM-CHAIN\"]"
+    },
+    {
+      "kb_id": "KB-SERUM-12",
+      "product_id": "P-SERUM-DEMO-01",
+      "topic": "Giá sản phẩm và giới hạn của trợ lý là gì?",
+      "allowed_answer": "Giá mẫu là 289.000 đ (giá giả định). Trợ lý trả lời mô phỏng từ bộ câu hỏi và tài liệu của hồ sơ; chưa kết nối mô hình AI thật và không tư vấn điều trị hoặc cam kết an toàn. [Nguồn: SRC-SERUM-LABEL; dữ liệu minh họa.]",
+      "fact": "Giá mẫu là 289.000 đ (giá giả định). Trợ lý trả lời mô phỏng từ bộ câu hỏi và tài liệu của hồ sơ; chưa kết nối mô hình AI thật và không tư vấn điều trị hoặc cam kết an toàn. [Nguồn: SRC-SERUM-LABEL; dữ liệu minh họa.]",
+      "confidence": "SIMULATION_ONLY",
+      "source_evidence_ids": "[\"EV-SERUM-LABEL\"]"
+    },
+    {
+      "kb_id": "KB-CREAM-01",
+      "product_id": "P-CREAM-DEMO-02",
+      "topic": "Sản phẩm này là gì?",
+      "allowed_answer": "Đây là Kem dưỡng ẩm NORI LAB, quy cách 50 g, tên dòng Cloud Cream. NORI LAB là thương hiệu giả định trong bản mẫu. [Nguồn: SRC-CREAM-LABEL; dữ liệu minh họa.]",
+      "fact": "Đây là Kem dưỡng ẩm NORI LAB, quy cách 50 g, tên dòng Cloud Cream. NORI LAB là thương hiệu giả định trong bản mẫu. [Nguồn: SRC-CREAM-LABEL; dữ liệu minh họa.]",
+      "confidence": "SIMULATION_ONLY",
+      "source_evidence_ids": "[\"EV-CREAM-LABEL\"]"
+    },
+    {
+      "kb_id": "KB-CREAM-02",
+      "product_id": "P-CREAM-DEMO-02",
+      "topic": "Sản phẩm này được sản xuất ở đâu?",
+      "allowed_answer": "Trong kịch bản, sản phẩm được sản xuất tại Nori Cosmetics Lab ở Seoul, Hàn Quốc. Đây là xuất xứ giả định, chưa có hồ sơ sản xuất thực tế để xác minh. [Nguồn: SRC-CREAM-LABEL; dữ liệu minh họa.]",
+      "fact": "Trong kịch bản, sản phẩm được sản xuất tại Nori Cosmetics Lab ở Seoul, Hàn Quốc. Đây là xuất xứ giả định, chưa có hồ sơ sản xuất thực tế để xác minh. [Nguồn: SRC-CREAM-LABEL; dữ liệu minh họa.]",
+      "confidence": "SIMULATION_ONLY",
+      "source_evidence_ids": "[\"EV-CREAM-LABEL\"]"
+    },
+    {
+      "kb_id": "KB-CREAM-03",
+      "product_id": "P-CREAM-DEMO-02",
+      "topic": "Mã lô, ngày sản xuất và hạn sử dụng là gì?",
+      "allowed_answer": "Mã lô minh họa là NL-CREAM-260805; ngày sản xuất 05/08/2026, hạn sử dụng 04/08/2029. Không dùng các mốc này cho hàng hóa thực tế. [Nguồn: SRC-CREAM-LABEL; dữ liệu minh họa.]",
+      "fact": "Mã lô minh họa là NL-CREAM-260805; ngày sản xuất 05/08/2026, hạn sử dụng 04/08/2029. Không dùng các mốc này cho hàng hóa thực tế. [Nguồn: SRC-CREAM-LABEL; dữ liệu minh họa.]",
+      "confidence": "SIMULATION_ONLY",
+      "source_evidence_ids": "[\"EV-CREAM-LABEL\"]"
+    },
+    {
+      "kb_id": "KB-CREAM-04",
+      "product_id": "P-CREAM-DEMO-02",
+      "topic": "Lô sản phẩm đã đi qua những đơn vị nào?",
+      "allowed_answer": "Hành trình giả định: Nori Ingredients → Nori Cosmetics Lab → Nori Test Lab → Nori Export → Nori Việt Nam → kho sàn TMĐT mô phỏng. Chi tiết thời gian được ghi trong tài liệu hành trình. [Nguồn: SRC-CREAM-CHAIN; dữ liệu minh họa.]",
+      "fact": "Hành trình giả định: Nori Ingredients → Nori Cosmetics Lab → Nori Test Lab → Nori Export → Nori Việt Nam → kho sàn TMĐT mô phỏng. Chi tiết thời gian được ghi trong tài liệu hành trình. [Nguồn: SRC-CREAM-CHAIN; dữ liệu minh họa.]",
+      "confidence": "SIMULATION_ONLY",
+      "source_evidence_ids": "[\"EV-CREAM-CHAIN\"]"
+    },
+    {
+      "kb_id": "KB-CREAM-05",
+      "product_id": "P-CREAM-DEMO-02",
+      "topic": "Tuyên bố về bao bì có bằng chứng gì?",
+      "allowed_answer": "Tài liệu thông số hộp giấy mô phỏng hỗ trợ phần hộp giấy ngoài, không bao gồm chai, nắp hoặc vòi bơm. Khả năng thu gom tại địa phương chưa được ghi nhận. Không thể kết luận toàn bộ bao bì thân thiện môi trường. [Nguồn: SRC-CREAM-PACK; dữ liệu minh họa.]",
+      "fact": "Tài liệu thông số hộp giấy mô phỏng hỗ trợ phần hộp giấy ngoài, không bao gồm chai, nắp hoặc vòi bơm. Khả năng thu gom tại địa phương chưa được ghi nhận. Không thể kết luận toàn bộ bao bì thân thiện môi trường. [Nguồn: SRC-CREAM-PACK; dữ liệu minh họa.]",
+      "confidence": "SIMULATION_ONLY",
+      "source_evidence_ids": "[\"EV-CREAM-PACK\"]"
+    },
+    {
+      "kb_id": "KB-CREAM-06",
+      "product_id": "P-CREAM-DEMO-02",
+      "topic": "Tuyên bố giảm 30% nhựa có phù hợp không?",
+      "allowed_answer": "Chưa đủ thông tin để kết luận. Tài liệu mô phỏng nói về mục tiêu cho dòng REFILL-DEMO năm 2025, không phải sản phẩm hoặc lô đang xem; thiếu mức nền và số liệu đo. [Nguồn: SRC-CREAM-POLICY; dữ liệu minh họa.]",
+      "fact": "Chưa đủ thông tin để kết luận. Tài liệu mô phỏng nói về mục tiêu cho dòng REFILL-DEMO năm 2025, không phải sản phẩm hoặc lô đang xem; thiếu mức nền và số liệu đo. [Nguồn: SRC-CREAM-POLICY; dữ liệu minh họa.]",
+      "confidence": "SIMULATION_ONLY",
+      "source_evidence_ids": "[\"EV-CREAM-POLICY\"]"
+    },
+    {
+      "kb_id": "KB-CREAM-07",
+      "product_id": "P-CREAM-DEMO-02",
+      "topic": "Mua qua sàn có chứng minh sản phẩm chính hãng không?",
+      "allowed_answer": "Không. Đơn hàng và tên gian hàng minh họa chỉ mô tả kênh mua, không chứng minh chính hãng. Cần hồ sơ thực và đối chiếu với các bên có trách nhiệm. [Nguồn: SRC-CREAM-CHAIN; dữ liệu minh họa.]",
+      "fact": "Không. Đơn hàng và tên gian hàng minh họa chỉ mô tả kênh mua, không chứng minh chính hãng. Cần hồ sơ thực và đối chiếu với các bên có trách nhiệm. [Nguồn: SRC-CREAM-CHAIN; dữ liệu minh họa.]",
+      "confidence": "SIMULATION_ONLY",
+      "source_evidence_ids": "[\"EV-CREAM-CHAIN\"]"
+    },
+    {
+      "kb_id": "KB-CREAM-08",
+      "product_id": "P-CREAM-DEMO-02",
+      "topic": "Thông tin nào còn thiếu?",
+      "allowed_answer": "Hồ sơ chưa có chứng từ thực theo lô, xác nhận chuỗi giao nhận, kết quả kiểm nghiệm và căn cứ cho tuyên bố không thử nghiệm trên động vật. Chưa đủ thông tin để kết luận về hàng hóa thật. [Nguồn: SRC-CREAM-CHAIN; dữ liệu minh họa.]",
+      "fact": "Hồ sơ chưa có chứng từ thực theo lô, xác nhận chuỗi giao nhận, kết quả kiểm nghiệm và căn cứ cho tuyên bố không thử nghiệm trên động vật. Chưa đủ thông tin để kết luận về hàng hóa thật. [Nguồn: SRC-CREAM-CHAIN; dữ liệu minh họa.]",
+      "confidence": "SIMULATION_ONLY",
+      "source_evidence_ids": "[\"EV-CREAM-CHAIN\"]"
+    },
+    {
+      "kb_id": "KB-CREAM-09",
+      "product_id": "P-CREAM-DEMO-02",
+      "topic": "Thành phần sản phẩm là gì?",
+      "allowed_answer": "Thành phần giả định trong nhãn mẫu: Aqua, Glycerin, Squalane. Đây không phải danh sách INCI đầy đủ; không dùng để đánh giá kích ứng, hiệu quả hay độ phù hợp cho da. [Nguồn: SRC-CREAM-LABEL; dữ liệu minh họa.]",
+      "fact": "Thành phần giả định trong nhãn mẫu: Aqua, Glycerin, Squalane. Đây không phải danh sách INCI đầy đủ; không dùng để đánh giá kích ứng, hiệu quả hay độ phù hợp cho da. [Nguồn: SRC-CREAM-LABEL; dữ liệu minh họa.]",
+      "confidence": "SIMULATION_ONLY",
+      "source_evidence_ids": "[\"EV-CREAM-LABEL\"]"
+    },
+    {
+      "kb_id": "KB-CREAM-10",
+      "product_id": "P-CREAM-DEMO-02",
+      "topic": "Ai là nhà nhập khẩu và kênh phân phối?",
+      "allowed_answer": "Trong ví dụ, Nori Việt Nam là nhà nhập khẩu giả định. Gian hàng NORI LAB và kho sàn TMĐT mô phỏng đảm nhiệm khâu phân phối. Không đại diện doanh nghiệp hay sàn thật. [Nguồn: SRC-CREAM-CHAIN; dữ liệu minh họa.]",
+      "fact": "Trong ví dụ, Nori Việt Nam là nhà nhập khẩu giả định. Gian hàng NORI LAB và kho sàn TMĐT mô phỏng đảm nhiệm khâu phân phối. Không đại diện doanh nghiệp hay sàn thật. [Nguồn: SRC-CREAM-CHAIN; dữ liệu minh họa.]",
+      "confidence": "SIMULATION_ONLY",
+      "source_evidence_ids": "[\"EV-CREAM-CHAIN\"]"
+    },
+    {
+      "kb_id": "KB-CREAM-11",
+      "product_id": "P-CREAM-DEMO-02",
+      "topic": "Mã QR và blockchain có xác thực sản phẩm không?",
+      "allowed_answer": "QR mở đúng hồ sơ minh họa. Chuỗi băm SHA-256 mô phỏng giúp phát hiện dữ liệu bị thay đổi; không tự chứng minh dữ liệu đầu vào đúng, sản phẩm chính hãng hoặc an toàn. Chưa kết nối blockchain thật. [Nguồn: SRC-CREAM-CHAIN; dữ liệu minh họa.]",
+      "fact": "QR mở đúng hồ sơ minh họa. Chuỗi băm SHA-256 mô phỏng giúp phát hiện dữ liệu bị thay đổi; không tự chứng minh dữ liệu đầu vào đúng, sản phẩm chính hãng hoặc an toàn. Chưa kết nối blockchain thật. [Nguồn: SRC-CREAM-CHAIN; dữ liệu minh họa.]",
+      "confidence": "SIMULATION_ONLY",
+      "source_evidence_ids": "[\"EV-CREAM-CHAIN\"]"
+    },
+    {
+      "kb_id": "KB-CREAM-12",
+      "product_id": "P-CREAM-DEMO-02",
+      "topic": "Giá sản phẩm và giới hạn của trợ lý là gì?",
+      "allowed_answer": "Giá mẫu là 329.000 đ (giá giả định). Trợ lý trả lời mô phỏng từ bộ câu hỏi và tài liệu của hồ sơ; chưa kết nối mô hình AI thật và không tư vấn điều trị hoặc cam kết an toàn. [Nguồn: SRC-CREAM-LABEL; dữ liệu minh họa.]",
+      "fact": "Giá mẫu là 329.000 đ (giá giả định). Trợ lý trả lời mô phỏng từ bộ câu hỏi và tài liệu của hồ sơ; chưa kết nối mô hình AI thật và không tư vấn điều trị hoặc cam kết an toàn. [Nguồn: SRC-CREAM-LABEL; dữ liệu minh họa.]",
+      "confidence": "SIMULATION_ONLY",
+      "source_evidence_ids": "[\"EV-CREAM-LABEL\"]"
+    },
+    {
+      "kb_id": "KB-TONER-01",
+      "product_id": "P-TONER-DEMO-03",
+      "topic": "Sản phẩm này là gì?",
+      "allowed_answer": "Đây là Nước cân bằng NORI LAB, quy cách 150 ml, tên dòng Soft Toner. NORI LAB là thương hiệu giả định trong bản mẫu. [Nguồn: SRC-TONER-LABEL; dữ liệu minh họa.]",
+      "fact": "Đây là Nước cân bằng NORI LAB, quy cách 150 ml, tên dòng Soft Toner. NORI LAB là thương hiệu giả định trong bản mẫu. [Nguồn: SRC-TONER-LABEL; dữ liệu minh họa.]",
+      "confidence": "SIMULATION_ONLY",
+      "source_evidence_ids": "[\"EV-TONER-LABEL\"]"
+    },
+    {
+      "kb_id": "KB-TONER-02",
+      "product_id": "P-TONER-DEMO-03",
+      "topic": "Sản phẩm này được sản xuất ở đâu?",
+      "allowed_answer": "Trong kịch bản, sản phẩm được sản xuất tại Nori Cosmetics Lab ở Seoul, Hàn Quốc. Đây là xuất xứ giả định, chưa có hồ sơ sản xuất thực tế để xác minh. [Nguồn: SRC-TONER-LABEL; dữ liệu minh họa.]",
+      "fact": "Trong kịch bản, sản phẩm được sản xuất tại Nori Cosmetics Lab ở Seoul, Hàn Quốc. Đây là xuất xứ giả định, chưa có hồ sơ sản xuất thực tế để xác minh. [Nguồn: SRC-TONER-LABEL; dữ liệu minh họa.]",
+      "confidence": "SIMULATION_ONLY",
+      "source_evidence_ids": "[\"EV-TONER-LABEL\"]"
+    },
+    {
+      "kb_id": "KB-TONER-03",
+      "product_id": "P-TONER-DEMO-03",
+      "topic": "Mã lô, ngày sản xuất và hạn sử dụng là gì?",
+      "allowed_answer": "Mã lô minh họa là NL-TONER-260805; ngày sản xuất 05/08/2026, hạn sử dụng 04/08/2029. Không dùng các mốc này cho hàng hóa thực tế. [Nguồn: SRC-TONER-LABEL; dữ liệu minh họa.]",
+      "fact": "Mã lô minh họa là NL-TONER-260805; ngày sản xuất 05/08/2026, hạn sử dụng 04/08/2029. Không dùng các mốc này cho hàng hóa thực tế. [Nguồn: SRC-TONER-LABEL; dữ liệu minh họa.]",
+      "confidence": "SIMULATION_ONLY",
+      "source_evidence_ids": "[\"EV-TONER-LABEL\"]"
+    },
+    {
+      "kb_id": "KB-TONER-04",
+      "product_id": "P-TONER-DEMO-03",
+      "topic": "Lô sản phẩm đã đi qua những đơn vị nào?",
+      "allowed_answer": "Hành trình giả định: Nori Ingredients → Nori Cosmetics Lab → Nori Test Lab → Nori Export → Nori Việt Nam → kho sàn TMĐT mô phỏng. Chi tiết thời gian được ghi trong tài liệu hành trình. [Nguồn: SRC-TONER-CHAIN; dữ liệu minh họa.]",
+      "fact": "Hành trình giả định: Nori Ingredients → Nori Cosmetics Lab → Nori Test Lab → Nori Export → Nori Việt Nam → kho sàn TMĐT mô phỏng. Chi tiết thời gian được ghi trong tài liệu hành trình. [Nguồn: SRC-TONER-CHAIN; dữ liệu minh họa.]",
+      "confidence": "SIMULATION_ONLY",
+      "source_evidence_ids": "[\"EV-TONER-CHAIN\"]"
+    },
+    {
+      "kb_id": "KB-TONER-05",
+      "product_id": "P-TONER-DEMO-03",
+      "topic": "Tuyên bố về bao bì có bằng chứng gì?",
+      "allowed_answer": "Tài liệu thông số hộp giấy mô phỏng hỗ trợ phần hộp giấy ngoài, không bao gồm chai, nắp hoặc vòi bơm. Khả năng thu gom tại địa phương chưa được ghi nhận. Không thể kết luận toàn bộ bao bì thân thiện môi trường. [Nguồn: SRC-TONER-PACK; dữ liệu minh họa.]",
+      "fact": "Tài liệu thông số hộp giấy mô phỏng hỗ trợ phần hộp giấy ngoài, không bao gồm chai, nắp hoặc vòi bơm. Khả năng thu gom tại địa phương chưa được ghi nhận. Không thể kết luận toàn bộ bao bì thân thiện môi trường. [Nguồn: SRC-TONER-PACK; dữ liệu minh họa.]",
+      "confidence": "SIMULATION_ONLY",
+      "source_evidence_ids": "[\"EV-TONER-PACK\"]"
+    },
+    {
+      "kb_id": "KB-TONER-06",
+      "product_id": "P-TONER-DEMO-03",
+      "topic": "Tuyên bố giảm 30% nhựa có phù hợp không?",
+      "allowed_answer": "Chưa đủ thông tin để kết luận. Tài liệu mô phỏng nói về mục tiêu cho dòng REFILL-DEMO năm 2025, không phải sản phẩm hoặc lô đang xem; thiếu mức nền và số liệu đo. [Nguồn: SRC-TONER-POLICY; dữ liệu minh họa.]",
+      "fact": "Chưa đủ thông tin để kết luận. Tài liệu mô phỏng nói về mục tiêu cho dòng REFILL-DEMO năm 2025, không phải sản phẩm hoặc lô đang xem; thiếu mức nền và số liệu đo. [Nguồn: SRC-TONER-POLICY; dữ liệu minh họa.]",
+      "confidence": "SIMULATION_ONLY",
+      "source_evidence_ids": "[\"EV-TONER-POLICY\"]"
+    },
+    {
+      "kb_id": "KB-TONER-07",
+      "product_id": "P-TONER-DEMO-03",
+      "topic": "Mua qua sàn có chứng minh sản phẩm chính hãng không?",
+      "allowed_answer": "Không. Đơn hàng và tên gian hàng minh họa chỉ mô tả kênh mua, không chứng minh chính hãng. Cần hồ sơ thực và đối chiếu với các bên có trách nhiệm. [Nguồn: SRC-TONER-CHAIN; dữ liệu minh họa.]",
+      "fact": "Không. Đơn hàng và tên gian hàng minh họa chỉ mô tả kênh mua, không chứng minh chính hãng. Cần hồ sơ thực và đối chiếu với các bên có trách nhiệm. [Nguồn: SRC-TONER-CHAIN; dữ liệu minh họa.]",
+      "confidence": "SIMULATION_ONLY",
+      "source_evidence_ids": "[\"EV-TONER-CHAIN\"]"
+    },
+    {
+      "kb_id": "KB-TONER-08",
+      "product_id": "P-TONER-DEMO-03",
+      "topic": "Thông tin nào còn thiếu?",
+      "allowed_answer": "Hồ sơ chưa có chứng từ thực theo lô, xác nhận chuỗi giao nhận, kết quả kiểm nghiệm và căn cứ cho tuyên bố không thử nghiệm trên động vật. Chưa đủ thông tin để kết luận về hàng hóa thật. [Nguồn: SRC-TONER-CHAIN; dữ liệu minh họa.]",
+      "fact": "Hồ sơ chưa có chứng từ thực theo lô, xác nhận chuỗi giao nhận, kết quả kiểm nghiệm và căn cứ cho tuyên bố không thử nghiệm trên động vật. Chưa đủ thông tin để kết luận về hàng hóa thật. [Nguồn: SRC-TONER-CHAIN; dữ liệu minh họa.]",
+      "confidence": "SIMULATION_ONLY",
+      "source_evidence_ids": "[\"EV-TONER-CHAIN\"]"
+    },
+    {
+      "kb_id": "KB-TONER-09",
+      "product_id": "P-TONER-DEMO-03",
+      "topic": "Thành phần sản phẩm là gì?",
+      "allowed_answer": "Thành phần giả định trong nhãn mẫu: Aqua, Glycerin, Panthenol. Đây không phải danh sách INCI đầy đủ; không dùng để đánh giá kích ứng, hiệu quả hay độ phù hợp cho da. [Nguồn: SRC-TONER-LABEL; dữ liệu minh họa.]",
+      "fact": "Thành phần giả định trong nhãn mẫu: Aqua, Glycerin, Panthenol. Đây không phải danh sách INCI đầy đủ; không dùng để đánh giá kích ứng, hiệu quả hay độ phù hợp cho da. [Nguồn: SRC-TONER-LABEL; dữ liệu minh họa.]",
+      "confidence": "SIMULATION_ONLY",
+      "source_evidence_ids": "[\"EV-TONER-LABEL\"]"
+    },
+    {
+      "kb_id": "KB-TONER-10",
+      "product_id": "P-TONER-DEMO-03",
+      "topic": "Ai là nhà nhập khẩu và kênh phân phối?",
+      "allowed_answer": "Trong ví dụ, Nori Việt Nam là nhà nhập khẩu giả định. Gian hàng NORI LAB và kho sàn TMĐT mô phỏng đảm nhiệm khâu phân phối. Không đại diện doanh nghiệp hay sàn thật. [Nguồn: SRC-TONER-CHAIN; dữ liệu minh họa.]",
+      "fact": "Trong ví dụ, Nori Việt Nam là nhà nhập khẩu giả định. Gian hàng NORI LAB và kho sàn TMĐT mô phỏng đảm nhiệm khâu phân phối. Không đại diện doanh nghiệp hay sàn thật. [Nguồn: SRC-TONER-CHAIN; dữ liệu minh họa.]",
+      "confidence": "SIMULATION_ONLY",
+      "source_evidence_ids": "[\"EV-TONER-CHAIN\"]"
+    },
+    {
+      "kb_id": "KB-TONER-11",
+      "product_id": "P-TONER-DEMO-03",
+      "topic": "Mã QR và blockchain có xác thực sản phẩm không?",
+      "allowed_answer": "QR mở đúng hồ sơ minh họa. Chuỗi băm SHA-256 mô phỏng giúp phát hiện dữ liệu bị thay đổi; không tự chứng minh dữ liệu đầu vào đúng, sản phẩm chính hãng hoặc an toàn. Chưa kết nối blockchain thật. [Nguồn: SRC-TONER-CHAIN; dữ liệu minh họa.]",
+      "fact": "QR mở đúng hồ sơ minh họa. Chuỗi băm SHA-256 mô phỏng giúp phát hiện dữ liệu bị thay đổi; không tự chứng minh dữ liệu đầu vào đúng, sản phẩm chính hãng hoặc an toàn. Chưa kết nối blockchain thật. [Nguồn: SRC-TONER-CHAIN; dữ liệu minh họa.]",
+      "confidence": "SIMULATION_ONLY",
+      "source_evidence_ids": "[\"EV-TONER-CHAIN\"]"
+    },
+    {
+      "kb_id": "KB-TONER-12",
+      "product_id": "P-TONER-DEMO-03",
+      "topic": "Giá sản phẩm và giới hạn của trợ lý là gì?",
+      "allowed_answer": "Giá mẫu là 229.000 đ (giá giả định). Trợ lý trả lời mô phỏng từ bộ câu hỏi và tài liệu của hồ sơ; chưa kết nối mô hình AI thật và không tư vấn điều trị hoặc cam kết an toàn. [Nguồn: SRC-TONER-LABEL; dữ liệu minh họa.]",
+      "fact": "Giá mẫu là 229.000 đ (giá giả định). Trợ lý trả lời mô phỏng từ bộ câu hỏi và tài liệu của hồ sơ; chưa kết nối mô hình AI thật và không tư vấn điều trị hoặc cam kết an toàn. [Nguồn: SRC-TONER-LABEL; dữ liệu minh họa.]",
+      "confidence": "SIMULATION_ONLY",
+      "source_evidence_ids": "[\"EV-TONER-LABEL\"]"
+    },
+    {
+      "kb_id": "KB-CLEANSER-01",
+      "product_id": "P-CLEANSER-DEMO-04",
+      "topic": "Sản phẩm này là gì?",
+      "allowed_answer": "Đây là Sữa rửa mặt NORI LAB, quy cách 120 ml, tên dòng Gentle Cleanser. NORI LAB là thương hiệu giả định trong bản mẫu. [Nguồn: SRC-CLEANSER-LABEL; dữ liệu minh họa.]",
+      "fact": "Đây là Sữa rửa mặt NORI LAB, quy cách 120 ml, tên dòng Gentle Cleanser. NORI LAB là thương hiệu giả định trong bản mẫu. [Nguồn: SRC-CLEANSER-LABEL; dữ liệu minh họa.]",
+      "confidence": "SIMULATION_ONLY",
+      "source_evidence_ids": "[\"EV-CLEANSER-LABEL\"]"
+    },
+    {
+      "kb_id": "KB-CLEANSER-02",
+      "product_id": "P-CLEANSER-DEMO-04",
+      "topic": "Sản phẩm này được sản xuất ở đâu?",
+      "allowed_answer": "Trong kịch bản, sản phẩm được sản xuất tại Nori Cosmetics Lab ở Seoul, Hàn Quốc. Đây là xuất xứ giả định, chưa có hồ sơ sản xuất thực tế để xác minh. [Nguồn: SRC-CLEANSER-LABEL; dữ liệu minh họa.]",
+      "fact": "Trong kịch bản, sản phẩm được sản xuất tại Nori Cosmetics Lab ở Seoul, Hàn Quốc. Đây là xuất xứ giả định, chưa có hồ sơ sản xuất thực tế để xác minh. [Nguồn: SRC-CLEANSER-LABEL; dữ liệu minh họa.]",
+      "confidence": "SIMULATION_ONLY",
+      "source_evidence_ids": "[\"EV-CLEANSER-LABEL\"]"
+    },
+    {
+      "kb_id": "KB-CLEANSER-03",
+      "product_id": "P-CLEANSER-DEMO-04",
+      "topic": "Mã lô, ngày sản xuất và hạn sử dụng là gì?",
+      "allowed_answer": "Mã lô minh họa là NL-CLEANSER-260805; ngày sản xuất 05/08/2026, hạn sử dụng 04/08/2029. Không dùng các mốc này cho hàng hóa thực tế. [Nguồn: SRC-CLEANSER-LABEL; dữ liệu minh họa.]",
+      "fact": "Mã lô minh họa là NL-CLEANSER-260805; ngày sản xuất 05/08/2026, hạn sử dụng 04/08/2029. Không dùng các mốc này cho hàng hóa thực tế. [Nguồn: SRC-CLEANSER-LABEL; dữ liệu minh họa.]",
+      "confidence": "SIMULATION_ONLY",
+      "source_evidence_ids": "[\"EV-CLEANSER-LABEL\"]"
+    },
+    {
+      "kb_id": "KB-CLEANSER-04",
+      "product_id": "P-CLEANSER-DEMO-04",
+      "topic": "Lô sản phẩm đã đi qua những đơn vị nào?",
+      "allowed_answer": "Hành trình giả định: Nori Ingredients → Nori Cosmetics Lab → Nori Test Lab → Nori Export → Nori Việt Nam → kho sàn TMĐT mô phỏng. Chi tiết thời gian được ghi trong tài liệu hành trình. [Nguồn: SRC-CLEANSER-CHAIN; dữ liệu minh họa.]",
+      "fact": "Hành trình giả định: Nori Ingredients → Nori Cosmetics Lab → Nori Test Lab → Nori Export → Nori Việt Nam → kho sàn TMĐT mô phỏng. Chi tiết thời gian được ghi trong tài liệu hành trình. [Nguồn: SRC-CLEANSER-CHAIN; dữ liệu minh họa.]",
+      "confidence": "SIMULATION_ONLY",
+      "source_evidence_ids": "[\"EV-CLEANSER-CHAIN\"]"
+    },
+    {
+      "kb_id": "KB-CLEANSER-05",
+      "product_id": "P-CLEANSER-DEMO-04",
+      "topic": "Tuyên bố về bao bì có bằng chứng gì?",
+      "allowed_answer": "Tài liệu thông số hộp giấy mô phỏng hỗ trợ phần hộp giấy ngoài, không bao gồm chai, nắp hoặc vòi bơm. Khả năng thu gom tại địa phương chưa được ghi nhận. Không thể kết luận toàn bộ bao bì thân thiện môi trường. [Nguồn: SRC-CLEANSER-PACK; dữ liệu minh họa.]",
+      "fact": "Tài liệu thông số hộp giấy mô phỏng hỗ trợ phần hộp giấy ngoài, không bao gồm chai, nắp hoặc vòi bơm. Khả năng thu gom tại địa phương chưa được ghi nhận. Không thể kết luận toàn bộ bao bì thân thiện môi trường. [Nguồn: SRC-CLEANSER-PACK; dữ liệu minh họa.]",
+      "confidence": "SIMULATION_ONLY",
+      "source_evidence_ids": "[\"EV-CLEANSER-PACK\"]"
+    },
+    {
+      "kb_id": "KB-CLEANSER-06",
+      "product_id": "P-CLEANSER-DEMO-04",
+      "topic": "Tuyên bố giảm 30% nhựa có phù hợp không?",
+      "allowed_answer": "Chưa đủ thông tin để kết luận. Tài liệu mô phỏng nói về mục tiêu cho dòng REFILL-DEMO năm 2025, không phải sản phẩm hoặc lô đang xem; thiếu mức nền và số liệu đo. [Nguồn: SRC-CLEANSER-POLICY; dữ liệu minh họa.]",
+      "fact": "Chưa đủ thông tin để kết luận. Tài liệu mô phỏng nói về mục tiêu cho dòng REFILL-DEMO năm 2025, không phải sản phẩm hoặc lô đang xem; thiếu mức nền và số liệu đo. [Nguồn: SRC-CLEANSER-POLICY; dữ liệu minh họa.]",
+      "confidence": "SIMULATION_ONLY",
+      "source_evidence_ids": "[\"EV-CLEANSER-POLICY\"]"
+    },
+    {
+      "kb_id": "KB-CLEANSER-07",
+      "product_id": "P-CLEANSER-DEMO-04",
+      "topic": "Mua qua sàn có chứng minh sản phẩm chính hãng không?",
+      "allowed_answer": "Không. Đơn hàng và tên gian hàng minh họa chỉ mô tả kênh mua, không chứng minh chính hãng. Cần hồ sơ thực và đối chiếu với các bên có trách nhiệm. [Nguồn: SRC-CLEANSER-CHAIN; dữ liệu minh họa.]",
+      "fact": "Không. Đơn hàng và tên gian hàng minh họa chỉ mô tả kênh mua, không chứng minh chính hãng. Cần hồ sơ thực và đối chiếu với các bên có trách nhiệm. [Nguồn: SRC-CLEANSER-CHAIN; dữ liệu minh họa.]",
+      "confidence": "SIMULATION_ONLY",
+      "source_evidence_ids": "[\"EV-CLEANSER-CHAIN\"]"
+    },
+    {
+      "kb_id": "KB-CLEANSER-08",
+      "product_id": "P-CLEANSER-DEMO-04",
+      "topic": "Thông tin nào còn thiếu?",
+      "allowed_answer": "Hồ sơ chưa có chứng từ thực theo lô, xác nhận chuỗi giao nhận, kết quả kiểm nghiệm và căn cứ cho tuyên bố không thử nghiệm trên động vật. Chưa đủ thông tin để kết luận về hàng hóa thật. [Nguồn: SRC-CLEANSER-CHAIN; dữ liệu minh họa.]",
+      "fact": "Hồ sơ chưa có chứng từ thực theo lô, xác nhận chuỗi giao nhận, kết quả kiểm nghiệm và căn cứ cho tuyên bố không thử nghiệm trên động vật. Chưa đủ thông tin để kết luận về hàng hóa thật. [Nguồn: SRC-CLEANSER-CHAIN; dữ liệu minh họa.]",
+      "confidence": "SIMULATION_ONLY",
+      "source_evidence_ids": "[\"EV-CLEANSER-CHAIN\"]"
+    },
+    {
+      "kb_id": "KB-CLEANSER-09",
+      "product_id": "P-CLEANSER-DEMO-04",
+      "topic": "Thành phần sản phẩm là gì?",
+      "allowed_answer": "Thành phần giả định trong nhãn mẫu: Aqua, Glycerin, Cocamidopropyl Betaine. Đây không phải danh sách INCI đầy đủ; không dùng để đánh giá kích ứng, hiệu quả hay độ phù hợp cho da. [Nguồn: SRC-CLEANSER-LABEL; dữ liệu minh họa.]",
+      "fact": "Thành phần giả định trong nhãn mẫu: Aqua, Glycerin, Cocamidopropyl Betaine. Đây không phải danh sách INCI đầy đủ; không dùng để đánh giá kích ứng, hiệu quả hay độ phù hợp cho da. [Nguồn: SRC-CLEANSER-LABEL; dữ liệu minh họa.]",
+      "confidence": "SIMULATION_ONLY",
+      "source_evidence_ids": "[\"EV-CLEANSER-LABEL\"]"
+    },
+    {
+      "kb_id": "KB-CLEANSER-10",
+      "product_id": "P-CLEANSER-DEMO-04",
+      "topic": "Ai là nhà nhập khẩu và kênh phân phối?",
+      "allowed_answer": "Trong ví dụ, Nori Việt Nam là nhà nhập khẩu giả định. Gian hàng NORI LAB và kho sàn TMĐT mô phỏng đảm nhiệm khâu phân phối. Không đại diện doanh nghiệp hay sàn thật. [Nguồn: SRC-CLEANSER-CHAIN; dữ liệu minh họa.]",
+      "fact": "Trong ví dụ, Nori Việt Nam là nhà nhập khẩu giả định. Gian hàng NORI LAB và kho sàn TMĐT mô phỏng đảm nhiệm khâu phân phối. Không đại diện doanh nghiệp hay sàn thật. [Nguồn: SRC-CLEANSER-CHAIN; dữ liệu minh họa.]",
+      "confidence": "SIMULATION_ONLY",
+      "source_evidence_ids": "[\"EV-CLEANSER-CHAIN\"]"
+    },
+    {
+      "kb_id": "KB-CLEANSER-11",
+      "product_id": "P-CLEANSER-DEMO-04",
+      "topic": "Mã QR và blockchain có xác thực sản phẩm không?",
+      "allowed_answer": "QR mở đúng hồ sơ minh họa. Chuỗi băm SHA-256 mô phỏng giúp phát hiện dữ liệu bị thay đổi; không tự chứng minh dữ liệu đầu vào đúng, sản phẩm chính hãng hoặc an toàn. Chưa kết nối blockchain thật. [Nguồn: SRC-CLEANSER-CHAIN; dữ liệu minh họa.]",
+      "fact": "QR mở đúng hồ sơ minh họa. Chuỗi băm SHA-256 mô phỏng giúp phát hiện dữ liệu bị thay đổi; không tự chứng minh dữ liệu đầu vào đúng, sản phẩm chính hãng hoặc an toàn. Chưa kết nối blockchain thật. [Nguồn: SRC-CLEANSER-CHAIN; dữ liệu minh họa.]",
+      "confidence": "SIMULATION_ONLY",
+      "source_evidence_ids": "[\"EV-CLEANSER-CHAIN\"]"
+    },
+    {
+      "kb_id": "KB-CLEANSER-12",
+      "product_id": "P-CLEANSER-DEMO-04",
+      "topic": "Giá sản phẩm và giới hạn của trợ lý là gì?",
+      "allowed_answer": "Giá mẫu là 199.000 đ (giá giả định). Trợ lý trả lời mô phỏng từ bộ câu hỏi và tài liệu của hồ sơ; chưa kết nối mô hình AI thật và không tư vấn điều trị hoặc cam kết an toàn. [Nguồn: SRC-CLEANSER-LABEL; dữ liệu minh họa.]",
+      "fact": "Giá mẫu là 199.000 đ (giá giả định). Trợ lý trả lời mô phỏng từ bộ câu hỏi và tài liệu của hồ sơ; chưa kết nối mô hình AI thật và không tư vấn điều trị hoặc cam kết an toàn. [Nguồn: SRC-CLEANSER-LABEL; dữ liệu minh họa.]",
+      "confidence": "SIMULATION_ONLY",
+      "source_evidence_ids": "[\"EV-CLEANSER-LABEL\"]"
+    },
+    {
+      "kb_id": "KB-OIL-01",
+      "product_id": "P-OIL-DEMO-05",
+      "topic": "Sản phẩm này là gì?",
+      "allowed_answer": "Đây là Dầu tẩy trang NORI LAB, quy cách 150 ml, tên dòng Silk Cleansing Oil. NORI LAB là thương hiệu giả định trong bản mẫu. [Nguồn: SRC-OIL-LABEL; dữ liệu minh họa.]",
+      "fact": "Đây là Dầu tẩy trang NORI LAB, quy cách 150 ml, tên dòng Silk Cleansing Oil. NORI LAB là thương hiệu giả định trong bản mẫu. [Nguồn: SRC-OIL-LABEL; dữ liệu minh họa.]",
+      "confidence": "SIMULATION_ONLY",
+      "source_evidence_ids": "[\"EV-OIL-LABEL\"]"
+    },
+    {
+      "kb_id": "KB-OIL-02",
+      "product_id": "P-OIL-DEMO-05",
+      "topic": "Sản phẩm này được sản xuất ở đâu?",
+      "allowed_answer": "Trong kịch bản, sản phẩm được sản xuất tại Nori Cosmetics Lab ở Seoul, Hàn Quốc. Đây là xuất xứ giả định, chưa có hồ sơ sản xuất thực tế để xác minh. [Nguồn: SRC-OIL-LABEL; dữ liệu minh họa.]",
+      "fact": "Trong kịch bản, sản phẩm được sản xuất tại Nori Cosmetics Lab ở Seoul, Hàn Quốc. Đây là xuất xứ giả định, chưa có hồ sơ sản xuất thực tế để xác minh. [Nguồn: SRC-OIL-LABEL; dữ liệu minh họa.]",
+      "confidence": "SIMULATION_ONLY",
+      "source_evidence_ids": "[\"EV-OIL-LABEL\"]"
+    },
+    {
+      "kb_id": "KB-OIL-03",
+      "product_id": "P-OIL-DEMO-05",
+      "topic": "Mã lô, ngày sản xuất và hạn sử dụng là gì?",
+      "allowed_answer": "Mã lô minh họa là NL-OIL-260805; ngày sản xuất 05/08/2026, hạn sử dụng 04/08/2029. Không dùng các mốc này cho hàng hóa thực tế. [Nguồn: SRC-OIL-LABEL; dữ liệu minh họa.]",
+      "fact": "Mã lô minh họa là NL-OIL-260805; ngày sản xuất 05/08/2026, hạn sử dụng 04/08/2029. Không dùng các mốc này cho hàng hóa thực tế. [Nguồn: SRC-OIL-LABEL; dữ liệu minh họa.]",
+      "confidence": "SIMULATION_ONLY",
+      "source_evidence_ids": "[\"EV-OIL-LABEL\"]"
+    },
+    {
+      "kb_id": "KB-OIL-04",
+      "product_id": "P-OIL-DEMO-05",
+      "topic": "Lô sản phẩm đã đi qua những đơn vị nào?",
+      "allowed_answer": "Hành trình giả định: Nori Ingredients → Nori Cosmetics Lab → Nori Test Lab → Nori Export → Nori Việt Nam → kho sàn TMĐT mô phỏng. Chi tiết thời gian được ghi trong tài liệu hành trình. [Nguồn: SRC-OIL-CHAIN; dữ liệu minh họa.]",
+      "fact": "Hành trình giả định: Nori Ingredients → Nori Cosmetics Lab → Nori Test Lab → Nori Export → Nori Việt Nam → kho sàn TMĐT mô phỏng. Chi tiết thời gian được ghi trong tài liệu hành trình. [Nguồn: SRC-OIL-CHAIN; dữ liệu minh họa.]",
+      "confidence": "SIMULATION_ONLY",
+      "source_evidence_ids": "[\"EV-OIL-CHAIN\"]"
+    },
+    {
+      "kb_id": "KB-OIL-05",
+      "product_id": "P-OIL-DEMO-05",
+      "topic": "Tuyên bố về bao bì có bằng chứng gì?",
+      "allowed_answer": "Tài liệu thông số hộp giấy mô phỏng hỗ trợ phần hộp giấy ngoài, không bao gồm chai, nắp hoặc vòi bơm. Khả năng thu gom tại địa phương chưa được ghi nhận. Không thể kết luận toàn bộ bao bì thân thiện môi trường. [Nguồn: SRC-OIL-PACK; dữ liệu minh họa.]",
+      "fact": "Tài liệu thông số hộp giấy mô phỏng hỗ trợ phần hộp giấy ngoài, không bao gồm chai, nắp hoặc vòi bơm. Khả năng thu gom tại địa phương chưa được ghi nhận. Không thể kết luận toàn bộ bao bì thân thiện môi trường. [Nguồn: SRC-OIL-PACK; dữ liệu minh họa.]",
+      "confidence": "SIMULATION_ONLY",
+      "source_evidence_ids": "[\"EV-OIL-PACK\"]"
+    },
+    {
+      "kb_id": "KB-OIL-06",
+      "product_id": "P-OIL-DEMO-05",
+      "topic": "Tuyên bố giảm 30% nhựa có phù hợp không?",
+      "allowed_answer": "Chưa đủ thông tin để kết luận. Tài liệu mô phỏng nói về mục tiêu cho dòng REFILL-DEMO năm 2025, không phải sản phẩm hoặc lô đang xem; thiếu mức nền và số liệu đo. [Nguồn: SRC-OIL-POLICY; dữ liệu minh họa.]",
+      "fact": "Chưa đủ thông tin để kết luận. Tài liệu mô phỏng nói về mục tiêu cho dòng REFILL-DEMO năm 2025, không phải sản phẩm hoặc lô đang xem; thiếu mức nền và số liệu đo. [Nguồn: SRC-OIL-POLICY; dữ liệu minh họa.]",
+      "confidence": "SIMULATION_ONLY",
+      "source_evidence_ids": "[\"EV-OIL-POLICY\"]"
+    },
+    {
+      "kb_id": "KB-OIL-07",
+      "product_id": "P-OIL-DEMO-05",
+      "topic": "Mua qua sàn có chứng minh sản phẩm chính hãng không?",
+      "allowed_answer": "Không. Đơn hàng và tên gian hàng minh họa chỉ mô tả kênh mua, không chứng minh chính hãng. Cần hồ sơ thực và đối chiếu với các bên có trách nhiệm. [Nguồn: SRC-OIL-CHAIN; dữ liệu minh họa.]",
+      "fact": "Không. Đơn hàng và tên gian hàng minh họa chỉ mô tả kênh mua, không chứng minh chính hãng. Cần hồ sơ thực và đối chiếu với các bên có trách nhiệm. [Nguồn: SRC-OIL-CHAIN; dữ liệu minh họa.]",
+      "confidence": "SIMULATION_ONLY",
+      "source_evidence_ids": "[\"EV-OIL-CHAIN\"]"
+    },
+    {
+      "kb_id": "KB-OIL-08",
+      "product_id": "P-OIL-DEMO-05",
+      "topic": "Thông tin nào còn thiếu?",
+      "allowed_answer": "Hồ sơ chưa có chứng từ thực theo lô, xác nhận chuỗi giao nhận, kết quả kiểm nghiệm và căn cứ cho tuyên bố không thử nghiệm trên động vật. Chưa đủ thông tin để kết luận về hàng hóa thật. [Nguồn: SRC-OIL-CHAIN; dữ liệu minh họa.]",
+      "fact": "Hồ sơ chưa có chứng từ thực theo lô, xác nhận chuỗi giao nhận, kết quả kiểm nghiệm và căn cứ cho tuyên bố không thử nghiệm trên động vật. Chưa đủ thông tin để kết luận về hàng hóa thật. [Nguồn: SRC-OIL-CHAIN; dữ liệu minh họa.]",
+      "confidence": "SIMULATION_ONLY",
+      "source_evidence_ids": "[\"EV-OIL-CHAIN\"]"
+    },
+    {
+      "kb_id": "KB-OIL-09",
+      "product_id": "P-OIL-DEMO-05",
+      "topic": "Thành phần sản phẩm là gì?",
+      "allowed_answer": "Thành phần giả định trong nhãn mẫu: Caprylic/Capric Triglyceride, Polyglyceryl-4 Oleate. Đây không phải danh sách INCI đầy đủ; không dùng để đánh giá kích ứng, hiệu quả hay độ phù hợp cho da. [Nguồn: SRC-OIL-LABEL; dữ liệu minh họa.]",
+      "fact": "Thành phần giả định trong nhãn mẫu: Caprylic/Capric Triglyceride, Polyglyceryl-4 Oleate. Đây không phải danh sách INCI đầy đủ; không dùng để đánh giá kích ứng, hiệu quả hay độ phù hợp cho da. [Nguồn: SRC-OIL-LABEL; dữ liệu minh họa.]",
+      "confidence": "SIMULATION_ONLY",
+      "source_evidence_ids": "[\"EV-OIL-LABEL\"]"
+    },
+    {
+      "kb_id": "KB-OIL-10",
+      "product_id": "P-OIL-DEMO-05",
+      "topic": "Ai là nhà nhập khẩu và kênh phân phối?",
+      "allowed_answer": "Trong ví dụ, Nori Việt Nam là nhà nhập khẩu giả định. Gian hàng NORI LAB và kho sàn TMĐT mô phỏng đảm nhiệm khâu phân phối. Không đại diện doanh nghiệp hay sàn thật. [Nguồn: SRC-OIL-CHAIN; dữ liệu minh họa.]",
+      "fact": "Trong ví dụ, Nori Việt Nam là nhà nhập khẩu giả định. Gian hàng NORI LAB và kho sàn TMĐT mô phỏng đảm nhiệm khâu phân phối. Không đại diện doanh nghiệp hay sàn thật. [Nguồn: SRC-OIL-CHAIN; dữ liệu minh họa.]",
+      "confidence": "SIMULATION_ONLY",
+      "source_evidence_ids": "[\"EV-OIL-CHAIN\"]"
+    },
+    {
+      "kb_id": "KB-OIL-11",
+      "product_id": "P-OIL-DEMO-05",
+      "topic": "Mã QR và blockchain có xác thực sản phẩm không?",
+      "allowed_answer": "QR mở đúng hồ sơ minh họa. Chuỗi băm SHA-256 mô phỏng giúp phát hiện dữ liệu bị thay đổi; không tự chứng minh dữ liệu đầu vào đúng, sản phẩm chính hãng hoặc an toàn. Chưa kết nối blockchain thật. [Nguồn: SRC-OIL-CHAIN; dữ liệu minh họa.]",
+      "fact": "QR mở đúng hồ sơ minh họa. Chuỗi băm SHA-256 mô phỏng giúp phát hiện dữ liệu bị thay đổi; không tự chứng minh dữ liệu đầu vào đúng, sản phẩm chính hãng hoặc an toàn. Chưa kết nối blockchain thật. [Nguồn: SRC-OIL-CHAIN; dữ liệu minh họa.]",
+      "confidence": "SIMULATION_ONLY",
+      "source_evidence_ids": "[\"EV-OIL-CHAIN\"]"
+    },
+    {
+      "kb_id": "KB-OIL-12",
+      "product_id": "P-OIL-DEMO-05",
+      "topic": "Giá sản phẩm và giới hạn của trợ lý là gì?",
+      "allowed_answer": "Giá mẫu là 259.000 đ (giá giả định). Trợ lý trả lời mô phỏng từ bộ câu hỏi và tài liệu của hồ sơ; chưa kết nối mô hình AI thật và không tư vấn điều trị hoặc cam kết an toàn. [Nguồn: SRC-OIL-LABEL; dữ liệu minh họa.]",
+      "fact": "Giá mẫu là 259.000 đ (giá giả định). Trợ lý trả lời mô phỏng từ bộ câu hỏi và tài liệu của hồ sơ; chưa kết nối mô hình AI thật và không tư vấn điều trị hoặc cam kết an toàn. [Nguồn: SRC-OIL-LABEL; dữ liệu minh họa.]",
+      "confidence": "SIMULATION_ONLY",
+      "source_evidence_ids": "[\"EV-OIL-LABEL\"]"
+    },
+    {
+      "kb_id": "KB-LIP-01",
+      "product_id": "P-LIP-DEMO-06",
+      "topic": "Sản phẩm này là gì?",
+      "allowed_answer": "Đây là Son tint NORI LAB, quy cách 4 g, tên dòng Rose Lip Tint. NORI LAB là thương hiệu giả định trong bản mẫu. [Nguồn: SRC-LIP-LABEL; dữ liệu minh họa.]",
+      "fact": "Đây là Son tint NORI LAB, quy cách 4 g, tên dòng Rose Lip Tint. NORI LAB là thương hiệu giả định trong bản mẫu. [Nguồn: SRC-LIP-LABEL; dữ liệu minh họa.]",
+      "confidence": "SIMULATION_ONLY",
+      "source_evidence_ids": "[\"EV-LIP-LABEL\"]"
+    },
+    {
+      "kb_id": "KB-LIP-02",
+      "product_id": "P-LIP-DEMO-06",
+      "topic": "Sản phẩm này được sản xuất ở đâu?",
+      "allowed_answer": "Trong kịch bản, sản phẩm được sản xuất tại Nori Cosmetics Lab ở Seoul, Hàn Quốc. Đây là xuất xứ giả định, chưa có hồ sơ sản xuất thực tế để xác minh. [Nguồn: SRC-LIP-LABEL; dữ liệu minh họa.]",
+      "fact": "Trong kịch bản, sản phẩm được sản xuất tại Nori Cosmetics Lab ở Seoul, Hàn Quốc. Đây là xuất xứ giả định, chưa có hồ sơ sản xuất thực tế để xác minh. [Nguồn: SRC-LIP-LABEL; dữ liệu minh họa.]",
+      "confidence": "SIMULATION_ONLY",
+      "source_evidence_ids": "[\"EV-LIP-LABEL\"]"
+    },
+    {
+      "kb_id": "KB-LIP-03",
+      "product_id": "P-LIP-DEMO-06",
+      "topic": "Mã lô, ngày sản xuất và hạn sử dụng là gì?",
+      "allowed_answer": "Mã lô minh họa là NL-LIP-260805; ngày sản xuất 05/08/2026, hạn sử dụng 04/08/2029. Không dùng các mốc này cho hàng hóa thực tế. [Nguồn: SRC-LIP-LABEL; dữ liệu minh họa.]",
+      "fact": "Mã lô minh họa là NL-LIP-260805; ngày sản xuất 05/08/2026, hạn sử dụng 04/08/2029. Không dùng các mốc này cho hàng hóa thực tế. [Nguồn: SRC-LIP-LABEL; dữ liệu minh họa.]",
+      "confidence": "SIMULATION_ONLY",
+      "source_evidence_ids": "[\"EV-LIP-LABEL\"]"
+    },
+    {
+      "kb_id": "KB-LIP-04",
+      "product_id": "P-LIP-DEMO-06",
+      "topic": "Lô sản phẩm đã đi qua những đơn vị nào?",
+      "allowed_answer": "Hành trình giả định: Nori Ingredients → Nori Cosmetics Lab → Nori Test Lab → Nori Export → Nori Việt Nam → kho sàn TMĐT mô phỏng. Chi tiết thời gian được ghi trong tài liệu hành trình. [Nguồn: SRC-LIP-CHAIN; dữ liệu minh họa.]",
+      "fact": "Hành trình giả định: Nori Ingredients → Nori Cosmetics Lab → Nori Test Lab → Nori Export → Nori Việt Nam → kho sàn TMĐT mô phỏng. Chi tiết thời gian được ghi trong tài liệu hành trình. [Nguồn: SRC-LIP-CHAIN; dữ liệu minh họa.]",
+      "confidence": "SIMULATION_ONLY",
+      "source_evidence_ids": "[\"EV-LIP-CHAIN\"]"
+    },
+    {
+      "kb_id": "KB-LIP-05",
+      "product_id": "P-LIP-DEMO-06",
+      "topic": "Tuyên bố về bao bì có bằng chứng gì?",
+      "allowed_answer": "Tài liệu thông số hộp giấy mô phỏng hỗ trợ phần hộp giấy ngoài, không bao gồm chai, nắp hoặc vòi bơm. Khả năng thu gom tại địa phương chưa được ghi nhận. Không thể kết luận toàn bộ bao bì thân thiện môi trường. [Nguồn: SRC-LIP-PACK; dữ liệu minh họa.]",
+      "fact": "Tài liệu thông số hộp giấy mô phỏng hỗ trợ phần hộp giấy ngoài, không bao gồm chai, nắp hoặc vòi bơm. Khả năng thu gom tại địa phương chưa được ghi nhận. Không thể kết luận toàn bộ bao bì thân thiện môi trường. [Nguồn: SRC-LIP-PACK; dữ liệu minh họa.]",
+      "confidence": "SIMULATION_ONLY",
+      "source_evidence_ids": "[\"EV-LIP-PACK\"]"
+    },
+    {
+      "kb_id": "KB-LIP-06",
+      "product_id": "P-LIP-DEMO-06",
+      "topic": "Tuyên bố giảm 30% nhựa có phù hợp không?",
+      "allowed_answer": "Chưa đủ thông tin để kết luận. Tài liệu mô phỏng nói về mục tiêu cho dòng REFILL-DEMO năm 2025, không phải sản phẩm hoặc lô đang xem; thiếu mức nền và số liệu đo. [Nguồn: SRC-LIP-POLICY; dữ liệu minh họa.]",
+      "fact": "Chưa đủ thông tin để kết luận. Tài liệu mô phỏng nói về mục tiêu cho dòng REFILL-DEMO năm 2025, không phải sản phẩm hoặc lô đang xem; thiếu mức nền và số liệu đo. [Nguồn: SRC-LIP-POLICY; dữ liệu minh họa.]",
+      "confidence": "SIMULATION_ONLY",
+      "source_evidence_ids": "[\"EV-LIP-POLICY\"]"
+    },
+    {
+      "kb_id": "KB-LIP-07",
+      "product_id": "P-LIP-DEMO-06",
+      "topic": "Mua qua sàn có chứng minh sản phẩm chính hãng không?",
+      "allowed_answer": "Không. Đơn hàng và tên gian hàng minh họa chỉ mô tả kênh mua, không chứng minh chính hãng. Cần hồ sơ thực và đối chiếu với các bên có trách nhiệm. [Nguồn: SRC-LIP-CHAIN; dữ liệu minh họa.]",
+      "fact": "Không. Đơn hàng và tên gian hàng minh họa chỉ mô tả kênh mua, không chứng minh chính hãng. Cần hồ sơ thực và đối chiếu với các bên có trách nhiệm. [Nguồn: SRC-LIP-CHAIN; dữ liệu minh họa.]",
+      "confidence": "SIMULATION_ONLY",
+      "source_evidence_ids": "[\"EV-LIP-CHAIN\"]"
+    },
+    {
+      "kb_id": "KB-LIP-08",
+      "product_id": "P-LIP-DEMO-06",
+      "topic": "Thông tin nào còn thiếu?",
+      "allowed_answer": "Hồ sơ chưa có chứng từ thực theo lô, xác nhận chuỗi giao nhận, kết quả kiểm nghiệm và căn cứ cho tuyên bố không thử nghiệm trên động vật. Chưa đủ thông tin để kết luận về hàng hóa thật. [Nguồn: SRC-LIP-CHAIN; dữ liệu minh họa.]",
+      "fact": "Hồ sơ chưa có chứng từ thực theo lô, xác nhận chuỗi giao nhận, kết quả kiểm nghiệm và căn cứ cho tuyên bố không thử nghiệm trên động vật. Chưa đủ thông tin để kết luận về hàng hóa thật. [Nguồn: SRC-LIP-CHAIN; dữ liệu minh họa.]",
+      "confidence": "SIMULATION_ONLY",
+      "source_evidence_ids": "[\"EV-LIP-CHAIN\"]"
+    },
+    {
+      "kb_id": "KB-LIP-09",
+      "product_id": "P-LIP-DEMO-06",
+      "topic": "Thành phần sản phẩm là gì?",
+      "allowed_answer": "Thành phần giả định trong nhãn mẫu: Dimethicone, CI 77491, CI 77492. Đây không phải danh sách INCI đầy đủ; không dùng để đánh giá kích ứng, hiệu quả hay độ phù hợp cho da. [Nguồn: SRC-LIP-LABEL; dữ liệu minh họa.]",
+      "fact": "Thành phần giả định trong nhãn mẫu: Dimethicone, CI 77491, CI 77492. Đây không phải danh sách INCI đầy đủ; không dùng để đánh giá kích ứng, hiệu quả hay độ phù hợp cho da. [Nguồn: SRC-LIP-LABEL; dữ liệu minh họa.]",
+      "confidence": "SIMULATION_ONLY",
+      "source_evidence_ids": "[\"EV-LIP-LABEL\"]"
+    },
+    {
+      "kb_id": "KB-LIP-10",
+      "product_id": "P-LIP-DEMO-06",
+      "topic": "Ai là nhà nhập khẩu và kênh phân phối?",
+      "allowed_answer": "Trong ví dụ, Nori Việt Nam là nhà nhập khẩu giả định. Gian hàng NORI LAB và kho sàn TMĐT mô phỏng đảm nhiệm khâu phân phối. Không đại diện doanh nghiệp hay sàn thật. [Nguồn: SRC-LIP-CHAIN; dữ liệu minh họa.]",
+      "fact": "Trong ví dụ, Nori Việt Nam là nhà nhập khẩu giả định. Gian hàng NORI LAB và kho sàn TMĐT mô phỏng đảm nhiệm khâu phân phối. Không đại diện doanh nghiệp hay sàn thật. [Nguồn: SRC-LIP-CHAIN; dữ liệu minh họa.]",
+      "confidence": "SIMULATION_ONLY",
+      "source_evidence_ids": "[\"EV-LIP-CHAIN\"]"
+    },
+    {
+      "kb_id": "KB-LIP-11",
+      "product_id": "P-LIP-DEMO-06",
+      "topic": "Mã QR và blockchain có xác thực sản phẩm không?",
+      "allowed_answer": "QR mở đúng hồ sơ minh họa. Chuỗi băm SHA-256 mô phỏng giúp phát hiện dữ liệu bị thay đổi; không tự chứng minh dữ liệu đầu vào đúng, sản phẩm chính hãng hoặc an toàn. Chưa kết nối blockchain thật. [Nguồn: SRC-LIP-CHAIN; dữ liệu minh họa.]",
+      "fact": "QR mở đúng hồ sơ minh họa. Chuỗi băm SHA-256 mô phỏng giúp phát hiện dữ liệu bị thay đổi; không tự chứng minh dữ liệu đầu vào đúng, sản phẩm chính hãng hoặc an toàn. Chưa kết nối blockchain thật. [Nguồn: SRC-LIP-CHAIN; dữ liệu minh họa.]",
+      "confidence": "SIMULATION_ONLY",
+      "source_evidence_ids": "[\"EV-LIP-CHAIN\"]"
+    },
+    {
+      "kb_id": "KB-LIP-12",
+      "product_id": "P-LIP-DEMO-06",
+      "topic": "Giá sản phẩm và giới hạn của trợ lý là gì?",
+      "allowed_answer": "Giá mẫu là 219.000 đ (giá giả định). Trợ lý trả lời mô phỏng từ bộ câu hỏi và tài liệu của hồ sơ; chưa kết nối mô hình AI thật và không tư vấn điều trị hoặc cam kết an toàn. [Nguồn: SRC-LIP-LABEL; dữ liệu minh họa.]",
+      "fact": "Giá mẫu là 219.000 đ (giá giả định). Trợ lý trả lời mô phỏng từ bộ câu hỏi và tài liệu của hồ sơ; chưa kết nối mô hình AI thật và không tư vấn điều trị hoặc cam kết an toàn. [Nguồn: SRC-LIP-LABEL; dữ liệu minh họa.]",
+      "confidence": "SIMULATION_ONLY",
+      "source_evidence_ids": "[\"EV-LIP-LABEL\"]"
+    },
+    {
+      "kb_id": "KB-BLUSH-01",
+      "product_id": "P-BLUSH-DEMO-07",
+      "topic": "Sản phẩm này là gì?",
+      "allowed_answer": "Đây là Phấn má NORI LAB, quy cách 5 g, tên dòng Petal Blush. NORI LAB là thương hiệu giả định trong bản mẫu. [Nguồn: SRC-BLUSH-LABEL; dữ liệu minh họa.]",
+      "fact": "Đây là Phấn má NORI LAB, quy cách 5 g, tên dòng Petal Blush. NORI LAB là thương hiệu giả định trong bản mẫu. [Nguồn: SRC-BLUSH-LABEL; dữ liệu minh họa.]",
+      "confidence": "SIMULATION_ONLY",
+      "source_evidence_ids": "[\"EV-BLUSH-LABEL\"]"
+    },
+    {
+      "kb_id": "KB-BLUSH-02",
+      "product_id": "P-BLUSH-DEMO-07",
+      "topic": "Sản phẩm này được sản xuất ở đâu?",
+      "allowed_answer": "Trong kịch bản, sản phẩm được sản xuất tại Nori Cosmetics Lab ở Seoul, Hàn Quốc. Đây là xuất xứ giả định, chưa có hồ sơ sản xuất thực tế để xác minh. [Nguồn: SRC-BLUSH-LABEL; dữ liệu minh họa.]",
+      "fact": "Trong kịch bản, sản phẩm được sản xuất tại Nori Cosmetics Lab ở Seoul, Hàn Quốc. Đây là xuất xứ giả định, chưa có hồ sơ sản xuất thực tế để xác minh. [Nguồn: SRC-BLUSH-LABEL; dữ liệu minh họa.]",
+      "confidence": "SIMULATION_ONLY",
+      "source_evidence_ids": "[\"EV-BLUSH-LABEL\"]"
+    },
+    {
+      "kb_id": "KB-BLUSH-03",
+      "product_id": "P-BLUSH-DEMO-07",
+      "topic": "Mã lô, ngày sản xuất và hạn sử dụng là gì?",
+      "allowed_answer": "Mã lô minh họa là NL-BLUSH-260805; ngày sản xuất 05/08/2026, hạn sử dụng 04/08/2029. Không dùng các mốc này cho hàng hóa thực tế. [Nguồn: SRC-BLUSH-LABEL; dữ liệu minh họa.]",
+      "fact": "Mã lô minh họa là NL-BLUSH-260805; ngày sản xuất 05/08/2026, hạn sử dụng 04/08/2029. Không dùng các mốc này cho hàng hóa thực tế. [Nguồn: SRC-BLUSH-LABEL; dữ liệu minh họa.]",
+      "confidence": "SIMULATION_ONLY",
+      "source_evidence_ids": "[\"EV-BLUSH-LABEL\"]"
+    },
+    {
+      "kb_id": "KB-BLUSH-04",
+      "product_id": "P-BLUSH-DEMO-07",
+      "topic": "Lô sản phẩm đã đi qua những đơn vị nào?",
+      "allowed_answer": "Hành trình giả định: Nori Ingredients → Nori Cosmetics Lab → Nori Test Lab → Nori Export → Nori Việt Nam → kho sàn TMĐT mô phỏng. Chi tiết thời gian được ghi trong tài liệu hành trình. [Nguồn: SRC-BLUSH-CHAIN; dữ liệu minh họa.]",
+      "fact": "Hành trình giả định: Nori Ingredients → Nori Cosmetics Lab → Nori Test Lab → Nori Export → Nori Việt Nam → kho sàn TMĐT mô phỏng. Chi tiết thời gian được ghi trong tài liệu hành trình. [Nguồn: SRC-BLUSH-CHAIN; dữ liệu minh họa.]",
+      "confidence": "SIMULATION_ONLY",
+      "source_evidence_ids": "[\"EV-BLUSH-CHAIN\"]"
+    },
+    {
+      "kb_id": "KB-BLUSH-05",
+      "product_id": "P-BLUSH-DEMO-07",
+      "topic": "Tuyên bố về bao bì có bằng chứng gì?",
+      "allowed_answer": "Tài liệu thông số hộp giấy mô phỏng hỗ trợ phần hộp giấy ngoài, không bao gồm chai, nắp hoặc vòi bơm. Khả năng thu gom tại địa phương chưa được ghi nhận. Không thể kết luận toàn bộ bao bì thân thiện môi trường. [Nguồn: SRC-BLUSH-PACK; dữ liệu minh họa.]",
+      "fact": "Tài liệu thông số hộp giấy mô phỏng hỗ trợ phần hộp giấy ngoài, không bao gồm chai, nắp hoặc vòi bơm. Khả năng thu gom tại địa phương chưa được ghi nhận. Không thể kết luận toàn bộ bao bì thân thiện môi trường. [Nguồn: SRC-BLUSH-PACK; dữ liệu minh họa.]",
+      "confidence": "SIMULATION_ONLY",
+      "source_evidence_ids": "[\"EV-BLUSH-PACK\"]"
+    },
+    {
+      "kb_id": "KB-BLUSH-06",
+      "product_id": "P-BLUSH-DEMO-07",
+      "topic": "Tuyên bố giảm 30% nhựa có phù hợp không?",
+      "allowed_answer": "Chưa đủ thông tin để kết luận. Tài liệu mô phỏng nói về mục tiêu cho dòng REFILL-DEMO năm 2025, không phải sản phẩm hoặc lô đang xem; thiếu mức nền và số liệu đo. [Nguồn: SRC-BLUSH-POLICY; dữ liệu minh họa.]",
+      "fact": "Chưa đủ thông tin để kết luận. Tài liệu mô phỏng nói về mục tiêu cho dòng REFILL-DEMO năm 2025, không phải sản phẩm hoặc lô đang xem; thiếu mức nền và số liệu đo. [Nguồn: SRC-BLUSH-POLICY; dữ liệu minh họa.]",
+      "confidence": "SIMULATION_ONLY",
+      "source_evidence_ids": "[\"EV-BLUSH-POLICY\"]"
+    },
+    {
+      "kb_id": "KB-BLUSH-07",
+      "product_id": "P-BLUSH-DEMO-07",
+      "topic": "Mua qua sàn có chứng minh sản phẩm chính hãng không?",
+      "allowed_answer": "Không. Đơn hàng và tên gian hàng minh họa chỉ mô tả kênh mua, không chứng minh chính hãng. Cần hồ sơ thực và đối chiếu với các bên có trách nhiệm. [Nguồn: SRC-BLUSH-CHAIN; dữ liệu minh họa.]",
+      "fact": "Không. Đơn hàng và tên gian hàng minh họa chỉ mô tả kênh mua, không chứng minh chính hãng. Cần hồ sơ thực và đối chiếu với các bên có trách nhiệm. [Nguồn: SRC-BLUSH-CHAIN; dữ liệu minh họa.]",
+      "confidence": "SIMULATION_ONLY",
+      "source_evidence_ids": "[\"EV-BLUSH-CHAIN\"]"
+    },
+    {
+      "kb_id": "KB-BLUSH-08",
+      "product_id": "P-BLUSH-DEMO-07",
+      "topic": "Thông tin nào còn thiếu?",
+      "allowed_answer": "Hồ sơ chưa có chứng từ thực theo lô, xác nhận chuỗi giao nhận, kết quả kiểm nghiệm và căn cứ cho tuyên bố không thử nghiệm trên động vật. Chưa đủ thông tin để kết luận về hàng hóa thật. [Nguồn: SRC-BLUSH-CHAIN; dữ liệu minh họa.]",
+      "fact": "Hồ sơ chưa có chứng từ thực theo lô, xác nhận chuỗi giao nhận, kết quả kiểm nghiệm và căn cứ cho tuyên bố không thử nghiệm trên động vật. Chưa đủ thông tin để kết luận về hàng hóa thật. [Nguồn: SRC-BLUSH-CHAIN; dữ liệu minh họa.]",
+      "confidence": "SIMULATION_ONLY",
+      "source_evidence_ids": "[\"EV-BLUSH-CHAIN\"]"
+    },
+    {
+      "kb_id": "KB-BLUSH-09",
+      "product_id": "P-BLUSH-DEMO-07",
+      "topic": "Thành phần sản phẩm là gì?",
+      "allowed_answer": "Thành phần giả định trong nhãn mẫu: Mica, Silica, CI 77491. Đây không phải danh sách INCI đầy đủ; không dùng để đánh giá kích ứng, hiệu quả hay độ phù hợp cho da. [Nguồn: SRC-BLUSH-LABEL; dữ liệu minh họa.]",
+      "fact": "Thành phần giả định trong nhãn mẫu: Mica, Silica, CI 77491. Đây không phải danh sách INCI đầy đủ; không dùng để đánh giá kích ứng, hiệu quả hay độ phù hợp cho da. [Nguồn: SRC-BLUSH-LABEL; dữ liệu minh họa.]",
+      "confidence": "SIMULATION_ONLY",
+      "source_evidence_ids": "[\"EV-BLUSH-LABEL\"]"
+    },
+    {
+      "kb_id": "KB-BLUSH-10",
+      "product_id": "P-BLUSH-DEMO-07",
+      "topic": "Ai là nhà nhập khẩu và kênh phân phối?",
+      "allowed_answer": "Trong ví dụ, Nori Việt Nam là nhà nhập khẩu giả định. Gian hàng NORI LAB và kho sàn TMĐT mô phỏng đảm nhiệm khâu phân phối. Không đại diện doanh nghiệp hay sàn thật. [Nguồn: SRC-BLUSH-CHAIN; dữ liệu minh họa.]",
+      "fact": "Trong ví dụ, Nori Việt Nam là nhà nhập khẩu giả định. Gian hàng NORI LAB và kho sàn TMĐT mô phỏng đảm nhiệm khâu phân phối. Không đại diện doanh nghiệp hay sàn thật. [Nguồn: SRC-BLUSH-CHAIN; dữ liệu minh họa.]",
+      "confidence": "SIMULATION_ONLY",
+      "source_evidence_ids": "[\"EV-BLUSH-CHAIN\"]"
+    },
+    {
+      "kb_id": "KB-BLUSH-11",
+      "product_id": "P-BLUSH-DEMO-07",
+      "topic": "Mã QR và blockchain có xác thực sản phẩm không?",
+      "allowed_answer": "QR mở đúng hồ sơ minh họa. Chuỗi băm SHA-256 mô phỏng giúp phát hiện dữ liệu bị thay đổi; không tự chứng minh dữ liệu đầu vào đúng, sản phẩm chính hãng hoặc an toàn. Chưa kết nối blockchain thật. [Nguồn: SRC-BLUSH-CHAIN; dữ liệu minh họa.]",
+      "fact": "QR mở đúng hồ sơ minh họa. Chuỗi băm SHA-256 mô phỏng giúp phát hiện dữ liệu bị thay đổi; không tự chứng minh dữ liệu đầu vào đúng, sản phẩm chính hãng hoặc an toàn. Chưa kết nối blockchain thật. [Nguồn: SRC-BLUSH-CHAIN; dữ liệu minh họa.]",
+      "confidence": "SIMULATION_ONLY",
+      "source_evidence_ids": "[\"EV-BLUSH-CHAIN\"]"
+    },
+    {
+      "kb_id": "KB-BLUSH-12",
+      "product_id": "P-BLUSH-DEMO-07",
+      "topic": "Giá sản phẩm và giới hạn của trợ lý là gì?",
+      "allowed_answer": "Giá mẫu là 249.000 đ (giá giả định). Trợ lý trả lời mô phỏng từ bộ câu hỏi và tài liệu của hồ sơ; chưa kết nối mô hình AI thật và không tư vấn điều trị hoặc cam kết an toàn. [Nguồn: SRC-BLUSH-LABEL; dữ liệu minh họa.]",
+      "fact": "Giá mẫu là 249.000 đ (giá giả định). Trợ lý trả lời mô phỏng từ bộ câu hỏi và tài liệu của hồ sơ; chưa kết nối mô hình AI thật và không tư vấn điều trị hoặc cam kết an toàn. [Nguồn: SRC-BLUSH-LABEL; dữ liệu minh họa.]",
+      "confidence": "SIMULATION_ONLY",
+      "source_evidence_ids": "[\"EV-BLUSH-LABEL\"]"
+    },
+    {
+      "kb_id": "KB-MASK-01",
+      "product_id": "P-MASK-DEMO-08",
+      "topic": "Sản phẩm này là gì?",
+      "allowed_answer": "Đây là Mặt nạ dưỡng ẩm NORI LAB, quy cách 25 ml, tên dòng Dew Sheet Mask. NORI LAB là thương hiệu giả định trong bản mẫu. [Nguồn: SRC-MASK-LABEL; dữ liệu minh họa.]",
+      "fact": "Đây là Mặt nạ dưỡng ẩm NORI LAB, quy cách 25 ml, tên dòng Dew Sheet Mask. NORI LAB là thương hiệu giả định trong bản mẫu. [Nguồn: SRC-MASK-LABEL; dữ liệu minh họa.]",
+      "confidence": "SIMULATION_ONLY",
+      "source_evidence_ids": "[\"EV-MASK-LABEL\"]"
+    },
+    {
+      "kb_id": "KB-MASK-02",
+      "product_id": "P-MASK-DEMO-08",
+      "topic": "Sản phẩm này được sản xuất ở đâu?",
+      "allowed_answer": "Trong kịch bản, sản phẩm được sản xuất tại Nori Cosmetics Lab ở Seoul, Hàn Quốc. Đây là xuất xứ giả định, chưa có hồ sơ sản xuất thực tế để xác minh. [Nguồn: SRC-MASK-LABEL; dữ liệu minh họa.]",
+      "fact": "Trong kịch bản, sản phẩm được sản xuất tại Nori Cosmetics Lab ở Seoul, Hàn Quốc. Đây là xuất xứ giả định, chưa có hồ sơ sản xuất thực tế để xác minh. [Nguồn: SRC-MASK-LABEL; dữ liệu minh họa.]",
+      "confidence": "SIMULATION_ONLY",
+      "source_evidence_ids": "[\"EV-MASK-LABEL\"]"
+    },
+    {
+      "kb_id": "KB-MASK-03",
+      "product_id": "P-MASK-DEMO-08",
+      "topic": "Mã lô, ngày sản xuất và hạn sử dụng là gì?",
+      "allowed_answer": "Mã lô minh họa là NL-MASK-260805; ngày sản xuất 05/08/2026, hạn sử dụng 04/08/2029. Không dùng các mốc này cho hàng hóa thực tế. [Nguồn: SRC-MASK-LABEL; dữ liệu minh họa.]",
+      "fact": "Mã lô minh họa là NL-MASK-260805; ngày sản xuất 05/08/2026, hạn sử dụng 04/08/2029. Không dùng các mốc này cho hàng hóa thực tế. [Nguồn: SRC-MASK-LABEL; dữ liệu minh họa.]",
+      "confidence": "SIMULATION_ONLY",
+      "source_evidence_ids": "[\"EV-MASK-LABEL\"]"
+    },
+    {
+      "kb_id": "KB-MASK-04",
+      "product_id": "P-MASK-DEMO-08",
+      "topic": "Lô sản phẩm đã đi qua những đơn vị nào?",
+      "allowed_answer": "Hành trình giả định: Nori Ingredients → Nori Cosmetics Lab → Nori Test Lab → Nori Export → Nori Việt Nam → kho sàn TMĐT mô phỏng. Chi tiết thời gian được ghi trong tài liệu hành trình. [Nguồn: SRC-MASK-CHAIN; dữ liệu minh họa.]",
+      "fact": "Hành trình giả định: Nori Ingredients → Nori Cosmetics Lab → Nori Test Lab → Nori Export → Nori Việt Nam → kho sàn TMĐT mô phỏng. Chi tiết thời gian được ghi trong tài liệu hành trình. [Nguồn: SRC-MASK-CHAIN; dữ liệu minh họa.]",
+      "confidence": "SIMULATION_ONLY",
+      "source_evidence_ids": "[\"EV-MASK-CHAIN\"]"
+    },
+    {
+      "kb_id": "KB-MASK-05",
+      "product_id": "P-MASK-DEMO-08",
+      "topic": "Tuyên bố về bao bì có bằng chứng gì?",
+      "allowed_answer": "Tài liệu thông số hộp giấy mô phỏng hỗ trợ phần hộp giấy ngoài, không bao gồm chai, nắp hoặc vòi bơm. Khả năng thu gom tại địa phương chưa được ghi nhận. Không thể kết luận toàn bộ bao bì thân thiện môi trường. [Nguồn: SRC-MASK-PACK; dữ liệu minh họa.]",
+      "fact": "Tài liệu thông số hộp giấy mô phỏng hỗ trợ phần hộp giấy ngoài, không bao gồm chai, nắp hoặc vòi bơm. Khả năng thu gom tại địa phương chưa được ghi nhận. Không thể kết luận toàn bộ bao bì thân thiện môi trường. [Nguồn: SRC-MASK-PACK; dữ liệu minh họa.]",
+      "confidence": "SIMULATION_ONLY",
+      "source_evidence_ids": "[\"EV-MASK-PACK\"]"
+    },
+    {
+      "kb_id": "KB-MASK-06",
+      "product_id": "P-MASK-DEMO-08",
+      "topic": "Tuyên bố giảm 30% nhựa có phù hợp không?",
+      "allowed_answer": "Chưa đủ thông tin để kết luận. Tài liệu mô phỏng nói về mục tiêu cho dòng REFILL-DEMO năm 2025, không phải sản phẩm hoặc lô đang xem; thiếu mức nền và số liệu đo. [Nguồn: SRC-MASK-POLICY; dữ liệu minh họa.]",
+      "fact": "Chưa đủ thông tin để kết luận. Tài liệu mô phỏng nói về mục tiêu cho dòng REFILL-DEMO năm 2025, không phải sản phẩm hoặc lô đang xem; thiếu mức nền và số liệu đo. [Nguồn: SRC-MASK-POLICY; dữ liệu minh họa.]",
+      "confidence": "SIMULATION_ONLY",
+      "source_evidence_ids": "[\"EV-MASK-POLICY\"]"
+    },
+    {
+      "kb_id": "KB-MASK-07",
+      "product_id": "P-MASK-DEMO-08",
+      "topic": "Mua qua sàn có chứng minh sản phẩm chính hãng không?",
+      "allowed_answer": "Không. Đơn hàng và tên gian hàng minh họa chỉ mô tả kênh mua, không chứng minh chính hãng. Cần hồ sơ thực và đối chiếu với các bên có trách nhiệm. [Nguồn: SRC-MASK-CHAIN; dữ liệu minh họa.]",
+      "fact": "Không. Đơn hàng và tên gian hàng minh họa chỉ mô tả kênh mua, không chứng minh chính hãng. Cần hồ sơ thực và đối chiếu với các bên có trách nhiệm. [Nguồn: SRC-MASK-CHAIN; dữ liệu minh họa.]",
+      "confidence": "SIMULATION_ONLY",
+      "source_evidence_ids": "[\"EV-MASK-CHAIN\"]"
+    },
+    {
+      "kb_id": "KB-MASK-08",
+      "product_id": "P-MASK-DEMO-08",
+      "topic": "Thông tin nào còn thiếu?",
+      "allowed_answer": "Hồ sơ chưa có chứng từ thực theo lô, xác nhận chuỗi giao nhận, kết quả kiểm nghiệm và căn cứ cho tuyên bố không thử nghiệm trên động vật. Chưa đủ thông tin để kết luận về hàng hóa thật. [Nguồn: SRC-MASK-CHAIN; dữ liệu minh họa.]",
+      "fact": "Hồ sơ chưa có chứng từ thực theo lô, xác nhận chuỗi giao nhận, kết quả kiểm nghiệm và căn cứ cho tuyên bố không thử nghiệm trên động vật. Chưa đủ thông tin để kết luận về hàng hóa thật. [Nguồn: SRC-MASK-CHAIN; dữ liệu minh họa.]",
+      "confidence": "SIMULATION_ONLY",
+      "source_evidence_ids": "[\"EV-MASK-CHAIN\"]"
+    },
+    {
+      "kb_id": "KB-MASK-09",
+      "product_id": "P-MASK-DEMO-08",
+      "topic": "Thành phần sản phẩm là gì?",
+      "allowed_answer": "Thành phần giả định trong nhãn mẫu: Aqua, Glycerin, Panthenol. Đây không phải danh sách INCI đầy đủ; không dùng để đánh giá kích ứng, hiệu quả hay độ phù hợp cho da. [Nguồn: SRC-MASK-LABEL; dữ liệu minh họa.]",
+      "fact": "Thành phần giả định trong nhãn mẫu: Aqua, Glycerin, Panthenol. Đây không phải danh sách INCI đầy đủ; không dùng để đánh giá kích ứng, hiệu quả hay độ phù hợp cho da. [Nguồn: SRC-MASK-LABEL; dữ liệu minh họa.]",
+      "confidence": "SIMULATION_ONLY",
+      "source_evidence_ids": "[\"EV-MASK-LABEL\"]"
+    },
+    {
+      "kb_id": "KB-MASK-10",
+      "product_id": "P-MASK-DEMO-08",
+      "topic": "Ai là nhà nhập khẩu và kênh phân phối?",
+      "allowed_answer": "Trong ví dụ, Nori Việt Nam là nhà nhập khẩu giả định. Gian hàng NORI LAB và kho sàn TMĐT mô phỏng đảm nhiệm khâu phân phối. Không đại diện doanh nghiệp hay sàn thật. [Nguồn: SRC-MASK-CHAIN; dữ liệu minh họa.]",
+      "fact": "Trong ví dụ, Nori Việt Nam là nhà nhập khẩu giả định. Gian hàng NORI LAB và kho sàn TMĐT mô phỏng đảm nhiệm khâu phân phối. Không đại diện doanh nghiệp hay sàn thật. [Nguồn: SRC-MASK-CHAIN; dữ liệu minh họa.]",
+      "confidence": "SIMULATION_ONLY",
+      "source_evidence_ids": "[\"EV-MASK-CHAIN\"]"
+    },
+    {
+      "kb_id": "KB-MASK-11",
+      "product_id": "P-MASK-DEMO-08",
+      "topic": "Mã QR và blockchain có xác thực sản phẩm không?",
+      "allowed_answer": "QR mở đúng hồ sơ minh họa. Chuỗi băm SHA-256 mô phỏng giúp phát hiện dữ liệu bị thay đổi; không tự chứng minh dữ liệu đầu vào đúng, sản phẩm chính hãng hoặc an toàn. Chưa kết nối blockchain thật. [Nguồn: SRC-MASK-CHAIN; dữ liệu minh họa.]",
+      "fact": "QR mở đúng hồ sơ minh họa. Chuỗi băm SHA-256 mô phỏng giúp phát hiện dữ liệu bị thay đổi; không tự chứng minh dữ liệu đầu vào đúng, sản phẩm chính hãng hoặc an toàn. Chưa kết nối blockchain thật. [Nguồn: SRC-MASK-CHAIN; dữ liệu minh họa.]",
+      "confidence": "SIMULATION_ONLY",
+      "source_evidence_ids": "[\"EV-MASK-CHAIN\"]"
+    },
+    {
+      "kb_id": "KB-MASK-12",
+      "product_id": "P-MASK-DEMO-08",
+      "topic": "Giá sản phẩm và giới hạn của trợ lý là gì?",
+      "allowed_answer": "Giá mẫu là 89.000 đ (giá giả định). Trợ lý trả lời mô phỏng từ bộ câu hỏi và tài liệu của hồ sơ; chưa kết nối mô hình AI thật và không tư vấn điều trị hoặc cam kết an toàn. [Nguồn: SRC-MASK-LABEL; dữ liệu minh họa.]",
+      "fact": "Giá mẫu là 89.000 đ (giá giả định). Trợ lý trả lời mô phỏng từ bộ câu hỏi và tài liệu của hồ sơ; chưa kết nối mô hình AI thật và không tư vấn điều trị hoặc cam kết an toàn. [Nguồn: SRC-MASK-LABEL; dữ liệu minh họa.]",
+      "confidence": "SIMULATION_ONLY",
+      "source_evidence_ids": "[\"EV-MASK-LABEL\"]"
+    },
+    {
+      "kb_id": "KB-LOTION-01",
+      "product_id": "P-LOTION-DEMO-09",
+      "topic": "Sản phẩm này là gì?",
+      "allowed_answer": "Đây là Sữa dưỡng thể NORI LAB, quy cách 250 ml, tên dòng Velvet Body Lotion. NORI LAB là thương hiệu giả định trong bản mẫu. [Nguồn: SRC-LOTION-LABEL; dữ liệu minh họa.]",
+      "fact": "Đây là Sữa dưỡng thể NORI LAB, quy cách 250 ml, tên dòng Velvet Body Lotion. NORI LAB là thương hiệu giả định trong bản mẫu. [Nguồn: SRC-LOTION-LABEL; dữ liệu minh họa.]",
+      "confidence": "SIMULATION_ONLY",
+      "source_evidence_ids": "[\"EV-LOTION-LABEL\"]"
+    },
+    {
+      "kb_id": "KB-LOTION-02",
+      "product_id": "P-LOTION-DEMO-09",
+      "topic": "Sản phẩm này được sản xuất ở đâu?",
+      "allowed_answer": "Trong kịch bản, sản phẩm được sản xuất tại Nori Cosmetics Lab ở Seoul, Hàn Quốc. Đây là xuất xứ giả định, chưa có hồ sơ sản xuất thực tế để xác minh. [Nguồn: SRC-LOTION-LABEL; dữ liệu minh họa.]",
+      "fact": "Trong kịch bản, sản phẩm được sản xuất tại Nori Cosmetics Lab ở Seoul, Hàn Quốc. Đây là xuất xứ giả định, chưa có hồ sơ sản xuất thực tế để xác minh. [Nguồn: SRC-LOTION-LABEL; dữ liệu minh họa.]",
+      "confidence": "SIMULATION_ONLY",
+      "source_evidence_ids": "[\"EV-LOTION-LABEL\"]"
+    },
+    {
+      "kb_id": "KB-LOTION-03",
+      "product_id": "P-LOTION-DEMO-09",
+      "topic": "Mã lô, ngày sản xuất và hạn sử dụng là gì?",
+      "allowed_answer": "Mã lô minh họa là NL-LOTION-260805; ngày sản xuất 05/08/2026, hạn sử dụng 04/08/2029. Không dùng các mốc này cho hàng hóa thực tế. [Nguồn: SRC-LOTION-LABEL; dữ liệu minh họa.]",
+      "fact": "Mã lô minh họa là NL-LOTION-260805; ngày sản xuất 05/08/2026, hạn sử dụng 04/08/2029. Không dùng các mốc này cho hàng hóa thực tế. [Nguồn: SRC-LOTION-LABEL; dữ liệu minh họa.]",
+      "confidence": "SIMULATION_ONLY",
+      "source_evidence_ids": "[\"EV-LOTION-LABEL\"]"
+    },
+    {
+      "kb_id": "KB-LOTION-04",
+      "product_id": "P-LOTION-DEMO-09",
+      "topic": "Lô sản phẩm đã đi qua những đơn vị nào?",
+      "allowed_answer": "Hành trình giả định: Nori Ingredients → Nori Cosmetics Lab → Nori Test Lab → Nori Export → Nori Việt Nam → kho sàn TMĐT mô phỏng. Chi tiết thời gian được ghi trong tài liệu hành trình. [Nguồn: SRC-LOTION-CHAIN; dữ liệu minh họa.]",
+      "fact": "Hành trình giả định: Nori Ingredients → Nori Cosmetics Lab → Nori Test Lab → Nori Export → Nori Việt Nam → kho sàn TMĐT mô phỏng. Chi tiết thời gian được ghi trong tài liệu hành trình. [Nguồn: SRC-LOTION-CHAIN; dữ liệu minh họa.]",
+      "confidence": "SIMULATION_ONLY",
+      "source_evidence_ids": "[\"EV-LOTION-CHAIN\"]"
+    },
+    {
+      "kb_id": "KB-LOTION-05",
+      "product_id": "P-LOTION-DEMO-09",
+      "topic": "Tuyên bố về bao bì có bằng chứng gì?",
+      "allowed_answer": "Tài liệu thông số hộp giấy mô phỏng hỗ trợ phần hộp giấy ngoài, không bao gồm chai, nắp hoặc vòi bơm. Khả năng thu gom tại địa phương chưa được ghi nhận. Không thể kết luận toàn bộ bao bì thân thiện môi trường. [Nguồn: SRC-LOTION-PACK; dữ liệu minh họa.]",
+      "fact": "Tài liệu thông số hộp giấy mô phỏng hỗ trợ phần hộp giấy ngoài, không bao gồm chai, nắp hoặc vòi bơm. Khả năng thu gom tại địa phương chưa được ghi nhận. Không thể kết luận toàn bộ bao bì thân thiện môi trường. [Nguồn: SRC-LOTION-PACK; dữ liệu minh họa.]",
+      "confidence": "SIMULATION_ONLY",
+      "source_evidence_ids": "[\"EV-LOTION-PACK\"]"
+    },
+    {
+      "kb_id": "KB-LOTION-06",
+      "product_id": "P-LOTION-DEMO-09",
+      "topic": "Tuyên bố giảm 30% nhựa có phù hợp không?",
+      "allowed_answer": "Chưa đủ thông tin để kết luận. Tài liệu mô phỏng nói về mục tiêu cho dòng REFILL-DEMO năm 2025, không phải sản phẩm hoặc lô đang xem; thiếu mức nền và số liệu đo. [Nguồn: SRC-LOTION-POLICY; dữ liệu minh họa.]",
+      "fact": "Chưa đủ thông tin để kết luận. Tài liệu mô phỏng nói về mục tiêu cho dòng REFILL-DEMO năm 2025, không phải sản phẩm hoặc lô đang xem; thiếu mức nền và số liệu đo. [Nguồn: SRC-LOTION-POLICY; dữ liệu minh họa.]",
+      "confidence": "SIMULATION_ONLY",
+      "source_evidence_ids": "[\"EV-LOTION-POLICY\"]"
+    },
+    {
+      "kb_id": "KB-LOTION-07",
+      "product_id": "P-LOTION-DEMO-09",
+      "topic": "Mua qua sàn có chứng minh sản phẩm chính hãng không?",
+      "allowed_answer": "Không. Đơn hàng và tên gian hàng minh họa chỉ mô tả kênh mua, không chứng minh chính hãng. Cần hồ sơ thực và đối chiếu với các bên có trách nhiệm. [Nguồn: SRC-LOTION-CHAIN; dữ liệu minh họa.]",
+      "fact": "Không. Đơn hàng và tên gian hàng minh họa chỉ mô tả kênh mua, không chứng minh chính hãng. Cần hồ sơ thực và đối chiếu với các bên có trách nhiệm. [Nguồn: SRC-LOTION-CHAIN; dữ liệu minh họa.]",
+      "confidence": "SIMULATION_ONLY",
+      "source_evidence_ids": "[\"EV-LOTION-CHAIN\"]"
+    },
+    {
+      "kb_id": "KB-LOTION-08",
+      "product_id": "P-LOTION-DEMO-09",
+      "topic": "Thông tin nào còn thiếu?",
+      "allowed_answer": "Hồ sơ chưa có chứng từ thực theo lô, xác nhận chuỗi giao nhận, kết quả kiểm nghiệm và căn cứ cho tuyên bố không thử nghiệm trên động vật. Chưa đủ thông tin để kết luận về hàng hóa thật. [Nguồn: SRC-LOTION-CHAIN; dữ liệu minh họa.]",
+      "fact": "Hồ sơ chưa có chứng từ thực theo lô, xác nhận chuỗi giao nhận, kết quả kiểm nghiệm và căn cứ cho tuyên bố không thử nghiệm trên động vật. Chưa đủ thông tin để kết luận về hàng hóa thật. [Nguồn: SRC-LOTION-CHAIN; dữ liệu minh họa.]",
+      "confidence": "SIMULATION_ONLY",
+      "source_evidence_ids": "[\"EV-LOTION-CHAIN\"]"
+    },
+    {
+      "kb_id": "KB-LOTION-09",
+      "product_id": "P-LOTION-DEMO-09",
+      "topic": "Thành phần sản phẩm là gì?",
+      "allowed_answer": "Thành phần giả định trong nhãn mẫu: Aqua, Glycerin, Butyrospermum Parkii Butter. Đây không phải danh sách INCI đầy đủ; không dùng để đánh giá kích ứng, hiệu quả hay độ phù hợp cho da. [Nguồn: SRC-LOTION-LABEL; dữ liệu minh họa.]",
+      "fact": "Thành phần giả định trong nhãn mẫu: Aqua, Glycerin, Butyrospermum Parkii Butter. Đây không phải danh sách INCI đầy đủ; không dùng để đánh giá kích ứng, hiệu quả hay độ phù hợp cho da. [Nguồn: SRC-LOTION-LABEL; dữ liệu minh họa.]",
+      "confidence": "SIMULATION_ONLY",
+      "source_evidence_ids": "[\"EV-LOTION-LABEL\"]"
+    },
+    {
+      "kb_id": "KB-LOTION-10",
+      "product_id": "P-LOTION-DEMO-09",
+      "topic": "Ai là nhà nhập khẩu và kênh phân phối?",
+      "allowed_answer": "Trong ví dụ, Nori Việt Nam là nhà nhập khẩu giả định. Gian hàng NORI LAB và kho sàn TMĐT mô phỏng đảm nhiệm khâu phân phối. Không đại diện doanh nghiệp hay sàn thật. [Nguồn: SRC-LOTION-CHAIN; dữ liệu minh họa.]",
+      "fact": "Trong ví dụ, Nori Việt Nam là nhà nhập khẩu giả định. Gian hàng NORI LAB và kho sàn TMĐT mô phỏng đảm nhiệm khâu phân phối. Không đại diện doanh nghiệp hay sàn thật. [Nguồn: SRC-LOTION-CHAIN; dữ liệu minh họa.]",
+      "confidence": "SIMULATION_ONLY",
+      "source_evidence_ids": "[\"EV-LOTION-CHAIN\"]"
+    },
+    {
+      "kb_id": "KB-LOTION-11",
+      "product_id": "P-LOTION-DEMO-09",
+      "topic": "Mã QR và blockchain có xác thực sản phẩm không?",
+      "allowed_answer": "QR mở đúng hồ sơ minh họa. Chuỗi băm SHA-256 mô phỏng giúp phát hiện dữ liệu bị thay đổi; không tự chứng minh dữ liệu đầu vào đúng, sản phẩm chính hãng hoặc an toàn. Chưa kết nối blockchain thật. [Nguồn: SRC-LOTION-CHAIN; dữ liệu minh họa.]",
+      "fact": "QR mở đúng hồ sơ minh họa. Chuỗi băm SHA-256 mô phỏng giúp phát hiện dữ liệu bị thay đổi; không tự chứng minh dữ liệu đầu vào đúng, sản phẩm chính hãng hoặc an toàn. Chưa kết nối blockchain thật. [Nguồn: SRC-LOTION-CHAIN; dữ liệu minh họa.]",
+      "confidence": "SIMULATION_ONLY",
+      "source_evidence_ids": "[\"EV-LOTION-CHAIN\"]"
+    },
+    {
+      "kb_id": "KB-LOTION-12",
+      "product_id": "P-LOTION-DEMO-09",
+      "topic": "Giá sản phẩm và giới hạn của trợ lý là gì?",
+      "allowed_answer": "Giá mẫu là 279.000 đ (giá giả định). Trợ lý trả lời mô phỏng từ bộ câu hỏi và tài liệu của hồ sơ; chưa kết nối mô hình AI thật và không tư vấn điều trị hoặc cam kết an toàn. [Nguồn: SRC-LOTION-LABEL; dữ liệu minh họa.]",
+      "fact": "Giá mẫu là 279.000 đ (giá giả định). Trợ lý trả lời mô phỏng từ bộ câu hỏi và tài liệu của hồ sơ; chưa kết nối mô hình AI thật và không tư vấn điều trị hoặc cam kết an toàn. [Nguồn: SRC-LOTION-LABEL; dữ liệu minh họa.]",
+      "confidence": "SIMULATION_ONLY",
+      "source_evidence_ids": "[\"EV-LOTION-LABEL\"]"
+    }
+  ],
+  "sources": [
+    {
+      "source_id": "SRC-SERUM-LABEL",
+      "title": "Nhãn và thông tin lô minh họa",
+      "organization": "Nori Cosmetics Lab (giả định)",
+      "url": "/static/documents/serum-label.html",
+      "scope": "Sản phẩm P-SERUM-DEMO-01, lô NL-SERUM-260805",
+      "checked_at": "2026-08-05",
+      "supported_fact": "Serum cấp ẩm — 30 ml. Sản xuất tại Hàn Quốc (giả định), ngày 05/08/2026, hạn dùng 04/08/2029. Thành phần minh họa: Aqua, Glycerin, Sodium Hyaluronate. Đây không phải bảng INCI đầy đủ hay hướng dẫn sử dụng sản phẩm thật."
+    },
+    {
+      "source_id": "SRC-SERUM-PACK",
+      "title": "Thông số hộp giấy minh họa",
+      "organization": "Nori Packaging (giả định)",
+      "url": "/static/documents/serum-pack.html",
+      "scope": "Hộp giấy ngoài của lô NL-SERUM-260805",
+      "checked_at": "2026-08-06",
+      "supported_fact": "Hộp giấy ngoài trong ví dụ dùng giấy không phủ nhựa. Tài liệu chỉ hỗ trợ tuyên bố về hộp giấy trong kịch bản; không áp dụng cho chai, nắp, vòi bơm và không bảo đảm việc thu gom, tái chế tại địa phương."
+    },
+    {
+      "source_id": "SRC-SERUM-POLICY",
+      "title": "Kế hoạch giảm nhựa minh họa",
+      "organization": "Nori Packaging (giả định)",
+      "url": "/static/documents/serum-policy.html",
+      "scope": "Dòng REFILL-DEMO năm 2025, không phải lô đang xem",
+      "checked_at": "2025-01-10",
+      "supported_fact": "Tài liệu nêu mục tiêu giảm 30% nhựa cho một dòng bao bì nạp lại. Không có số liệu đo lường, mức nền hay kết quả cho sản phẩm đang xem; chưa đủ thông tin để kết luận."
+    },
+    {
+      "source_id": "SRC-SERUM-CHAIN",
+      "title": "Hành trình và đơn hàng minh họa",
+      "organization": "Nori Việt Nam (giả định)",
+      "url": "/static/documents/serum-chain.html",
+      "scope": "Lô NL-SERUM-260805; đơn DEMO-ORDER-001",
+      "checked_at": "2026-08-25",
+      "supported_fact": "Nguyên liệu 03/08/2026; sản xuất 05/08; kiểm nghiệm 07/08; xuất khẩu 10/08; nhập khẩu 20/08; giao kho sàn 25/08. Các đơn vị và mốc thời gian đều giả định. Không phải tờ khai hải quan, kết quả kiểm nghiệm hay hóa đơn thực tế."
+    },
+    {
+      "source_id": "SRC-CREAM-LABEL",
+      "title": "Nhãn và thông tin lô minh họa",
+      "organization": "Nori Cosmetics Lab (giả định)",
+      "url": "/static/documents/cream-label.html",
+      "scope": "Sản phẩm P-CREAM-DEMO-02, lô NL-CREAM-260805",
+      "checked_at": "2026-08-05",
+      "supported_fact": "Kem dưỡng ẩm — 50 g. Sản xuất tại Hàn Quốc (giả định), ngày 05/08/2026, hạn dùng 04/08/2029. Thành phần minh họa: Aqua, Glycerin, Squalane. Đây không phải bảng INCI đầy đủ hay hướng dẫn sử dụng sản phẩm thật."
+    },
+    {
+      "source_id": "SRC-CREAM-PACK",
+      "title": "Thông số hộp giấy minh họa",
+      "organization": "Nori Packaging (giả định)",
+      "url": "/static/documents/cream-pack.html",
+      "scope": "Hộp giấy ngoài của lô NL-CREAM-260805",
+      "checked_at": "2026-08-06",
+      "supported_fact": "Hộp giấy ngoài trong ví dụ dùng giấy không phủ nhựa. Tài liệu chỉ hỗ trợ tuyên bố về hộp giấy trong kịch bản; không áp dụng cho chai, nắp, vòi bơm và không bảo đảm việc thu gom, tái chế tại địa phương."
+    },
+    {
+      "source_id": "SRC-CREAM-POLICY",
+      "title": "Kế hoạch giảm nhựa minh họa",
+      "organization": "Nori Packaging (giả định)",
+      "url": "/static/documents/cream-policy.html",
+      "scope": "Dòng REFILL-DEMO năm 2025, không phải lô đang xem",
+      "checked_at": "2025-01-10",
+      "supported_fact": "Tài liệu nêu mục tiêu giảm 30% nhựa cho một dòng bao bì nạp lại. Không có số liệu đo lường, mức nền hay kết quả cho sản phẩm đang xem; chưa đủ thông tin để kết luận."
+    },
+    {
+      "source_id": "SRC-CREAM-CHAIN",
+      "title": "Hành trình và đơn hàng minh họa",
+      "organization": "Nori Việt Nam (giả định)",
+      "url": "/static/documents/cream-chain.html",
+      "scope": "Lô NL-CREAM-260805; đơn DEMO-ORDER-002",
+      "checked_at": "2026-08-25",
+      "supported_fact": "Nguyên liệu 03/08/2026; sản xuất 05/08; kiểm nghiệm 07/08; xuất khẩu 10/08; nhập khẩu 20/08; giao kho sàn 25/08. Các đơn vị và mốc thời gian đều giả định. Không phải tờ khai hải quan, kết quả kiểm nghiệm hay hóa đơn thực tế."
+    },
+    {
+      "source_id": "SRC-TONER-LABEL",
+      "title": "Nhãn và thông tin lô minh họa",
+      "organization": "Nori Cosmetics Lab (giả định)",
+      "url": "/static/documents/toner-label.html",
+      "scope": "Sản phẩm P-TONER-DEMO-03, lô NL-TONER-260805",
+      "checked_at": "2026-08-05",
+      "supported_fact": "Nước cân bằng — 150 ml. Sản xuất tại Hàn Quốc (giả định), ngày 05/08/2026, hạn dùng 04/08/2029. Thành phần minh họa: Aqua, Glycerin, Panthenol. Đây không phải bảng INCI đầy đủ hay hướng dẫn sử dụng sản phẩm thật."
+    },
+    {
+      "source_id": "SRC-TONER-PACK",
+      "title": "Thông số hộp giấy minh họa",
+      "organization": "Nori Packaging (giả định)",
+      "url": "/static/documents/toner-pack.html",
+      "scope": "Hộp giấy ngoài của lô NL-TONER-260805",
+      "checked_at": "2026-08-06",
+      "supported_fact": "Hộp giấy ngoài trong ví dụ dùng giấy không phủ nhựa. Tài liệu chỉ hỗ trợ tuyên bố về hộp giấy trong kịch bản; không áp dụng cho chai, nắp, vòi bơm và không bảo đảm việc thu gom, tái chế tại địa phương."
+    },
+    {
+      "source_id": "SRC-TONER-POLICY",
+      "title": "Kế hoạch giảm nhựa minh họa",
+      "organization": "Nori Packaging (giả định)",
+      "url": "/static/documents/toner-policy.html",
+      "scope": "Dòng REFILL-DEMO năm 2025, không phải lô đang xem",
+      "checked_at": "2025-01-10",
+      "supported_fact": "Tài liệu nêu mục tiêu giảm 30% nhựa cho một dòng bao bì nạp lại. Không có số liệu đo lường, mức nền hay kết quả cho sản phẩm đang xem; chưa đủ thông tin để kết luận."
+    },
+    {
+      "source_id": "SRC-TONER-CHAIN",
+      "title": "Hành trình và đơn hàng minh họa",
+      "organization": "Nori Việt Nam (giả định)",
+      "url": "/static/documents/toner-chain.html",
+      "scope": "Lô NL-TONER-260805; đơn DEMO-ORDER-003",
+      "checked_at": "2026-08-25",
+      "supported_fact": "Nguyên liệu 03/08/2026; sản xuất 05/08; kiểm nghiệm 07/08; xuất khẩu 10/08; nhập khẩu 20/08; giao kho sàn 25/08. Các đơn vị và mốc thời gian đều giả định. Không phải tờ khai hải quan, kết quả kiểm nghiệm hay hóa đơn thực tế."
+    },
+    {
+      "source_id": "SRC-CLEANSER-LABEL",
+      "title": "Nhãn và thông tin lô minh họa",
+      "organization": "Nori Cosmetics Lab (giả định)",
+      "url": "/static/documents/cleanser-label.html",
+      "scope": "Sản phẩm P-CLEANSER-DEMO-04, lô NL-CLEANSER-260805",
+      "checked_at": "2026-08-05",
+      "supported_fact": "Sữa rửa mặt — 120 ml. Sản xuất tại Hàn Quốc (giả định), ngày 05/08/2026, hạn dùng 04/08/2029. Thành phần minh họa: Aqua, Glycerin, Cocamidopropyl Betaine. Đây không phải bảng INCI đầy đủ hay hướng dẫn sử dụng sản phẩm thật."
+    },
+    {
+      "source_id": "SRC-CLEANSER-PACK",
+      "title": "Thông số hộp giấy minh họa",
+      "organization": "Nori Packaging (giả định)",
+      "url": "/static/documents/cleanser-pack.html",
+      "scope": "Hộp giấy ngoài của lô NL-CLEANSER-260805",
+      "checked_at": "2026-08-06",
+      "supported_fact": "Hộp giấy ngoài trong ví dụ dùng giấy không phủ nhựa. Tài liệu chỉ hỗ trợ tuyên bố về hộp giấy trong kịch bản; không áp dụng cho chai, nắp, vòi bơm và không bảo đảm việc thu gom, tái chế tại địa phương."
+    },
+    {
+      "source_id": "SRC-CLEANSER-POLICY",
+      "title": "Kế hoạch giảm nhựa minh họa",
+      "organization": "Nori Packaging (giả định)",
+      "url": "/static/documents/cleanser-policy.html",
+      "scope": "Dòng REFILL-DEMO năm 2025, không phải lô đang xem",
+      "checked_at": "2025-01-10",
+      "supported_fact": "Tài liệu nêu mục tiêu giảm 30% nhựa cho một dòng bao bì nạp lại. Không có số liệu đo lường, mức nền hay kết quả cho sản phẩm đang xem; chưa đủ thông tin để kết luận."
+    },
+    {
+      "source_id": "SRC-CLEANSER-CHAIN",
+      "title": "Hành trình và đơn hàng minh họa",
+      "organization": "Nori Việt Nam (giả định)",
+      "url": "/static/documents/cleanser-chain.html",
+      "scope": "Lô NL-CLEANSER-260805; đơn DEMO-ORDER-004",
+      "checked_at": "2026-08-25",
+      "supported_fact": "Nguyên liệu 03/08/2026; sản xuất 05/08; kiểm nghiệm 07/08; xuất khẩu 10/08; nhập khẩu 20/08; giao kho sàn 25/08. Các đơn vị và mốc thời gian đều giả định. Không phải tờ khai hải quan, kết quả kiểm nghiệm hay hóa đơn thực tế."
+    },
+    {
+      "source_id": "SRC-OIL-LABEL",
+      "title": "Nhãn và thông tin lô minh họa",
+      "organization": "Nori Cosmetics Lab (giả định)",
+      "url": "/static/documents/oil-label.html",
+      "scope": "Sản phẩm P-OIL-DEMO-05, lô NL-OIL-260805",
+      "checked_at": "2026-08-05",
+      "supported_fact": "Dầu tẩy trang — 150 ml. Sản xuất tại Hàn Quốc (giả định), ngày 05/08/2026, hạn dùng 04/08/2029. Thành phần minh họa: Caprylic/Capric Triglyceride, Polyglyceryl-4 Oleate. Đây không phải bảng INCI đầy đủ hay hướng dẫn sử dụng sản phẩm thật."
+    },
+    {
+      "source_id": "SRC-OIL-PACK",
+      "title": "Thông số hộp giấy minh họa",
+      "organization": "Nori Packaging (giả định)",
+      "url": "/static/documents/oil-pack.html",
+      "scope": "Hộp giấy ngoài của lô NL-OIL-260805",
+      "checked_at": "2026-08-06",
+      "supported_fact": "Hộp giấy ngoài trong ví dụ dùng giấy không phủ nhựa. Tài liệu chỉ hỗ trợ tuyên bố về hộp giấy trong kịch bản; không áp dụng cho chai, nắp, vòi bơm và không bảo đảm việc thu gom, tái chế tại địa phương."
+    },
+    {
+      "source_id": "SRC-OIL-POLICY",
+      "title": "Kế hoạch giảm nhựa minh họa",
+      "organization": "Nori Packaging (giả định)",
+      "url": "/static/documents/oil-policy.html",
+      "scope": "Dòng REFILL-DEMO năm 2025, không phải lô đang xem",
+      "checked_at": "2025-01-10",
+      "supported_fact": "Tài liệu nêu mục tiêu giảm 30% nhựa cho một dòng bao bì nạp lại. Không có số liệu đo lường, mức nền hay kết quả cho sản phẩm đang xem; chưa đủ thông tin để kết luận."
+    },
+    {
+      "source_id": "SRC-OIL-CHAIN",
+      "title": "Hành trình và đơn hàng minh họa",
+      "organization": "Nori Việt Nam (giả định)",
+      "url": "/static/documents/oil-chain.html",
+      "scope": "Lô NL-OIL-260805; đơn DEMO-ORDER-005",
+      "checked_at": "2026-08-25",
+      "supported_fact": "Nguyên liệu 03/08/2026; sản xuất 05/08; kiểm nghiệm 07/08; xuất khẩu 10/08; nhập khẩu 20/08; giao kho sàn 25/08. Các đơn vị và mốc thời gian đều giả định. Không phải tờ khai hải quan, kết quả kiểm nghiệm hay hóa đơn thực tế."
+    },
+    {
+      "source_id": "SRC-LIP-LABEL",
+      "title": "Nhãn và thông tin lô minh họa",
+      "organization": "Nori Cosmetics Lab (giả định)",
+      "url": "/static/documents/lip-label.html",
+      "scope": "Sản phẩm P-LIP-DEMO-06, lô NL-LIP-260805",
+      "checked_at": "2026-08-05",
+      "supported_fact": "Son tint — 4 g. Sản xuất tại Hàn Quốc (giả định), ngày 05/08/2026, hạn dùng 04/08/2029. Thành phần minh họa: Dimethicone, CI 77491, CI 77492. Đây không phải bảng INCI đầy đủ hay hướng dẫn sử dụng sản phẩm thật."
+    },
+    {
+      "source_id": "SRC-LIP-PACK",
+      "title": "Thông số hộp giấy minh họa",
+      "organization": "Nori Packaging (giả định)",
+      "url": "/static/documents/lip-pack.html",
+      "scope": "Hộp giấy ngoài của lô NL-LIP-260805",
+      "checked_at": "2026-08-06",
+      "supported_fact": "Hộp giấy ngoài trong ví dụ dùng giấy không phủ nhựa. Tài liệu chỉ hỗ trợ tuyên bố về hộp giấy trong kịch bản; không áp dụng cho chai, nắp, vòi bơm và không bảo đảm việc thu gom, tái chế tại địa phương."
+    },
+    {
+      "source_id": "SRC-LIP-POLICY",
+      "title": "Kế hoạch giảm nhựa minh họa",
+      "organization": "Nori Packaging (giả định)",
+      "url": "/static/documents/lip-policy.html",
+      "scope": "Dòng REFILL-DEMO năm 2025, không phải lô đang xem",
+      "checked_at": "2025-01-10",
+      "supported_fact": "Tài liệu nêu mục tiêu giảm 30% nhựa cho một dòng bao bì nạp lại. Không có số liệu đo lường, mức nền hay kết quả cho sản phẩm đang xem; chưa đủ thông tin để kết luận."
+    },
+    {
+      "source_id": "SRC-LIP-CHAIN",
+      "title": "Hành trình và đơn hàng minh họa",
+      "organization": "Nori Việt Nam (giả định)",
+      "url": "/static/documents/lip-chain.html",
+      "scope": "Lô NL-LIP-260805; đơn DEMO-ORDER-006",
+      "checked_at": "2026-08-25",
+      "supported_fact": "Nguyên liệu 03/08/2026; sản xuất 05/08; kiểm nghiệm 07/08; xuất khẩu 10/08; nhập khẩu 20/08; giao kho sàn 25/08. Các đơn vị và mốc thời gian đều giả định. Không phải tờ khai hải quan, kết quả kiểm nghiệm hay hóa đơn thực tế."
+    },
+    {
+      "source_id": "SRC-BLUSH-LABEL",
+      "title": "Nhãn và thông tin lô minh họa",
+      "organization": "Nori Cosmetics Lab (giả định)",
+      "url": "/static/documents/blush-label.html",
+      "scope": "Sản phẩm P-BLUSH-DEMO-07, lô NL-BLUSH-260805",
+      "checked_at": "2026-08-05",
+      "supported_fact": "Phấn má — 5 g. Sản xuất tại Hàn Quốc (giả định), ngày 05/08/2026, hạn dùng 04/08/2029. Thành phần minh họa: Mica, Silica, CI 77491. Đây không phải bảng INCI đầy đủ hay hướng dẫn sử dụng sản phẩm thật."
+    },
+    {
+      "source_id": "SRC-BLUSH-PACK",
+      "title": "Thông số hộp giấy minh họa",
+      "organization": "Nori Packaging (giả định)",
+      "url": "/static/documents/blush-pack.html",
+      "scope": "Hộp giấy ngoài của lô NL-BLUSH-260805",
+      "checked_at": "2026-08-06",
+      "supported_fact": "Hộp giấy ngoài trong ví dụ dùng giấy không phủ nhựa. Tài liệu chỉ hỗ trợ tuyên bố về hộp giấy trong kịch bản; không áp dụng cho chai, nắp, vòi bơm và không bảo đảm việc thu gom, tái chế tại địa phương."
+    },
+    {
+      "source_id": "SRC-BLUSH-POLICY",
+      "title": "Kế hoạch giảm nhựa minh họa",
+      "organization": "Nori Packaging (giả định)",
+      "url": "/static/documents/blush-policy.html",
+      "scope": "Dòng REFILL-DEMO năm 2025, không phải lô đang xem",
+      "checked_at": "2025-01-10",
+      "supported_fact": "Tài liệu nêu mục tiêu giảm 30% nhựa cho một dòng bao bì nạp lại. Không có số liệu đo lường, mức nền hay kết quả cho sản phẩm đang xem; chưa đủ thông tin để kết luận."
+    },
+    {
+      "source_id": "SRC-BLUSH-CHAIN",
+      "title": "Hành trình và đơn hàng minh họa",
+      "organization": "Nori Việt Nam (giả định)",
+      "url": "/static/documents/blush-chain.html",
+      "scope": "Lô NL-BLUSH-260805; đơn DEMO-ORDER-007",
+      "checked_at": "2026-08-25",
+      "supported_fact": "Nguyên liệu 03/08/2026; sản xuất 05/08; kiểm nghiệm 07/08; xuất khẩu 10/08; nhập khẩu 20/08; giao kho sàn 25/08. Các đơn vị và mốc thời gian đều giả định. Không phải tờ khai hải quan, kết quả kiểm nghiệm hay hóa đơn thực tế."
+    },
+    {
+      "source_id": "SRC-MASK-LABEL",
+      "title": "Nhãn và thông tin lô minh họa",
+      "organization": "Nori Cosmetics Lab (giả định)",
+      "url": "/static/documents/mask-label.html",
+      "scope": "Sản phẩm P-MASK-DEMO-08, lô NL-MASK-260805",
+      "checked_at": "2026-08-05",
+      "supported_fact": "Mặt nạ dưỡng ẩm — 25 ml. Sản xuất tại Hàn Quốc (giả định), ngày 05/08/2026, hạn dùng 04/08/2029. Thành phần minh họa: Aqua, Glycerin, Panthenol. Đây không phải bảng INCI đầy đủ hay hướng dẫn sử dụng sản phẩm thật."
+    },
+    {
+      "source_id": "SRC-MASK-PACK",
+      "title": "Thông số hộp giấy minh họa",
+      "organization": "Nori Packaging (giả định)",
+      "url": "/static/documents/mask-pack.html",
+      "scope": "Hộp giấy ngoài của lô NL-MASK-260805",
+      "checked_at": "2026-08-06",
+      "supported_fact": "Hộp giấy ngoài trong ví dụ dùng giấy không phủ nhựa. Tài liệu chỉ hỗ trợ tuyên bố về hộp giấy trong kịch bản; không áp dụng cho chai, nắp, vòi bơm và không bảo đảm việc thu gom, tái chế tại địa phương."
+    },
+    {
+      "source_id": "SRC-MASK-POLICY",
+      "title": "Kế hoạch giảm nhựa minh họa",
+      "organization": "Nori Packaging (giả định)",
+      "url": "/static/documents/mask-policy.html",
+      "scope": "Dòng REFILL-DEMO năm 2025, không phải lô đang xem",
+      "checked_at": "2025-01-10",
+      "supported_fact": "Tài liệu nêu mục tiêu giảm 30% nhựa cho một dòng bao bì nạp lại. Không có số liệu đo lường, mức nền hay kết quả cho sản phẩm đang xem; chưa đủ thông tin để kết luận."
+    },
+    {
+      "source_id": "SRC-MASK-CHAIN",
+      "title": "Hành trình và đơn hàng minh họa",
+      "organization": "Nori Việt Nam (giả định)",
+      "url": "/static/documents/mask-chain.html",
+      "scope": "Lô NL-MASK-260805; đơn DEMO-ORDER-008",
+      "checked_at": "2026-08-25",
+      "supported_fact": "Nguyên liệu 03/08/2026; sản xuất 05/08; kiểm nghiệm 07/08; xuất khẩu 10/08; nhập khẩu 20/08; giao kho sàn 25/08. Các đơn vị và mốc thời gian đều giả định. Không phải tờ khai hải quan, kết quả kiểm nghiệm hay hóa đơn thực tế."
+    },
+    {
+      "source_id": "SRC-LOTION-LABEL",
+      "title": "Nhãn và thông tin lô minh họa",
+      "organization": "Nori Cosmetics Lab (giả định)",
+      "url": "/static/documents/lotion-label.html",
+      "scope": "Sản phẩm P-LOTION-DEMO-09, lô NL-LOTION-260805",
+      "checked_at": "2026-08-05",
+      "supported_fact": "Sữa dưỡng thể — 250 ml. Sản xuất tại Hàn Quốc (giả định), ngày 05/08/2026, hạn dùng 04/08/2029. Thành phần minh họa: Aqua, Glycerin, Butyrospermum Parkii Butter. Đây không phải bảng INCI đầy đủ hay hướng dẫn sử dụng sản phẩm thật."
+    },
+    {
+      "source_id": "SRC-LOTION-PACK",
+      "title": "Thông số hộp giấy minh họa",
+      "organization": "Nori Packaging (giả định)",
+      "url": "/static/documents/lotion-pack.html",
+      "scope": "Hộp giấy ngoài của lô NL-LOTION-260805",
+      "checked_at": "2026-08-06",
+      "supported_fact": "Hộp giấy ngoài trong ví dụ dùng giấy không phủ nhựa. Tài liệu chỉ hỗ trợ tuyên bố về hộp giấy trong kịch bản; không áp dụng cho chai, nắp, vòi bơm và không bảo đảm việc thu gom, tái chế tại địa phương."
+    },
+    {
+      "source_id": "SRC-LOTION-POLICY",
+      "title": "Kế hoạch giảm nhựa minh họa",
+      "organization": "Nori Packaging (giả định)",
+      "url": "/static/documents/lotion-policy.html",
+      "scope": "Dòng REFILL-DEMO năm 2025, không phải lô đang xem",
+      "checked_at": "2025-01-10",
+      "supported_fact": "Tài liệu nêu mục tiêu giảm 30% nhựa cho một dòng bao bì nạp lại. Không có số liệu đo lường, mức nền hay kết quả cho sản phẩm đang xem; chưa đủ thông tin để kết luận."
+    },
+    {
+      "source_id": "SRC-LOTION-CHAIN",
+      "title": "Hành trình và đơn hàng minh họa",
+      "organization": "Nori Việt Nam (giả định)",
+      "url": "/static/documents/lotion-chain.html",
+      "scope": "Lô NL-LOTION-260805; đơn DEMO-ORDER-009",
+      "checked_at": "2026-08-25",
+      "supported_fact": "Nguyên liệu 03/08/2026; sản xuất 05/08; kiểm nghiệm 07/08; xuất khẩu 10/08; nhập khẩu 20/08; giao kho sàn 25/08. Các đơn vị và mốc thời gian đều giả định. Không phải tờ khai hải quan, kết quả kiểm nghiệm hay hóa đơn thực tế."
+    }
+  ],
+  "display_cards": [
+    {
+      "display_id": "UI-SERUM-1",
+      "product_id": "P-SERUM-DEMO-01",
+      "title": "Sản phẩm & nhãn minh họa",
+      "display_text": "Serum cấp ẩm, 30 ml. Lô NL-SERUM-260805; sản xuất 05/08/2026, hạn dùng 04/08/2029. Xuất xứ giả định: Hàn Quốc.",
+      "visual_status": "Dữ liệu minh họa",
+      "scope": "SIMULATION_ONLY",
+      "section": "PRODUCT",
+      "source_ids": "SRC-SERUM-LABEL",
+      "source_url": "/static/documents/serum-label.html",
+      "sort_order": "1"
+    },
+    {
+      "display_id": "UI-SERUM-2",
+      "product_id": "P-SERUM-DEMO-01",
+      "title": "Kênh mua & hành trình",
+      "display_text": "Đơn hàng mẫu qua gian hàng NORI LAB trên sàn TMĐT mô phỏng. Có mô tả bên sản xuất, nhập khẩu và kho giao nhận.",
+      "visual_status": "Dữ liệu minh họa",
+      "scope": "SIMULATION_ONLY",
+      "section": "PRODUCT",
+      "source_ids": "SRC-SERUM-CHAIN",
+      "source_url": "/static/documents/serum-chain.html",
+      "sort_order": "2"
+    },
+    {
+      "display_id": "UI-SERUM-3",
+      "product_id": "P-SERUM-DEMO-01",
+      "title": "Tuyên bố bao bì",
+      "display_text": "Thông số hộp giấy chỉ hỗ trợ một phần phạm vi bao bì. Tuyên bố giảm 30% nhựa chưa có tài liệu đúng sản phẩm.",
+      "visual_status": "Dữ liệu minh họa",
+      "scope": "SIMULATION_ONLY",
+      "section": "PRODUCT",
+      "source_ids": "SRC-SERUM-PACK",
+      "source_url": "/static/documents/serum-pack.html",
+      "sort_order": "3"
+    },
+    {
+      "display_id": "UI-SERUM-4",
+      "product_id": "P-SERUM-DEMO-01",
+      "title": "Phạm vi & giới hạn",
+      "display_text": "Dữ liệu minh họa: thương hiệu, sản phẩm, đơn vị, giá, mã lô và tài liệu đều giả định; không phải hồ sơ xác minh hàng hóa thực tế.",
+      "visual_status": "Giới hạn dữ liệu",
+      "scope": "SIMULATION_ONLY",
+      "section": "LIMIT",
+      "source_ids": "",
+      "source_url": "",
+      "sort_order": "4"
+    },
+    {
+      "display_id": "UI-CREAM-1",
+      "product_id": "P-CREAM-DEMO-02",
+      "title": "Sản phẩm & nhãn minh họa",
+      "display_text": "Kem dưỡng ẩm, 50 g. Lô NL-CREAM-260805; sản xuất 05/08/2026, hạn dùng 04/08/2029. Xuất xứ giả định: Hàn Quốc.",
+      "visual_status": "Dữ liệu minh họa",
+      "scope": "SIMULATION_ONLY",
+      "section": "PRODUCT",
+      "source_ids": "SRC-CREAM-LABEL",
+      "source_url": "/static/documents/cream-label.html",
+      "sort_order": "1"
+    },
+    {
+      "display_id": "UI-CREAM-2",
+      "product_id": "P-CREAM-DEMO-02",
+      "title": "Kênh mua & hành trình",
+      "display_text": "Đơn hàng mẫu qua gian hàng NORI LAB trên sàn TMĐT mô phỏng. Có mô tả bên sản xuất, nhập khẩu và kho giao nhận.",
+      "visual_status": "Dữ liệu minh họa",
+      "scope": "SIMULATION_ONLY",
+      "section": "PRODUCT",
+      "source_ids": "SRC-CREAM-CHAIN",
+      "source_url": "/static/documents/cream-chain.html",
+      "sort_order": "2"
+    },
+    {
+      "display_id": "UI-CREAM-3",
+      "product_id": "P-CREAM-DEMO-02",
+      "title": "Tuyên bố bao bì",
+      "display_text": "Thông số hộp giấy chỉ hỗ trợ một phần phạm vi bao bì. Tuyên bố giảm 30% nhựa chưa có tài liệu đúng sản phẩm.",
+      "visual_status": "Dữ liệu minh họa",
+      "scope": "SIMULATION_ONLY",
+      "section": "PRODUCT",
+      "source_ids": "SRC-CREAM-PACK",
+      "source_url": "/static/documents/cream-pack.html",
+      "sort_order": "3"
+    },
+    {
+      "display_id": "UI-CREAM-4",
+      "product_id": "P-CREAM-DEMO-02",
+      "title": "Phạm vi & giới hạn",
+      "display_text": "Dữ liệu minh họa: thương hiệu, sản phẩm, đơn vị, giá, mã lô và tài liệu đều giả định; không phải hồ sơ xác minh hàng hóa thực tế.",
+      "visual_status": "Giới hạn dữ liệu",
+      "scope": "SIMULATION_ONLY",
+      "section": "LIMIT",
+      "source_ids": "",
+      "source_url": "",
+      "sort_order": "4"
+    },
+    {
+      "display_id": "UI-TONER-1",
+      "product_id": "P-TONER-DEMO-03",
+      "title": "Sản phẩm & nhãn minh họa",
+      "display_text": "Nước cân bằng, 150 ml. Lô NL-TONER-260805; sản xuất 05/08/2026, hạn dùng 04/08/2029. Xuất xứ giả định: Hàn Quốc.",
+      "visual_status": "Dữ liệu minh họa",
+      "scope": "SIMULATION_ONLY",
+      "section": "PRODUCT",
+      "source_ids": "SRC-TONER-LABEL",
+      "source_url": "/static/documents/toner-label.html",
+      "sort_order": "1"
+    },
+    {
+      "display_id": "UI-TONER-2",
+      "product_id": "P-TONER-DEMO-03",
+      "title": "Kênh mua & hành trình",
+      "display_text": "Đơn hàng mẫu qua gian hàng NORI LAB trên sàn TMĐT mô phỏng. Có mô tả bên sản xuất, nhập khẩu và kho giao nhận.",
+      "visual_status": "Dữ liệu minh họa",
+      "scope": "SIMULATION_ONLY",
+      "section": "PRODUCT",
+      "source_ids": "SRC-TONER-CHAIN",
+      "source_url": "/static/documents/toner-chain.html",
+      "sort_order": "2"
+    },
+    {
+      "display_id": "UI-TONER-3",
+      "product_id": "P-TONER-DEMO-03",
+      "title": "Tuyên bố bao bì",
+      "display_text": "Thông số hộp giấy chỉ hỗ trợ một phần phạm vi bao bì. Tuyên bố giảm 30% nhựa chưa có tài liệu đúng sản phẩm.",
+      "visual_status": "Dữ liệu minh họa",
+      "scope": "SIMULATION_ONLY",
+      "section": "PRODUCT",
+      "source_ids": "SRC-TONER-PACK",
+      "source_url": "/static/documents/toner-pack.html",
+      "sort_order": "3"
+    },
+    {
+      "display_id": "UI-TONER-4",
+      "product_id": "P-TONER-DEMO-03",
+      "title": "Phạm vi & giới hạn",
+      "display_text": "Dữ liệu minh họa: thương hiệu, sản phẩm, đơn vị, giá, mã lô và tài liệu đều giả định; không phải hồ sơ xác minh hàng hóa thực tế.",
+      "visual_status": "Giới hạn dữ liệu",
+      "scope": "SIMULATION_ONLY",
+      "section": "LIMIT",
+      "source_ids": "",
+      "source_url": "",
+      "sort_order": "4"
+    },
+    {
+      "display_id": "UI-CLEANSER-1",
+      "product_id": "P-CLEANSER-DEMO-04",
+      "title": "Sản phẩm & nhãn minh họa",
+      "display_text": "Sữa rửa mặt, 120 ml. Lô NL-CLEANSER-260805; sản xuất 05/08/2026, hạn dùng 04/08/2029. Xuất xứ giả định: Hàn Quốc.",
+      "visual_status": "Dữ liệu minh họa",
+      "scope": "SIMULATION_ONLY",
+      "section": "PRODUCT",
+      "source_ids": "SRC-CLEANSER-LABEL",
+      "source_url": "/static/documents/cleanser-label.html",
+      "sort_order": "1"
+    },
+    {
+      "display_id": "UI-CLEANSER-2",
+      "product_id": "P-CLEANSER-DEMO-04",
+      "title": "Kênh mua & hành trình",
+      "display_text": "Đơn hàng mẫu qua gian hàng NORI LAB trên sàn TMĐT mô phỏng. Có mô tả bên sản xuất, nhập khẩu và kho giao nhận.",
+      "visual_status": "Dữ liệu minh họa",
+      "scope": "SIMULATION_ONLY",
+      "section": "PRODUCT",
+      "source_ids": "SRC-CLEANSER-CHAIN",
+      "source_url": "/static/documents/cleanser-chain.html",
+      "sort_order": "2"
+    },
+    {
+      "display_id": "UI-CLEANSER-3",
+      "product_id": "P-CLEANSER-DEMO-04",
+      "title": "Tuyên bố bao bì",
+      "display_text": "Thông số hộp giấy chỉ hỗ trợ một phần phạm vi bao bì. Tuyên bố giảm 30% nhựa chưa có tài liệu đúng sản phẩm.",
+      "visual_status": "Dữ liệu minh họa",
+      "scope": "SIMULATION_ONLY",
+      "section": "PRODUCT",
+      "source_ids": "SRC-CLEANSER-PACK",
+      "source_url": "/static/documents/cleanser-pack.html",
+      "sort_order": "3"
+    },
+    {
+      "display_id": "UI-CLEANSER-4",
+      "product_id": "P-CLEANSER-DEMO-04",
+      "title": "Phạm vi & giới hạn",
+      "display_text": "Dữ liệu minh họa: thương hiệu, sản phẩm, đơn vị, giá, mã lô và tài liệu đều giả định; không phải hồ sơ xác minh hàng hóa thực tế.",
+      "visual_status": "Giới hạn dữ liệu",
+      "scope": "SIMULATION_ONLY",
+      "section": "LIMIT",
+      "source_ids": "",
+      "source_url": "",
+      "sort_order": "4"
+    },
+    {
+      "display_id": "UI-OIL-1",
+      "product_id": "P-OIL-DEMO-05",
+      "title": "Sản phẩm & nhãn minh họa",
+      "display_text": "Dầu tẩy trang, 150 ml. Lô NL-OIL-260805; sản xuất 05/08/2026, hạn dùng 04/08/2029. Xuất xứ giả định: Hàn Quốc.",
+      "visual_status": "Dữ liệu minh họa",
+      "scope": "SIMULATION_ONLY",
+      "section": "PRODUCT",
+      "source_ids": "SRC-OIL-LABEL",
+      "source_url": "/static/documents/oil-label.html",
+      "sort_order": "1"
+    },
+    {
+      "display_id": "UI-OIL-2",
+      "product_id": "P-OIL-DEMO-05",
+      "title": "Kênh mua & hành trình",
+      "display_text": "Đơn hàng mẫu qua gian hàng NORI LAB trên sàn TMĐT mô phỏng. Có mô tả bên sản xuất, nhập khẩu và kho giao nhận.",
+      "visual_status": "Dữ liệu minh họa",
+      "scope": "SIMULATION_ONLY",
+      "section": "PRODUCT",
+      "source_ids": "SRC-OIL-CHAIN",
+      "source_url": "/static/documents/oil-chain.html",
+      "sort_order": "2"
+    },
+    {
+      "display_id": "UI-OIL-3",
+      "product_id": "P-OIL-DEMO-05",
+      "title": "Tuyên bố bao bì",
+      "display_text": "Thông số hộp giấy chỉ hỗ trợ một phần phạm vi bao bì. Tuyên bố giảm 30% nhựa chưa có tài liệu đúng sản phẩm.",
+      "visual_status": "Dữ liệu minh họa",
+      "scope": "SIMULATION_ONLY",
+      "section": "PRODUCT",
+      "source_ids": "SRC-OIL-PACK",
+      "source_url": "/static/documents/oil-pack.html",
+      "sort_order": "3"
+    },
+    {
+      "display_id": "UI-OIL-4",
+      "product_id": "P-OIL-DEMO-05",
+      "title": "Phạm vi & giới hạn",
+      "display_text": "Dữ liệu minh họa: thương hiệu, sản phẩm, đơn vị, giá, mã lô và tài liệu đều giả định; không phải hồ sơ xác minh hàng hóa thực tế.",
+      "visual_status": "Giới hạn dữ liệu",
+      "scope": "SIMULATION_ONLY",
+      "section": "LIMIT",
+      "source_ids": "",
+      "source_url": "",
+      "sort_order": "4"
+    },
+    {
+      "display_id": "UI-LIP-1",
+      "product_id": "P-LIP-DEMO-06",
+      "title": "Sản phẩm & nhãn minh họa",
+      "display_text": "Son tint, 4 g. Lô NL-LIP-260805; sản xuất 05/08/2026, hạn dùng 04/08/2029. Xuất xứ giả định: Hàn Quốc.",
+      "visual_status": "Dữ liệu minh họa",
+      "scope": "SIMULATION_ONLY",
+      "section": "PRODUCT",
+      "source_ids": "SRC-LIP-LABEL",
+      "source_url": "/static/documents/lip-label.html",
+      "sort_order": "1"
+    },
+    {
+      "display_id": "UI-LIP-2",
+      "product_id": "P-LIP-DEMO-06",
+      "title": "Kênh mua & hành trình",
+      "display_text": "Đơn hàng mẫu qua gian hàng NORI LAB trên sàn TMĐT mô phỏng. Có mô tả bên sản xuất, nhập khẩu và kho giao nhận.",
+      "visual_status": "Dữ liệu minh họa",
+      "scope": "SIMULATION_ONLY",
+      "section": "PRODUCT",
+      "source_ids": "SRC-LIP-CHAIN",
+      "source_url": "/static/documents/lip-chain.html",
+      "sort_order": "2"
+    },
+    {
+      "display_id": "UI-LIP-3",
+      "product_id": "P-LIP-DEMO-06",
+      "title": "Tuyên bố bao bì",
+      "display_text": "Thông số hộp giấy chỉ hỗ trợ một phần phạm vi bao bì. Tuyên bố giảm 30% nhựa chưa có tài liệu đúng sản phẩm.",
+      "visual_status": "Dữ liệu minh họa",
+      "scope": "SIMULATION_ONLY",
+      "section": "PRODUCT",
+      "source_ids": "SRC-LIP-PACK",
+      "source_url": "/static/documents/lip-pack.html",
+      "sort_order": "3"
+    },
+    {
+      "display_id": "UI-LIP-4",
+      "product_id": "P-LIP-DEMO-06",
+      "title": "Phạm vi & giới hạn",
+      "display_text": "Dữ liệu minh họa: thương hiệu, sản phẩm, đơn vị, giá, mã lô và tài liệu đều giả định; không phải hồ sơ xác minh hàng hóa thực tế.",
+      "visual_status": "Giới hạn dữ liệu",
+      "scope": "SIMULATION_ONLY",
+      "section": "LIMIT",
+      "source_ids": "",
+      "source_url": "",
+      "sort_order": "4"
+    },
+    {
+      "display_id": "UI-BLUSH-1",
+      "product_id": "P-BLUSH-DEMO-07",
+      "title": "Sản phẩm & nhãn minh họa",
+      "display_text": "Phấn má, 5 g. Lô NL-BLUSH-260805; sản xuất 05/08/2026, hạn dùng 04/08/2029. Xuất xứ giả định: Hàn Quốc.",
+      "visual_status": "Dữ liệu minh họa",
+      "scope": "SIMULATION_ONLY",
+      "section": "PRODUCT",
+      "source_ids": "SRC-BLUSH-LABEL",
+      "source_url": "/static/documents/blush-label.html",
+      "sort_order": "1"
+    },
+    {
+      "display_id": "UI-BLUSH-2",
+      "product_id": "P-BLUSH-DEMO-07",
+      "title": "Kênh mua & hành trình",
+      "display_text": "Đơn hàng mẫu qua gian hàng NORI LAB trên sàn TMĐT mô phỏng. Có mô tả bên sản xuất, nhập khẩu và kho giao nhận.",
+      "visual_status": "Dữ liệu minh họa",
+      "scope": "SIMULATION_ONLY",
+      "section": "PRODUCT",
+      "source_ids": "SRC-BLUSH-CHAIN",
+      "source_url": "/static/documents/blush-chain.html",
+      "sort_order": "2"
+    },
+    {
+      "display_id": "UI-BLUSH-3",
+      "product_id": "P-BLUSH-DEMO-07",
+      "title": "Tuyên bố bao bì",
+      "display_text": "Thông số hộp giấy chỉ hỗ trợ một phần phạm vi bao bì. Tuyên bố giảm 30% nhựa chưa có tài liệu đúng sản phẩm.",
+      "visual_status": "Dữ liệu minh họa",
+      "scope": "SIMULATION_ONLY",
+      "section": "PRODUCT",
+      "source_ids": "SRC-BLUSH-PACK",
+      "source_url": "/static/documents/blush-pack.html",
+      "sort_order": "3"
+    },
+    {
+      "display_id": "UI-BLUSH-4",
+      "product_id": "P-BLUSH-DEMO-07",
+      "title": "Phạm vi & giới hạn",
+      "display_text": "Dữ liệu minh họa: thương hiệu, sản phẩm, đơn vị, giá, mã lô và tài liệu đều giả định; không phải hồ sơ xác minh hàng hóa thực tế.",
+      "visual_status": "Giới hạn dữ liệu",
+      "scope": "SIMULATION_ONLY",
+      "section": "LIMIT",
+      "source_ids": "",
+      "source_url": "",
+      "sort_order": "4"
+    },
+    {
+      "display_id": "UI-MASK-1",
+      "product_id": "P-MASK-DEMO-08",
+      "title": "Sản phẩm & nhãn minh họa",
+      "display_text": "Mặt nạ dưỡng ẩm, 25 ml. Lô NL-MASK-260805; sản xuất 05/08/2026, hạn dùng 04/08/2029. Xuất xứ giả định: Hàn Quốc.",
+      "visual_status": "Dữ liệu minh họa",
+      "scope": "SIMULATION_ONLY",
+      "section": "PRODUCT",
+      "source_ids": "SRC-MASK-LABEL",
+      "source_url": "/static/documents/mask-label.html",
+      "sort_order": "1"
+    },
+    {
+      "display_id": "UI-MASK-2",
+      "product_id": "P-MASK-DEMO-08",
+      "title": "Kênh mua & hành trình",
+      "display_text": "Đơn hàng mẫu qua gian hàng NORI LAB trên sàn TMĐT mô phỏng. Có mô tả bên sản xuất, nhập khẩu và kho giao nhận.",
+      "visual_status": "Dữ liệu minh họa",
+      "scope": "SIMULATION_ONLY",
+      "section": "PRODUCT",
+      "source_ids": "SRC-MASK-CHAIN",
+      "source_url": "/static/documents/mask-chain.html",
+      "sort_order": "2"
+    },
+    {
+      "display_id": "UI-MASK-3",
+      "product_id": "P-MASK-DEMO-08",
+      "title": "Tuyên bố bao bì",
+      "display_text": "Thông số hộp giấy chỉ hỗ trợ một phần phạm vi bao bì. Tuyên bố giảm 30% nhựa chưa có tài liệu đúng sản phẩm.",
+      "visual_status": "Dữ liệu minh họa",
+      "scope": "SIMULATION_ONLY",
+      "section": "PRODUCT",
+      "source_ids": "SRC-MASK-PACK",
+      "source_url": "/static/documents/mask-pack.html",
+      "sort_order": "3"
+    },
+    {
+      "display_id": "UI-MASK-4",
+      "product_id": "P-MASK-DEMO-08",
+      "title": "Phạm vi & giới hạn",
+      "display_text": "Dữ liệu minh họa: thương hiệu, sản phẩm, đơn vị, giá, mã lô và tài liệu đều giả định; không phải hồ sơ xác minh hàng hóa thực tế.",
+      "visual_status": "Giới hạn dữ liệu",
+      "scope": "SIMULATION_ONLY",
+      "section": "LIMIT",
+      "source_ids": "",
+      "source_url": "",
+      "sort_order": "4"
+    },
+    {
+      "display_id": "UI-LOTION-1",
+      "product_id": "P-LOTION-DEMO-09",
+      "title": "Sản phẩm & nhãn minh họa",
+      "display_text": "Sữa dưỡng thể, 250 ml. Lô NL-LOTION-260805; sản xuất 05/08/2026, hạn dùng 04/08/2029. Xuất xứ giả định: Hàn Quốc.",
+      "visual_status": "Dữ liệu minh họa",
+      "scope": "SIMULATION_ONLY",
+      "section": "PRODUCT",
+      "source_ids": "SRC-LOTION-LABEL",
+      "source_url": "/static/documents/lotion-label.html",
+      "sort_order": "1"
+    },
+    {
+      "display_id": "UI-LOTION-2",
+      "product_id": "P-LOTION-DEMO-09",
+      "title": "Kênh mua & hành trình",
+      "display_text": "Đơn hàng mẫu qua gian hàng NORI LAB trên sàn TMĐT mô phỏng. Có mô tả bên sản xuất, nhập khẩu và kho giao nhận.",
+      "visual_status": "Dữ liệu minh họa",
+      "scope": "SIMULATION_ONLY",
+      "section": "PRODUCT",
+      "source_ids": "SRC-LOTION-CHAIN",
+      "source_url": "/static/documents/lotion-chain.html",
+      "sort_order": "2"
+    },
+    {
+      "display_id": "UI-LOTION-3",
+      "product_id": "P-LOTION-DEMO-09",
+      "title": "Tuyên bố bao bì",
+      "display_text": "Thông số hộp giấy chỉ hỗ trợ một phần phạm vi bao bì. Tuyên bố giảm 30% nhựa chưa có tài liệu đúng sản phẩm.",
+      "visual_status": "Dữ liệu minh họa",
+      "scope": "SIMULATION_ONLY",
+      "section": "PRODUCT",
+      "source_ids": "SRC-LOTION-PACK",
+      "source_url": "/static/documents/lotion-pack.html",
+      "sort_order": "3"
+    },
+    {
+      "display_id": "UI-LOTION-4",
+      "product_id": "P-LOTION-DEMO-09",
+      "title": "Phạm vi & giới hạn",
+      "display_text": "Dữ liệu minh họa: thương hiệu, sản phẩm, đơn vị, giá, mã lô và tài liệu đều giả định; không phải hồ sơ xác minh hàng hóa thực tế.",
+      "visual_status": "Giới hạn dữ liệu",
+      "scope": "SIMULATION_ONLY",
+      "section": "LIMIT",
+      "source_ids": "",
+      "source_url": "",
+      "sort_order": "4"
+    }
+  ],
+  "positioning": "XuatXu — Hồ sơ mỹ phẩm, hiểu rõ nguồn và bằng chứng"
+}

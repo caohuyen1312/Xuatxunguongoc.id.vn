@@ -1,74 +1,68 @@
-# XuatXu — Biết nguồn, hiểu bằng chứng
+# XuatXu — Mỹ phẩm hồng pastel
 
-Bản Flask dành cho `https://xuatxu-web.onrender.com/`, cập nhật theo hai tài liệu hướng dẫn và gói FINAL v1.1 ngày 24/10/2026. Đây là dự án nông sản XuatXu; dự án mỹ phẩm Notrice trong `D:\leadingpage\xuatxu` được quản lý riêng.
+Website Flask tiếng Việt, giữ bố cục và chức năng của bản XuatXu: danh mục, tra cứu, QR, xem nhanh, nguồn và bằng chứng, hỏi đáp, mô phỏng chuỗi băm, trải nghiệm 6 bước và góp ý.
 
-## Nội dung
+## Đưa lên GitHub
 
-- Hai hồ sơ điểm bán: ENVY túi 1 kg và Zespri vàng hộp 4 quả. Ba thẻ nguồn + một khối phạm vi xác minh mỗi sản phẩm; bằng chứng và tuyên bố mở theo nhu cầu.
-- Tám ảnh bìa: na, nho xanh, lê vàng, dưa vàng, măng cụt, bưởi, cam vàng và xoài. Chỉ là danh mục minh họa, không tự tạo hồ sơ xuất xứ/chứng nhận.
-- 19 câu hỏi trả lời theo dữ liệu có nguồn. Chưa kết nối AI sinh câu trả lời. Câu ngoài phạm vi hướng dẫn chọn gợi ý.
-- QR sản phẩm HTTPS; mô phỏng 5 hash SHA-256 ở trang riêng; giới thiệu nghiên cứu và lộ trình demo 90 giây.
-- Không có mã lô/chứng từ thật theo lô, giao dịch blockchain hoặc kết quả thí điểm được tự tạo.
+1. Giải nén ZIP này.
+2. Tạo repository GitHub, chọn **Add file → Upload files**.
+3. Tải toàn bộ file và các thư mục trong bản giải nén lên repository. `app.py`, `requirements.txt`, `render.yaml`, `data/`, `templates/` và `static/` phải ở thư mục gốc của repository.
+4. Chọn **Commit changes**. Đừng chỉ tải mỗi file ZIP lên nếu muốn kết nối với dịch vụ triển khai.
 
-## Chạy local
+Đây là ứng dụng Python có backend; GitHub lưu mã nguồn. GitHub Pages không chạy backend Flask. Có thể kết nối repository với Render Web Service hoặc máy chủ hỗ trợ Python.
+
+## Chạy trên máy Windows
+
+Mở PowerShell trong thư mục chứa `app.py`:
 
 ```powershell
-cd D:\leadingpage\Xuatxu_webdemo
-python -m venv .venv
+py -m venv .venv
 .\.venv\Scripts\python -m pip install -r requirements.txt
 .\.venv\Scripts\python app.py
 ```
 
-Mở `http://127.0.0.1:5000`. Có thể đổi cổng bằng `$env:PORT='5055'`. QR mặc định vẫn trỏ tới Render HTTPS, không trỏ localhost. Không bật Flask debug khi triển khai public.
+Mở http://127.0.0.1:5057/. Không cần khóa API để dùng bản mẫu.
 
-## Render
+## Triển khai Render
 
-Repository: `caohuyen1312/Xuatxunguongoc.id.vn`, nhánh `main`.
+Trong Render chọn **New → Web Service**, kết nối repository GitHub:
 
-- Build: `pip install -r requirements.txt`
-- Start: `gunicorn --bind 0.0.0.0:$PORT app:app`
-- `PUBLIC_BASE_URL=https://xuatxu-web.onrender.com`
-- `FEEDBACK_FORM_URL`: tùy chọn, URL HTTPS của phiếu khảo sát thật do nhóm cung cấp. Khi chưa cấu hình, giao diện ghi rõ chưa có biểu mẫu; không thu phản hồi tạm hoặc báo đã lưu.
+- Language: Python 3.
+- Build command: `pip install -r requirements.txt`
+- Start command: `gunicorn app:app --bind 0.0.0.0:$PORT --workers 2 --timeout 60`
+- Health check path: `/api/health`
+- Root Directory: để trống nếu `app.py` ở gốc repository.
 
-Đẩy mã lên nhánh kết nối và kiểm tra deployment hoàn tất trong Render. `render.yaml` mô tả cấu hình; cấu hình dịch vụ hiện có trong dashboard cần tương ứng. Không đưa `.env`, `venv`, khóa hoặc dữ liệu khảo sát chưa công bố vào repository.
+Cũng có thể dùng cấu hình Blueprint `render.yaml` đi kèm. Chọn gói dịch vụ phù hợp trong tài khoản của bạn; bản ZIP không tự tạo dịch vụ hay phát sinh đăng ký.
 
-QR mở `/#detail/P-ENVY-VICHI-01` và `/#detail/P-ZESPRI-VICHI-01`. Sau mỗi triển khai, mở trực tiếp hai link, tải lại, mở nguồn, hỏi đáp và giải mã QR.
+Ứng dụng tự nhận `RENDER_EXTERNAL_URL` để QR trỏ đúng trang Render. Nếu đã cấu hình tên miền riêng, đặt biến môi trường `PUBLIC_BASE_URL` bằng URL HTTPS của website, ví dụ `https://tenmiencuaban.com`, rồi triển khai lại. Khi chạy cục bộ mà chưa cấu hình biến này, QR mặc định trỏ về `https://caohuyen.work.gd`.
 
-## Sửa giao diện và dữ liệu
+Tài liệu chính thức: [Triển khai Flask](https://render.com/docs/deploy-flask), [biến môi trường Render](https://render.com/docs/environment-variables).
 
-- `templates/index.html`: khung, điều hướng, footer, hộp thoại.
-- `static/style.css`: giao diện xanh trầm/nền kem, khoảng cách và responsive.
-- `static/fonts.css` + `static/fonts/`: Be Vietnam Pro và Lora tự lưu, không cần CDN.
-- `static/app.js`: trang chủ/danh mục/hồ sơ/nguồn/hỏi đáp/QR/mô phỏng/giới thiệu.
-- `app.py`: API đọc CSV, giới hạn nguồn, đáp án và QR.
-- `data/SAN_PHAM.csv`: giữ product_id liên kết. Không lấy META lot_id làm mã lô.
-- `data/PUBLIC_DISPLAY_CARDS.csv`: ba thẻ nội dung và một thẻ LIMIT mỗi hồ sơ.
-- `data/BANG_CHUNG.csv`, `CLAIM_EVIDENCE.csv`, `NGUON_THAM_KHAO.csv`, `SOURCE_USAGE_STATUS.csv`: nội dung, nguồn và phạm vi tương ứng.
-- `data/AI_HOI_DAP.csv`: câu hỏi/đáp án. Chọn theo product_id + qa_id hoặc câu nhập khớp đã chuẩn hóa. API không trả nội dung chỉ dẫn nội bộ AI_KIEN_THUC.
-- `data/gallery.json`: tám ảnh bìa minh họa. Ảnh giữ nguyên từ tệp người dùng, CSS điều khiển khung hiển thị. Không thêm xuất xứ hoặc chứng nhận khi chưa có nguồn.
-- `static/sources/`: ảnh gốc VICHI mở khi cần đọc nhãn; `static/images/`: ảnh chính và bìa.
-- `tech_demo/`: 5 sự kiện/hash riêng, không dùng làm hành trình cho sản phẩm VICHI.
+## Dữ liệu và sửa nội dung
 
-Giữ bản ZIP gốc trong hồ sơ nghiên cứu. Không nhập `ARCHIVE_LEGACY_DO_NOT_IMPORT`. Các bảng hành trình, ledger thực tế, lượt quét và phản hồi demo để rỗng theo gói FINAL. Nội dung định hướng nghiên cứu không phải xác nhận đã đạt hiệu quả thí điểm.
+- `data/init.json`: 9 sản phẩm, 108 câu hỏi, kho tri thức và danh sách nguồn.
+- `data/profiles/*.json`: hồ sơ chi tiết từng sản phẩm. Giữ đồng bộ thông tin sản phẩm, câu trả lời và nguồn với `init.json`.
+- `data/tech-demo.json`: chuỗi SHA-256 mô phỏng. Nếu thay payload phải tính lại các hash liên kết; chức năng kiểm tra sẽ báo lỗi nếu không khớp.
+- `static/documents/`: 36 tài liệu bằng chứng minh họa cùng trang giới thiệu phạm vi dữ liệu.
+- `static/images/`: ảnh bìa, bao bì SVG và favicon.
+- `static/cosmetics.css`: màu hồng pastel và các điều chỉnh hiển thị.
+- `static/style.css`, `templates/index.html`: giao diện và JavaScript.
+- `app.py`: API, QR, trả lời mô phỏng, kiểm tra chuỗi băm và lưu góp ý.
 
-Quy trình cập nhật: nhận nguồn → xác định đúng biến thể → ghi nguồn/phạm vi/quyền sử dụng → duyệt nội dung → cập nhật CSV → kiểm thử → triển khai → lưu phiên bản. Sau khi thêm SKU có hồ sơ cần cập nhật ảnh, tên ngắn, thông tin nhanh và kiểm thử liên kết, không biến thẻ minh họa thành hồ sơ bằng cách chỉ đổi nhãn.
+Sau khi sửa JSON, khởi động lại ứng dụng hoặc deploy lại để nạp dữ liệu mới. Gói này chạy độc lập, không cần thư mục dự án cũ hay công cụ tạo dữ liệu bên ngoài.
 
-## Kiểm thử
+## Kiểm tra
 
 ```powershell
-python -m unittest discover -s tests -v
-python tech_demo/verify_demo.py
-npm install
-npx playwright install chromium
-# Trong terminal khác đã chạy Flask tại 5055:
-npm run test:browser
-# Kiểm tra bản public sau deploy:
-$env:TEST_BASE_URL='https://xuatxu-web.onrender.com'
-npm run test:browser
+.\.venv\Scripts\python check_backend.py
+.\.venv\Scripts\python check_cosmetics.py
 ```
 
-Kết quả và ảnh màn hình: `test-results/`. Kiểm thử gồm tất cả 19 câu hỏi, câu ngoài phạm vi, nhầm SKU, 2 QR giải mã được, phát hiện sửa hash, tìm kiếm/lọc, nguồn ảnh, responsive 320–1440px. Kiểm thử browser dùng Chromium mô phỏng, không thay thế thao tác quét bằng điện thoại thật hoặc khảo sát người dùng tại VICHI.
+Giao diện nguồn đã được kiểm tra ở 320, 390, 768, 1024 và 1440 px; tra cứu, 9 QR, 36 tài liệu, hỏi đáp theo sản phẩm, mô phỏng sửa/khôi phục hash và trình diễn 6 bước.
 
-## Rollback
+## Phạm vi bản mẫu
 
-Trong Render chọn deployment trước bản cập nhật và thực hiện Rollback, hoặc phục hồi commit trước trong Git rồi triển khai. Bản sao trước sửa cục bộ: `D:\leadingpage\artifacts\xuatxu-refresh\source-before.zip`. Đọc `DEMO_90_GIAY.md` để chuẩn bị trình bày.
+Toàn bộ sản phẩm NORI LAB, thương hiệu, giá, xuất xứ, doanh nghiệp, lô hàng, tài liệu và hành trình là giả định. Không đại diện cho hàng hóa đang bán hoặc chứng nhận thực tế. Trợ lý sử dụng câu trả lời mô phỏng có nguồn, chưa kết nối mô hình AI thật. Chuỗi băm là minh họa kỹ thuật, không phải blockchain thật và không tự chứng minh dữ liệu đầu vào đúng.
+
+Góp ý được lưu trong `instance/feedback.sqlite3`, không được công khai qua API. Để giữ góp ý qua các lần triển khai trên dịch vụ có hệ thống file tạm thời, cần cấu hình ổ lưu trữ bền vững và đặt `FEEDBACK_DB` đến file trên ổ đó. Gói không chứa góp ý cá nhân, khóa SSH, API key, môi trường Python hoặc cấu hình VPS riêng.

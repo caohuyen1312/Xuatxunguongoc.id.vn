@@ -1,3 +1,0 @@
-﻿lot_id,product_id,lot_code,country_of_origin,region_of_origin,harvest_date,packed_date,shipped_date,arrived_vietnam_date,retail_date,expiry_date,storage_condition,container_code,import_declaration_number,plant_health_certificate_number,quantity_demo,data_owner,verification_level,disclosure_note
-META-ENVY-VICHI-NO-LOT,P-ENVY-VICHI-01,,,,,,,,,,,,,,,Nhóm nghiên cứu: ảnh điểm bán và nguồn công khai,NO_LOT_EVIDENCE,ID META chỉ dùng để liên kết dữ liệu nội bộ; KHÔNG phải mã lô. Không có giấy tờ truy xuất theo lô VICHI.
-META-ZESPRI-VICHI-NO-LOT,P-ZESPRI-VICHI-01,,,,,,,,,,,,,,,Nhóm nghiên cứu: ảnh điểm bán và nguồn công khai,NO_LOT_EVIDENCE,ID META chỉ dùng để liên kết dữ liệu nội bộ; KHÔNG phải mã lô. Không có giấy tờ truy xuất theo lô VICHI.

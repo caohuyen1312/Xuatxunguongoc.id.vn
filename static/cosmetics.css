@@ -1,0 +1,27 @@
+/* The page structure and sizing remain those of the existing site. */
+:root { --primary:#9b4e70; --primary-dark:#783a55; --primary-light:#fff1f6; --primary-border:#ebc4d4; --bg-main:#fffafb; --text-dark:#382932; --text-muted:#755e6a; }
+html,body { background:#fffafb; }
+.hero-vichi-banner { background-color:#fae7ee; background-image:url('/static/images/cosmetics-hero.svg'); }
+.hero-vichi-title, .hero-vichi-sub { color:#63364b; }
+.hero-vichi-title .underline-brush { border-color:#c685a0; }
+.brand-logo::before { content:'✿' !important; color:#b36a89; }
+.vichi-sage-pill { background:#faeaf0; color:#783a55; border-color:#edd3de; }
+.vichi-bottom-strip { background:linear-gradient(100deg,#fceff4,#f1d6e1); color:#743d56; border-color:#eac4d4; }
+.footer-green-theme { background:#6e3b52; }
+.btn-vichi-solid,.btn-primary,.btn-quick-demo-header,.hero-vichi-search button { background:#96506f; color:white; }
+.btn-vichi-solid:hover,.btn-primary:hover,.btn-quick-demo-header:hover { background:#7f405b; }
+.nav-pill-btn.active { background:#f5e0e9; color:#793c57; }
+.vichi-pilot-img-wrap img,.vichi-sim-img-wrap img,.detail-img,#aiContextImg { object-fit:contain!important; background:#fcf4f7; }
+.sim-steps-grid { grid-template-columns:repeat(3,minmax(0,1fr)); }
+.vichi-pilot-badge,.vichi-sim-badge { background:#f9e7ee; color:#79445b; border-color:#edcfdb; }
+.pilot-top-split-grid img { width:100%; border-radius:14px; }
+.claim-item-card a { display:inline-block; margin-left:8px; color:#783a55; font-weight:700; text-decoration:underline; }
+.sim-step-note a { color:#783a55; font-weight:700; }
+button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible { outline:3px solid #ad6685; outline-offset:3px; }
+@media(max-width:768px) {
+ .hero-vichi-banner { background-image:url('/static/images/cosmetics-hero.svg'); background-position:right center!important; }
+ .hero-vichi-banner::before { background:linear-gradient(90deg,rgba(255,244,248,.96),rgba(255,244,248,.72))!important; }
+ .sim-steps-grid { grid-template-columns:repeat(2,minmax(0,1fr)); }
+}
+@media(max-width:480px) { .sim-steps-grid {grid-template-columns:1fr;} }
+@media(prefers-reduced-motion:reduce) { html {scroll-behavior:auto!important;} *,*::before,*::after {transition:none!important;animation:none!important;} }
